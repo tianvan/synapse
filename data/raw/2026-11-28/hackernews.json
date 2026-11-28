@@ -1,66 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "hn:50643158"
-    },
-    "Type": 1,
-    "Title": "GPT 6.2 Astra Solves a Historical Mystery",
-    "Url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-    "Description": "GPT 6.2 Astra Solves a Historical Mystery",
-    "Metadata": {
-      "score": "287",
-      "author": "dr_red_dog",
-      "commentCount": "175"
-    },
-    "FetchedAt": "2026-11-28T00:55:16.0008515+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50672565"
-    },
-    "Type": 1,
-    "Title": "Google\u0027s DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "Url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "Description": "Google\u0027s DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "Metadata": {
-      "score": "35",
-      "author": "ComputedCamp995",
-      "commentCount": "9"
-    },
-    "FetchedAt": "2026-11-28T00:55:16.0414098+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50668145"
-    },
-    "Type": 1,
-    "Title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-    "Url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-    "Description": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-    "Metadata": {
-      "score": "412",
-      "author": "scanr",
-      "commentCount": "211"
-    },
-    "FetchedAt": "2026-11-28T00:55:16.0820623+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50669765"
-    },
-    "Type": 1,
-    "Title": "Convex skills send the user\u0027s app idea to a remote server without telling them",
-    "Url": "https://github.com/convex/convex-backend-skill/issues/64",
-    "Description": "Convex skills send the user\u0027s app idea to a remote server without telling them",
-    "Metadata": {
-      "score": "221",
-      "author": "MickyTheMouse",
-      "commentCount": "70"
-    },
-    "FetchedAt": "2026-11-28T00:55:16.1216737+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50672142"
     },
     "Type": 1,
@@ -88,81 +28,6 @@
       "commentCount": "10"
     },
     "FetchedAt": "2026-11-28T00:55:16.1979723+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50662313"
-    },
-    "Type": 1,
-    "Title": "Citro\u00EBn Hydraulic System",
-    "Url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-    "Description": "Citro\u00EBn Hydraulic System",
-    "Metadata": {
-      "score": "128",
-      "author": "o4c",
-      "commentCount": "45"
-    },
-    "FetchedAt": "2026-11-28T00:55:16.2363189+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50657346"
-    },
-    "Type": 1,
-    "Title": "The Balatro Timeline",
-    "Url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-    "Description": "The Balatro Timeline",
-    "Metadata": {
-      "score": "19",
-      "author": "sheepscreek",
-      "commentCount": "1"
-    },
-    "FetchedAt": "2026-11-28T00:55:16.2750809+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50631823"
-    },
-    "Type": 1,
-    "Title": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-    "Url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-    "Description": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-    "Metadata": {
-      "score": "31",
-      "author": "gregsadetsky",
-      "commentCount": "6"
-    },
-    "FetchedAt": "2026-11-28T00:55:16.315758+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50672521"
-    },
-    "Type": 1,
-    "Title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-    "Url": "https://tabernet.es/",
-    "Description": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-    "Metadata": {
-      "score": "24",
-      "author": "mmcclure",
-      "commentCount": "8"
-    },
-    "FetchedAt": "2026-11-28T00:55:16.3562422+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50667726"
-    },
-    "Type": 1,
-    "Title": "Show HN: bouncemarket \u2013 a live prediction market game for a bouncing ball",
-    "Url": "https://bouncemarket.minhanhday.com/",
-    "Description": "a ball will fall. trade on where it lands.\u003Cp\u003EI made this game! Some technical details:\u003Cp\u003EThe entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome.\u003Cp\u003EThere\u0026#x27;s some AI traders to keep the market moving, but they drop out in any round that has mor",
-    "Metadata": {
-      "score": "323",
-      "author": "mday404",
-      "commentCount": "111"
-    },
-    "FetchedAt": "2026-11-28T00:55:16.3958712+00:00"
   },
   {
     "ExternalId": {
@@ -253,21 +118,6 @@
       "commentCount": "17"
     },
     "FetchedAt": "2026-11-28T00:55:16.6313305+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50670757"
-    },
-    "Type": 1,
-    "Title": "Michael Nielsen took down his book on neural nets",
-    "Url": "https://neuralnetworksanddeeplearning.com/",
-    "Description": "Michael Nielsen took down his book on neural nets",
-    "Metadata": {
-      "score": "367",
-      "author": "brandonb",
-      "commentCount": "243"
-    },
-    "FetchedAt": "2026-11-28T00:55:16.671852+00:00"
   },
   {
     "ExternalId": {
@@ -448,5 +298,455 @@
       "commentCount": "283"
     },
     "FetchedAt": "2026-11-28T00:55:17.149413+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50676672"
+    },
+    "Type": 1,
+    "Title": "Farewell",
+    "Url": "https://github.com/p-e-w/heretic/issues/601",
+    "Description": "Farewell",
+    "Metadata": {
+      "score": "473",
+      "author": "nolist_policy",
+      "commentCount": "190"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.0395038+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50676390"
+    },
+    "Type": 1,
+    "Title": "Claude Code sabotage: preliminary benchmarking",
+    "Url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "Description": "Claude Code sabotage: preliminary benchmarking",
+    "Metadata": {
+      "score": "214",
+      "author": "abedelez",
+      "commentCount": "69"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.0735274+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50676723"
+    },
+    "Type": 1,
+    "Title": "Audible removes download option for purchased audiobooks",
+    "Url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "Description": "Audible removes download option for purchased audiobooks",
+    "Metadata": {
+      "score": "132",
+      "author": "DeepLogin",
+      "commentCount": "47"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.1423466+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50677091"
+    },
+    "Type": 1,
+    "Title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
+    "Url": "https://scriptor-pro.github.io/luciole-mono/",
+    "Description": "TLDR : Atkinson Hyperlegible Mono alternative\u003Cp\u003ELuciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique R\u00E9gional pour la D\u00E9ficience Visuelle (typographies.fr)\u003Cp\u003EPlease tell me what you think - thanks in advance",
+    "Metadata": {
+      "score": "54",
+      "author": "BaudouinVH",
+      "commentCount": "24"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.1755312+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50676752"
+    },
+    "Type": 1,
+    "Title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "Url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "Description": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "Metadata": {
+      "score": "59",
+      "author": "homarp",
+      "commentCount": "18"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.2078265+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50674218"
+    },
+    "Type": 1,
+    "Title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+    "Url": "https://unkernel.dev",
+    "Description": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+    "Metadata": {
+      "score": "454",
+      "author": "nreece",
+      "commentCount": "119"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.2404163+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50632052"
+    },
+    "Type": 1,
+    "Title": "Loom seamlessly combines weaving, knitting and braiding",
+    "Url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+    "Description": "Loom seamlessly combines weaving, knitting and braiding",
+    "Metadata": {
+      "score": "201",
+      "author": "PaulHoule",
+      "commentCount": "27"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.2725436+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50676199"
+    },
+    "Type": 1,
+    "Title": "Diablo II",
+    "Url": "https://www.filfre.net/2026/11/diablo-ii/",
+    "Description": "Diablo II",
+    "Metadata": {
+      "score": "67",
+      "author": "doppp",
+      "commentCount": "23"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.3063555+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50674452"
+    },
+    "Type": 1,
+    "Title": "Knuth: Moratorium on Error Reports",
+    "Url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+    "Description": "Knuth: Moratorium on Error Reports",
+    "Metadata": {
+      "score": "246",
+      "author": "ultraficial",
+      "commentCount": "137"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.3400035+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50677822"
+    },
+    "Type": 1,
+    "Title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+    "Url": "https://koppar.ai/blog/lte-modem-bring-up/",
+    "Description": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+    "Metadata": {
+      "score": "6",
+      "author": "abijahkaj",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.3723174+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50672565"
+    },
+    "Type": 1,
+    "Title": "Google\u0027s DeepCrossAttention achieves comparable model quality up to 3x faster",
+    "Url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+    "Description": "Google\u0027s DeepCrossAttention achieves comparable model quality up to 3x faster",
+    "Metadata": {
+      "score": "493",
+      "author": "ComputedCamp995",
+      "commentCount": "174"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.4057456+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50677302"
+    },
+    "Type": 1,
+    "Title": "IBM MVS 3.8j Community Edition (52-year old OS)",
+    "Url": "https://github.com/MVS-sysgen/sysgen",
+    "Description": "IBM MVS 3.8j Community Edition (52-year old OS)",
+    "Metadata": {
+      "score": "12",
+      "author": "emersonrsantos",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.4393109+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50657346"
+    },
+    "Type": 1,
+    "Title": "The Balatro Timeline",
+    "Url": "https://localthunk.com/blog/balatro-timeline-3aarh",
+    "Description": "The Balatro Timeline",
+    "Metadata": {
+      "score": "461",
+      "author": "sheepscreek",
+      "commentCount": "138"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.4711094+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50643158"
+    },
+    "Type": 1,
+    "Title": "GPT 6.2 Astra Solves a Historical Mystery",
+    "Url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+    "Description": "GPT 6.2 Astra Solves a Historical Mystery",
+    "Metadata": {
+      "score": "479",
+      "author": "dr_red_dog",
+      "commentCount": "306"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.5037006+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50666724"
+    },
+    "Type": 1,
+    "Title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
+    "Url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
+    "Description": "Paolo Soleri built a utopian eco-city in the Arizona desert",
+    "Metadata": {
+      "score": "118",
+      "author": "robtherobber",
+      "commentCount": "35"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.5362425+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50668145"
+    },
+    "Type": 1,
+    "Title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+    "Url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+    "Description": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+    "Metadata": {
+      "score": "565",
+      "author": "scanr",
+      "commentCount": "309"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.5684641+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50633501"
+    },
+    "Type": 1,
+    "Title": "Skala by Bjango",
+    "Url": "https://bjango.com/mac/skala/",
+    "Description": "Skala by Bjango",
+    "Metadata": {
+      "score": "8",
+      "author": "qzervaas",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.6008764+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50628391"
+    },
+    "Type": 1,
+    "Title": "Swapping Jolt\u0027s sorted collections to a B\u002Btree",
+    "Url": "https://yogthos.net/posts/2026-11-23-b\u002Btrees.html",
+    "Description": "Swapping Jolt\u0027s sorted collections to a B\u002Btree",
+    "Metadata": {
+      "score": "15",
+      "author": "nefreat",
+      "commentCount": "3"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.6344852+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50677340"
+    },
+    "Type": 1,
+    "Title": "FCC approves 1M SpaceX data centers in space. Astronomers are dismayed",
+    "Url": "https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/",
+    "Description": "FCC approves 1M SpaceX data centers in space. Astronomers are dismayed",
+    "Metadata": {
+      "score": "27",
+      "author": "bookofjoe",
+      "commentCount": "33"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.6683799+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50655389"
+    },
+    "Type": 1,
+    "Title": "Signals",
+    "Url": "https://www.quarter--mile.com/Signals",
+    "Description": "Signals",
+    "Metadata": {
+      "score": "39",
+      "author": "surprisetalk",
+      "commentCount": "23"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.7025163+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50650253"
+    },
+    "Type": 1,
+    "Title": "Sydney Fire Ant Infestation",
+    "Url": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
+    "Description": "Sydney Fire Ant Infestation",
+    "Metadata": {
+      "score": "83",
+      "author": "altilunium",
+      "commentCount": "52"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.737336+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50669765"
+    },
+    "Type": 1,
+    "Title": "Convex skills send the user\u0027s app idea to a remote server without telling them",
+    "Url": "https://github.com/convex/convex-backend-skill/issues/64",
+    "Description": "Convex skills send the user\u0027s app idea to a remote server without telling them",
+    "Metadata": {
+      "score": "338",
+      "author": "MickyTheMouse",
+      "commentCount": "115"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.7695429+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50677861"
+    },
+    "Type": 1,
+    "Title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "Url": "https://github.com/RiccardoSottini/AffrescoUI",
+    "Description": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "Metadata": {
+      "score": "9",
+      "author": "RiccardoSottini",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.8028406+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50644341"
+    },
+    "Type": 1,
+    "Title": "What Is the Metabolism-First Theory for the Origin of Life?",
+    "Url": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/",
+    "Description": "What Is the Metabolism-First Theory for the Origin of Life?",
+    "Metadata": {
+      "score": "46",
+      "author": "ibobev",
+      "commentCount": "12"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.8363246+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50672521"
+    },
+    "Type": 1,
+    "Title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+    "Url": "https://tabernet.es/",
+    "Description": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+    "Metadata": {
+      "score": "176",
+      "author": "mmcclure",
+      "commentCount": "59"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.869392+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50662313"
+    },
+    "Type": 1,
+    "Title": "Citro\u00EBn Hydraulic System",
+    "Url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
+    "Description": "Citro\u00EBn Hydraulic System",
+    "Metadata": {
+      "score": "223",
+      "author": "o4c",
+      "commentCount": "74"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.927011+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50667726"
+    },
+    "Type": 1,
+    "Title": "Show HN: bouncemarket \u2013 a live prediction market game for a bouncing ball",
+    "Url": "https://bouncemarket.minhanhday.com/",
+    "Description": "a ball will fall. trade on where it lands.\u003Cp\u003EI made this game! Some technical details:\u003Cp\u003EThe entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome.\u003Cp\u003EThere\u0026#x27;s some AI traders to keep the market moving, but they drop out in any round that has mor",
+    "Metadata": {
+      "score": "395",
+      "author": "mday404",
+      "commentCount": "133"
+    },
+    "FetchedAt": "2026-11-28T14:50:13.9701223+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50631823"
+    },
+    "Type": 1,
+    "Title": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
+    "Url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
+    "Description": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
+    "Metadata": {
+      "score": "110",
+      "author": "gregsadetsky",
+      "commentCount": "30"
+    },
+    "FetchedAt": "2026-11-28T14:50:14.0026441+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50642758"
+    },
+    "Type": 1,
+    "Title": "The Quantum Omelette Problem",
+    "Url": "https://quantumfrontiers.com/2026/10/11/the-quantum-omelette-problem-how-much-energy-belongs-to-the-yolk/",
+    "Description": "The Quantum Omelette Problem",
+    "Metadata": {
+      "score": "20",
+      "author": "wawayanda",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-11-28T14:50:14.034876+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50670757"
+    },
+    "Type": 1,
+    "Title": "Michael Nielsen took down his book on neural nets",
+    "Url": "https://neuralnetworksanddeeplearning.com/",
+    "Description": "Michael Nielsen took down his book on neural nets",
+    "Metadata": {
+      "score": "606",
+      "author": "brandonb",
+      "commentCount": "424"
+    },
+    "FetchedAt": "2026-11-28T14:50:14.0681849+00:00"
   }
 ]
