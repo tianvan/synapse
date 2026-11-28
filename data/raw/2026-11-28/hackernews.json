@@ -301,141 +301,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:50676672"
-    },
-    "Type": 1,
-    "Title": "Farewell",
-    "Url": "https://github.com/p-e-w/heretic/issues/601",
-    "Description": "Farewell",
-    "Metadata": {
-      "score": "473",
-      "author": "nolist_policy",
-      "commentCount": "190"
-    },
-    "FetchedAt": "2026-11-28T14:50:13.0395038+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50676390"
-    },
-    "Type": 1,
-    "Title": "Claude Code sabotage: preliminary benchmarking",
-    "Url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "Description": "Claude Code sabotage: preliminary benchmarking",
-    "Metadata": {
-      "score": "214",
-      "author": "abedelez",
-      "commentCount": "69"
-    },
-    "FetchedAt": "2026-11-28T14:50:13.0735274+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50676723"
-    },
-    "Type": 1,
-    "Title": "Audible removes download option for purchased audiobooks",
-    "Url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-    "Description": "Audible removes download option for purchased audiobooks",
-    "Metadata": {
-      "score": "132",
-      "author": "DeepLogin",
-      "commentCount": "47"
-    },
-    "FetchedAt": "2026-11-28T14:50:13.1423466+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50677091"
-    },
-    "Type": 1,
-    "Title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
-    "Url": "https://scriptor-pro.github.io/luciole-mono/",
-    "Description": "TLDR : Atkinson Hyperlegible Mono alternative\u003Cp\u003ELuciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique R\u00E9gional pour la D\u00E9ficience Visuelle (typographies.fr)\u003Cp\u003EPlease tell me what you think - thanks in advance",
-    "Metadata": {
-      "score": "54",
-      "author": "BaudouinVH",
-      "commentCount": "24"
-    },
-    "FetchedAt": "2026-11-28T14:50:13.1755312+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50676752"
-    },
-    "Type": 1,
-    "Title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "Url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-    "Description": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "Metadata": {
-      "score": "59",
-      "author": "homarp",
-      "commentCount": "18"
-    },
-    "FetchedAt": "2026-11-28T14:50:13.2078265+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50674218"
-    },
-    "Type": 1,
-    "Title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-    "Url": "https://unkernel.dev",
-    "Description": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-    "Metadata": {
-      "score": "454",
-      "author": "nreece",
-      "commentCount": "119"
-    },
-    "FetchedAt": "2026-11-28T14:50:13.2404163+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50632052"
-    },
-    "Type": 1,
-    "Title": "Loom seamlessly combines weaving, knitting and braiding",
-    "Url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-    "Description": "Loom seamlessly combines weaving, knitting and braiding",
-    "Metadata": {
-      "score": "201",
-      "author": "PaulHoule",
-      "commentCount": "27"
-    },
-    "FetchedAt": "2026-11-28T14:50:13.2725436+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50676199"
-    },
-    "Type": 1,
-    "Title": "Diablo II",
-    "Url": "https://www.filfre.net/2026/11/diablo-ii/",
-    "Description": "Diablo II",
-    "Metadata": {
-      "score": "67",
-      "author": "doppp",
-      "commentCount": "23"
-    },
-    "FetchedAt": "2026-11-28T14:50:13.3063555+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50674452"
-    },
-    "Type": 1,
-    "Title": "Knuth: Moratorium on Error Reports",
-    "Url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-    "Description": "Knuth: Moratorium on Error Reports",
-    "Metadata": {
-      "score": "246",
-      "author": "ultraficial",
-      "commentCount": "137"
-    },
-    "FetchedAt": "2026-11-28T14:50:13.3400035+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50677822"
     },
     "Type": 1,
@@ -448,21 +313,6 @@
       "commentCount": "1"
     },
     "FetchedAt": "2026-11-28T14:50:13.3723174+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50672565"
-    },
-    "Type": 1,
-    "Title": "Google\u0027s DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "Url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "Description": "Google\u0027s DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "Metadata": {
-      "score": "493",
-      "author": "ComputedCamp995",
-      "commentCount": "174"
-    },
-    "FetchedAt": "2026-11-28T14:50:13.4057456+00:00"
   },
   {
     "ExternalId": {
@@ -631,21 +481,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:50677861"
-    },
-    "Type": 1,
-    "Title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-    "Url": "https://github.com/RiccardoSottini/AffrescoUI",
-    "Description": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-    "Metadata": {
-      "score": "9",
-      "author": "RiccardoSottini",
-      "commentCount": "1"
-    },
-    "FetchedAt": "2026-11-28T14:50:13.8028406+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50644341"
     },
     "Type": 1,
@@ -748,5 +583,455 @@
       "commentCount": "424"
     },
     "FetchedAt": "2026-11-28T14:50:14.0681849+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50681616"
+    },
+    "Type": 1,
+    "Title": "Show HN: I made a tiny live replica of SFO",
+    "Url": "https://tinysfo.com/",
+    "Description": "Hey all!\u003Cp\u003EFor the past few weeks, I\u0026#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.\u003Cp\u003EI welcome feedback, and hope you have fun exploring!!",
+    "Metadata": {
+      "score": "176",
+      "author": "eiiot",
+      "commentCount": "64"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.1964899+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50676723"
+    },
+    "Type": 1,
+    "Title": "Audible removes download option for purchased audiobooks",
+    "Url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "Description": "Audible removes download option for purchased audiobooks",
+    "Metadata": {
+      "score": "958",
+      "author": "DeepLogin",
+      "commentCount": "392"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.2252752+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50682659"
+    },
+    "Type": 1,
+    "Title": "PocketBase has moved off GitHub",
+    "Url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "Description": "PocketBase has moved off GitHub",
+    "Metadata": {
+      "score": "28",
+      "author": "p2detar",
+      "commentCount": "13"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.2545438+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50679708"
+    },
+    "Type": 1,
+    "Title": "Computer Disease (2020)",
+    "Url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "Description": "Computer Disease (2020)",
+    "Metadata": {
+      "score": "172",
+      "author": "jvanderbot",
+      "commentCount": "62"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.2849084+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50676390"
+    },
+    "Type": 1,
+    "Title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "Url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "Description": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "Metadata": {
+      "score": "876",
+      "author": "abedelez",
+      "commentCount": "326"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.3135266+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50680175"
+    },
+    "Type": 1,
+    "Title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+    "Url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+    "Description": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+    "Metadata": {
+      "score": "132",
+      "author": "dboreham",
+      "commentCount": "66"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.3426236+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50678901"
+    },
+    "Type": 1,
+    "Title": "Silently degrading the model\u0027s capabilities is sabotage",
+    "Url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "Description": "Silently degrading the model\u0027s capabilities is sabotage",
+    "Metadata": {
+      "score": "524",
+      "author": "tosh",
+      "commentCount": "200"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.3719708+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50658063"
+    },
+    "Type": 1,
+    "Title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+    "Url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+    "Description": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+    "Metadata": {
+      "score": "31",
+      "author": "rgoomar",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.4008794+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50681509"
+    },
+    "Type": 1,
+    "Title": "Gmail \u0022Send as\u0022 ends January 2027",
+    "Url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "Description": "Gmail \u0022Send as\u0022 ends January 2027",
+    "Metadata": {
+      "score": "192",
+      "author": "tombakerbuilds",
+      "commentCount": "144"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.4297106+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50681474"
+    },
+    "Type": 1,
+    "Title": "Language Modeling Is Compression [pdf]",
+    "Url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+    "Description": "Language Modeling Is Compression [pdf]",
+    "Metadata": {
+      "score": "46",
+      "author": "gmays",
+      "commentCount": "9"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.4586368+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50637487"
+    },
+    "Type": 1,
+    "Title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+    "Url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+    "Description": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+    "Metadata": {
+      "score": "55",
+      "author": "zdw",
+      "commentCount": "20"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.4877979+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50682432"
+    },
+    "Type": 1,
+    "Title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+    "Url": "https://trost.co/venndetta/",
+    "Description": "Hi HN - I made a small daily puzzle\u0026#x2F;trivia\u0026#x2F;real-world knowledge game where you have to drag the Venn diagram to match the data. It\u0026#x27;s a test of your intuition about real-world stats and data! Please check it out:\u003Cp\u003E\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;trost.co\u0026#x2F;venndetta\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;trost.co\u0026#x2F;venndetta\u0026#x2F;\u003C/a\u003E\u003Cp\u003EEvery puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from r",
+    "Metadata": {
+      "score": "18",
+      "author": "matthewtoast",
+      "commentCount": "13"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.5163673+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50676752"
+    },
+    "Type": 1,
+    "Title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "Url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "Description": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "Metadata": {
+      "score": "241",
+      "author": "homarp",
+      "commentCount": "75"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.5458612+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50681878"
+    },
+    "Type": 1,
+    "Title": "Werner Vogels\u0027 Tech predictions for 2027 and beyond",
+    "Url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+    "Description": "Werner Vogels\u0027 Tech predictions for 2027 and beyond",
+    "Metadata": {
+      "score": "12",
+      "author": "simonebrunozzi",
+      "commentCount": "8"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.5752343+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50680411"
+    },
+    "Type": 1,
+    "Title": "Show HN: Pippin \u2013 Message your agents from any device",
+    "Url": "https://pippin.chat",
+    "Description": "Hi guys,\u003Cp\u003EMade a quick way of messaging your agents when you\u0026#x27;re out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone\u0026#x2F;tablet.\u003Cp\u003EIt\u0026#x27;s free, no account is needed and it\u0026#x27;s end-to-end encrypted.\u003Cp\u003ELet me know if you have any issues or questions.\u003Cp\u003EThanks,\nChris",
+    "Metadata": {
+      "score": "8",
+      "author": "cwbuilds",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.6059754+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50642567"
+    },
+    "Type": 1,
+    "Title": "Tilapia are multi-jawed monsters",
+    "Url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+    "Description": "Tilapia are multi-jawed monsters",
+    "Metadata": {
+      "score": "12",
+      "author": "surprisetalk",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.6354138+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50674452"
+    },
+    "Type": 1,
+    "Title": "Moratorium",
+    "Url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+    "Description": "Moratorium",
+    "Metadata": {
+      "score": "534",
+      "author": "ultraficial",
+      "commentCount": "363"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.6650622+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50678273"
+    },
+    "Type": 1,
+    "Title": "Physics Breakthrough Simulator",
+    "Url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "Description": "Physics Breakthrough Simulator",
+    "Metadata": {
+      "score": "144",
+      "author": "machinerychorus",
+      "commentCount": "56"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.6939345+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50676672"
+    },
+    "Type": 1,
+    "Title": "Farewell",
+    "Url": "https://github.com/p-e-w/heretic/issues/601",
+    "Description": "Farewell",
+    "Metadata": {
+      "score": "975",
+      "author": "nolist_policy",
+      "commentCount": "393"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.7224204+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50647801"
+    },
+    "Type": 1,
+    "Title": "R\u00F8dhals Man: a life at the end of the Mesolithic world",
+    "Url": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
+    "Description": "R\u00F8dhals Man: a life at the end of the Mesolithic world",
+    "Metadata": {
+      "score": "17",
+      "author": "anyonecancode",
+      "commentCount": "3"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.7517171+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50676199"
+    },
+    "Type": 1,
+    "Title": "Diablo II",
+    "Url": "https://www.filfre.net/2026/11/diablo-ii/",
+    "Description": "Diablo II",
+    "Metadata": {
+      "score": "231",
+      "author": "doppp",
+      "commentCount": "90"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.7824213+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50674218"
+    },
+    "Type": 1,
+    "Title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+    "Url": "https://unkernel.dev",
+    "Description": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+    "Metadata": {
+      "score": "566",
+      "author": "nreece",
+      "commentCount": "155"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.8129063+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50682041"
+    },
+    "Type": 1,
+    "Title": "Connect to a livestream and make a robot toss balls",
+    "Url": "https://balltoss.comma.ai/",
+    "Description": "Connect to a livestream and make a robot toss balls",
+    "Metadata": {
+      "score": "10",
+      "author": "nuwandavek",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.8434738+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50677861"
+    },
+    "Type": 1,
+    "Title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "Url": "https://github.com/RiccardoSottini/AffrescoUI",
+    "Description": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "Metadata": {
+      "score": "87",
+      "author": "RiccardoSottini",
+      "commentCount": "72"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.874029+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50644301"
+    },
+    "Type": 1,
+    "Title": "How Old Electromechanical Pinball Machines Work",
+    "Url": "https://how-old-pinball-machines-work.mattmakai.com/",
+    "Description": "How Old Electromechanical Pinball Machines Work",
+    "Metadata": {
+      "score": "54",
+      "author": "makaimc",
+      "commentCount": "15"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.902305+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50632052"
+    },
+    "Type": 1,
+    "Title": "Loom seamlessly combines weaving, knitting and braiding",
+    "Url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+    "Description": "Loom seamlessly combines weaving, knitting and braiding",
+    "Metadata": {
+      "score": "270",
+      "author": "PaulHoule",
+      "commentCount": "40"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.9317001+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50682132"
+    },
+    "Type": 1,
+    "Title": "Show HN: Archive95, an independent archive of the early web",
+    "Url": "https://archive95.net/",
+    "Description": "Hi, my name is Ian and I\u0026#x27;m the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.\u003Cp\u003EWhile the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web\u0026#x27;s formative years that were either o",
+    "Metadata": {
+      "score": "5",
+      "author": "WumboSpasm",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.9615326+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50672992"
+    },
+    "Type": 1,
+    "Title": "Civet: TypeScript superset that favors more types and less typing",
+    "Url": "https://github.com/DanielXMoore/Civet",
+    "Description": "Civet: TypeScript superset that favors more types and less typing",
+    "Metadata": {
+      "score": "44",
+      "author": "nateb2022",
+      "commentCount": "36"
+    },
+    "FetchedAt": "2026-11-28T23:10:40.9900475+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50672565"
+    },
+    "Type": 1,
+    "Title": "Google\u0027s DeepCrossAttention achieves comparable model quality up to 3x faster",
+    "Url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+    "Description": "Google\u0027s DeepCrossAttention achieves comparable model quality up to 3x faster",
+    "Metadata": {
+      "score": "587",
+      "author": "ComputedCamp995",
+      "commentCount": "201"
+    },
+    "FetchedAt": "2026-11-28T23:10:41.0189543+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50677091"
+    },
+    "Type": 1,
+    "Title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
+    "Url": "https://scriptor-pro.github.io/luciole-mono/",
+    "Description": "TLDR : Atkinson Hyperlegible Mono alternative\u003Cp\u003ELuciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique R\u00E9gional pour la D\u00E9ficience Visuelle (typographies.fr)\u003Cp\u003EPlease tell me what you think - thanks in advance",
+    "Metadata": {
+      "score": "143",
+      "author": "BaudouinVH",
+      "commentCount": "53"
+    },
+    "FetchedAt": "2026-11-28T23:10:41.0643441+00:00"
   }
 ]
