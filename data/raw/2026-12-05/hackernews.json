@@ -1,21 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "hn:50768834"
-    },
-    "Type": 1,
-    "Title": "My OpenAI Dot made a discovery without me asking",
-    "Url": "https://echo.ls/dots-cwc/",
-    "Description": "My OpenAI Dot made a discovery without me asking",
-    "Metadata": {
-      "score": "375",
-      "author": "maplet",
-      "commentCount": "153"
-    },
-    "FetchedAt": "2026-12-05T05:28:52.3231393+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50769342"
     },
     "Type": 1,
@@ -28,141 +13,6 @@
       "commentCount": "77"
     },
     "FetchedAt": "2026-12-05T05:28:52.3829815+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50762585"
-    },
-    "Type": 1,
-    "Title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "Url": "https://an.dywa.ng/ecc.html",
-    "Description": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "Metadata": {
-      "score": "829",
-      "author": "cbeuw",
-      "commentCount": "583"
-    },
-    "FetchedAt": "2026-12-05T05:28:52.5416023+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50769052"
-    },
-    "Type": 1,
-    "Title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-    "Url": "https://andonlabs.com/evals/mmm-bench",
-    "Description": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-    "Metadata": {
-      "score": "35",
-      "author": "lukaspetersson",
-      "commentCount": "21"
-    },
-    "FetchedAt": "2026-12-05T05:28:52.7035508+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50769304"
-    },
-    "Type": 1,
-    "Title": "Tinybrowser: A browser running directly in the browser",
-    "Url": "https://tinybrowser.ericc.ch/",
-    "Description": "Tinybrowser: A browser running directly in the browser",
-    "Metadata": {
-      "score": "69",
-      "author": "auraham",
-      "commentCount": "38"
-    },
-    "FetchedAt": "2026-12-05T05:28:52.7854597+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50767789"
-    },
-    "Type": 1,
-    "Title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
-    "Url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-    "Description": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
-    "Metadata": {
-      "score": "192",
-      "author": "lumpa",
-      "commentCount": "76"
-    },
-    "FetchedAt": "2026-12-05T05:28:52.8523963+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50767519"
-    },
-    "Type": 1,
-    "Title": "OpenAI\u0027s matrix multiplication paper solved a harder problem in computer science",
-    "Url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;vNsW4\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;vNsW4\u003C/a\u003E",
-    "Metadata": {
-      "score": "127",
-      "author": "shinryuu",
-      "commentCount": "17"
-    },
-    "FetchedAt": "2026-12-05T05:28:52.9058807+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50762368"
-    },
-    "Type": 1,
-    "Title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-    "Url": "https://cleanyour.tv",
-    "Description": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-    "Metadata": {
-      "score": "463",
-      "author": "kls0e",
-      "commentCount": "166"
-    },
-    "FetchedAt": "2026-12-05T05:28:52.9477706+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50764235"
-    },
-    "Type": 1,
-    "Title": "Into which trinitarian heresy hath ye fallen?",
-    "Url": "https://blesswrong.com",
-    "Description": "Into which trinitarian heresy hath ye fallen?",
-    "Metadata": {
-      "score": "428",
-      "author": "rachelshu",
-      "commentCount": "324"
-    },
-    "FetchedAt": "2026-12-05T05:28:52.9973889+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50770294"
-    },
-    "Type": 1,
-    "Title": "What broke when I enabled PQC for Git and SSH",
-    "Url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-    "Description": "What broke when I enabled PQC for Git and SSH",
-    "Metadata": {
-      "score": "5",
-      "author": "tukHelix",
-      "commentCount": "0"
-    },
-    "FetchedAt": "2026-12-05T05:28:53.1238066+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50764475"
-    },
-    "Type": 1,
-    "Title": "Claude still falls for old jailbreak exploits",
-    "Url": "https://spectrum.ieee.org/anthropic-ipo-security",
-    "Description": "Claude still falls for old jailbreak exploits",
-    "Metadata": {
-      "score": "335",
-      "author": "speckx",
-      "commentCount": "189"
-    },
-    "FetchedAt": "2026-12-05T05:28:53.1772304+00:00"
   },
   {
     "ExternalId": {
@@ -208,21 +58,6 @@
       "commentCount": "118"
     },
     "FetchedAt": "2026-12-05T05:28:53.3839788+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50757517"
-    },
-    "Type": 1,
-    "Title": "Intellectual Debt After Generative AI",
-    "Url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-    "Description": "Intellectual Debt After Generative AI",
-    "Metadata": {
-      "score": "529",
-      "author": "theanonymousone",
-      "commentCount": "367"
-    },
-    "FetchedAt": "2026-12-05T05:28:53.4244605+00:00"
   },
   {
     "ExternalId": {
@@ -448,5 +283,455 @@
       "commentCount": "263"
     },
     "FetchedAt": "2026-12-05T05:28:54.0628466+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50772169"
+    },
+    "Type": 1,
+    "Title": "Attention Costs $100k",
+    "Url": "https://tornikeo.com/your-attention-costs-100k/",
+    "Description": "Attention Costs $100k",
+    "Metadata": {
+      "score": "513",
+      "author": "tornikeo",
+      "commentCount": "241"
+    },
+    "FetchedAt": "2026-12-05T14:58:12.6301435+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50772977"
+    },
+    "Type": 1,
+    "Title": "OpenSSH: \u0022switch default key type generated to ECDSA NISTP384\u0022",
+    "Url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "Description": "OpenSSH: \u0022switch default key type generated to ECDSA NISTP384\u0022",
+    "Metadata": {
+      "score": "70",
+      "author": "throw0101d",
+      "commentCount": "13"
+    },
+    "FetchedAt": "2026-12-05T14:58:12.6707674+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50770970"
+    },
+    "Type": 1,
+    "Title": "Google Play Integrity locks out alternative operating systems",
+    "Url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "Description": "Google Play Integrity locks out alternative operating systems",
+    "Metadata": {
+      "score": "459",
+      "author": "DeepLogin",
+      "commentCount": "206"
+    },
+    "FetchedAt": "2026-12-05T14:58:12.7046356+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50771319"
+    },
+    "Type": 1,
+    "Title": "California to require businesses to provide customers with human support",
+    "Url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "Description": "California to require businesses to provide customers with human support",
+    "Metadata": {
+      "score": "276",
+      "author": "DeepLogin",
+      "commentCount": "166"
+    },
+    "FetchedAt": "2026-12-05T14:58:12.735964+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50768834"
+    },
+    "Type": 1,
+    "Title": "My OpenAI Dot made a discovery without me asking",
+    "Url": "https://echo.ls/dots-cwc/",
+    "Description": "My OpenAI Dot made a discovery without me asking",
+    "Metadata": {
+      "score": "716",
+      "author": "maplet",
+      "commentCount": "356"
+    },
+    "FetchedAt": "2026-12-05T14:58:12.7672433+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50772881"
+    },
+    "Type": 1,
+    "Title": "OpenEMR Electronic Health Record Platform Under Siege",
+    "Url": "https://www.vulncheck.com/blog/openemr-under-siege",
+    "Description": "OpenEMR Electronic Health Record Platform Under Siege",
+    "Metadata": {
+      "score": "19",
+      "author": "ersinesen",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-05T14:58:12.7973918+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50773224"
+    },
+    "Type": 1,
+    "Title": "Why not rewrite ESLint in Rust?",
+    "Url": "https://github.com/eslint/eslint/discussions/21626",
+    "Description": "Why not rewrite ESLint in Rust?",
+    "Metadata": {
+      "score": "70",
+      "author": "ksec",
+      "commentCount": "65"
+    },
+    "FetchedAt": "2026-12-05T14:58:12.8296141+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50772972"
+    },
+    "Type": 1,
+    "Title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+    "Url": "https://github.com/microtun/microtun-boot",
+    "Description": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+    "Metadata": {
+      "score": "16",
+      "author": "dpeckett",
+      "commentCount": "4"
+    },
+    "FetchedAt": "2026-12-05T14:58:12.8613026+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50770393"
+    },
+    "Type": 1,
+    "Title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "Url": "https://bspicesim.com/",
+    "Description": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "Metadata": {
+      "score": "179",
+      "author": "zdw",
+      "commentCount": "61"
+    },
+    "FetchedAt": "2026-12-05T14:58:12.8918503+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50762585"
+    },
+    "Type": 1,
+    "Title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "Url": "https://an.dywa.ng/ecc.html",
+    "Description": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "Metadata": {
+      "score": "951",
+      "author": "cbeuw",
+      "commentCount": "639"
+    },
+    "FetchedAt": "2026-12-05T14:58:12.9222527+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50770896"
+    },
+    "Type": 1,
+    "Title": "NSA, NIST, and post-quantum cryptography",
+    "Url": "https://blog.cr.yp.to/20220805-nsa.html",
+    "Description": "NSA, NIST, and post-quantum cryptography",
+    "Metadata": {
+      "score": "162",
+      "author": "frostbyte64",
+      "commentCount": "18"
+    },
+    "FetchedAt": "2026-12-05T14:58:12.9540011+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50770612"
+    },
+    "Type": 1,
+    "Title": "FreeHand",
+    "Url": "https://microsoft.github.io/FreeHand/",
+    "Description": "FreeHand",
+    "Metadata": {
+      "score": "168",
+      "author": "jhack",
+      "commentCount": "80"
+    },
+    "FetchedAt": "2026-12-05T14:58:12.9854218+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50770294"
+    },
+    "Type": 1,
+    "Title": "What broke when I enabled PQC for Git and SSH",
+    "Url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "Description": "What broke when I enabled PQC for Git and SSH",
+    "Metadata": {
+      "score": "165",
+      "author": "tukHelix",
+      "commentCount": "65"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.0169475+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50723145"
+    },
+    "Type": 1,
+    "Title": "Making cement in seconds just needs a big microwave",
+    "Url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+    "Description": "Making cement in seconds just needs a big microwave",
+    "Metadata": {
+      "score": "67",
+      "author": "amooe",
+      "commentCount": "35"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.0471857+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50772813"
+    },
+    "Type": 1,
+    "Title": "Drop the FFN \u2013 A Column Attention Transformer for TinyStories",
+    "Url": "https://github.com/jiaminres/drop-the-ffn",
+    "Description": "Drop the FFN \u2013 A Column Attention Transformer for TinyStories",
+    "Metadata": {
+      "score": "9",
+      "author": "gaojiamin",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.0778681+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50773105"
+    },
+    "Type": 1,
+    "Title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "Url": "https://github.com/openai/mcpfs",
+    "Description": "OpenAI mcpfs: MCP Filesystem Tools",
+    "Metadata": {
+      "score": "6",
+      "author": "tosh",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.109884+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50773516"
+    },
+    "Type": 1,
+    "Title": "Website where an animated cat generates your password",
+    "Url": "https://www.catpassword.com",
+    "Description": "Website where an animated cat generates your password",
+    "Metadata": {
+      "score": "27",
+      "author": "thunderbong",
+      "commentCount": "8"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.1408519+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50769052"
+    },
+    "Type": 1,
+    "Title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "Url": "https://andonlabs.com/evals/mmm-bench",
+    "Description": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "Metadata": {
+      "score": "194",
+      "author": "lukaspetersson",
+      "commentCount": "116"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.1830341+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50762368"
+    },
+    "Type": 1,
+    "Title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "Url": "https://cleanyour.tv",
+    "Description": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "Metadata": {
+      "score": "569",
+      "author": "kls0e",
+      "commentCount": "190"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.2144274+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50767789"
+    },
+    "Type": 1,
+    "Title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
+    "Url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "Description": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
+    "Metadata": {
+      "score": "318",
+      "author": "lumpa",
+      "commentCount": "111"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.2451022+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50773113"
+    },
+    "Type": 1,
+    "Title": "EmuStudio 0.50 \u2013 write and debug code on vintage computers",
+    "Url": "https://www.emustudio.net/",
+    "Description": "EmuStudio 0.50 \u2013 write and debug code on vintage computers",
+    "Metadata": {
+      "score": "7",
+      "author": "vbmacher",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.2772915+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50764235"
+    },
+    "Type": 1,
+    "Title": "Into which trinitarian heresy hath ye fallen?",
+    "Url": "https://blesswrong.com",
+    "Description": "Into which trinitarian heresy hath ye fallen?",
+    "Metadata": {
+      "score": "543",
+      "author": "rachelshu",
+      "commentCount": "397"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.3090933+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50767519"
+    },
+    "Type": 1,
+    "Title": "OpenAI\u0027s matrix multiplication paper solved a harder problem in computer science",
+    "Url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;vNsW4\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;vNsW4\u003C/a\u003E",
+    "Metadata": {
+      "score": "223",
+      "author": "shinryuu",
+      "commentCount": "49"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.3423586+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50757517"
+    },
+    "Type": 1,
+    "Title": "Intellectual Debt After Generative AI",
+    "Url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "Description": "Intellectual Debt After Generative AI",
+    "Metadata": {
+      "score": "629",
+      "author": "theanonymousone",
+      "commentCount": "419"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.3725992+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50772373"
+    },
+    "Type": 1,
+    "Title": "I\u0027m Done Playing with My Python",
+    "Url": "https://grandimam.net/posts/i-m-done-playing-with-my-python/",
+    "Description": "I\u0027m Done Playing with My Python",
+    "Metadata": {
+      "score": "14",
+      "author": "grandimam",
+      "commentCount": "12"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.4027929+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50769304"
+    },
+    "Type": 1,
+    "Title": "Tinybrowser: A browser running directly in the browser",
+    "Url": "https://tinybrowser.ericc.ch/",
+    "Description": "Tinybrowser: A browser running directly in the browser",
+    "Metadata": {
+      "score": "153",
+      "author": "auraham",
+      "commentCount": "57"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.4331554+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50772179"
+    },
+    "Type": 1,
+    "Title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+    "Url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+    "Description": "My second-hand 5G router came with a Tailscale backdoor named after me",
+    "Metadata": {
+      "score": "155",
+      "author": "siguiriya",
+      "commentCount": "78"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.4635544+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50764475"
+    },
+    "Type": 1,
+    "Title": "Claude still falls for old jailbreak exploits",
+    "Url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "Description": "Claude still falls for old jailbreak exploits",
+    "Metadata": {
+      "score": "384",
+      "author": "speckx",
+      "commentCount": "226"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.4940964+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50756246"
+    },
+    "Type": 1,
+    "Title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder",
+    "Url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/",
+    "Description": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder",
+    "Metadata": {
+      "score": "4",
+      "author": "HowardLien",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.5252947+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50773686"
+    },
+    "Type": 1,
+    "Title": "Claude refuses to share information on Dario Amodei\u0027s wife",
+    "Url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+    "Description": "Claude refuses to share information on Dario Amodei\u0027s wife",
+    "Metadata": {
+      "score": "21",
+      "author": "mgh2",
+      "commentCount": "3"
+    },
+    "FetchedAt": "2026-12-05T14:58:13.5577348+00:00"
   }
 ]
