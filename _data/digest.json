@@ -1,0 +1,593 @@
+{
+  "Id": "2026-12-05",
+  "GeneratedAt": "2026-12-05T06:24:06.505187+00:00",
+  "Items": [
+    {
+      "SourceRef": {
+        "Value": "github:bitcoin/bitcoin"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Bitcoin Core integration/staging tree"
+      },
+      "Description": "Bitcoin Core integration/staging tree",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:thesysdev/openui"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The Open Standard for Generative UI"
+      },
+      "Description": "The Open Standard for Generative UI",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:andrewyng/openworker"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": ""
+      },
+      "Description": "",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:Universidade-Livre/ciencia-da-computacao"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\uD83C\uDF93 Um caminho para a educa\u00E7\u00E3o autodidata em Ci\u00EAncia da Computa\u00E7\u00E3o!"
+      },
+      "Description": "\uD83C\uDF93 Um caminho para a educa\u00E7\u00E3o autodidata em Ci\u00EAncia da Computa\u00E7\u00E3o!",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:ravindu644/Droidspaces-OSS"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perform"
+      },
+      "Description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:BitterSecurity/Decepticon"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Autonomous Hacking Agent for Red Team"
+      },
+      "Description": "Autonomous Hacking Agent for Red Team",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:cursor/plugins"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Cursor plugin specification and official plugins"
+      },
+      "Description": "Cursor plugin specification and official plugins",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:ChromeDevTools/chrome-devtools-mcp"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Chrome DevTools for coding agents"
+      },
+      "Description": "Chrome DevTools for coding agents",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:TauricResearch/TradingAgents"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "TradingAgents: Towards Agentic Finance Research"
+      },
+      "Description": "TradingAgents: Towards Agentic Finance Research",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50768834"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "My OpenAI Dot made a discovery without me asking"
+      },
+      "Description": "My OpenAI Dot made a discovery without me asking",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50769342"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;openai\u0026#x2F;math\u0026#x2F;tree\u0026#x2F;main\u0026#x2F;preprints\u0026#x2F;Exotic-four-spheres-"
+      },
+      "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;openai\u0026#x2F;math\u0026#x2F;tree\u0026#x2F;main\u0026#x2F;preprints\u0026#x2F;Exotic-four-spheres-detected-by-Khovanov-homology-",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50762585"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
+      },
+      "Description": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50769052"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world"
+      },
+      "Description": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50769304"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Tinybrowser: A browser running directly in the browser"
+      },
+      "Description": "Tinybrowser: A browser running directly in the browser",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50767789"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519"
+      },
+      "Description": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50767519"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;vNsW4\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;vNsW4\u003C/a\u003E"
+      },
+      "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;vNsW4\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;vNsW4\u003C/a\u003E",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50762368"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV"
+      },
+      "Description": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50764235"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Into which trinitarian heresy hath ye fallen?"
+      },
+      "Description": "Into which trinitarian heresy hath ye fallen?",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50770294"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "What broke when I enabled PQC for Git and SSH"
+      },
+      "Description": "What broke when I enabled PQC for Git and SSH",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50764475"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Claude still falls for old jailbreak exploits"
+      },
+      "Description": "Claude still falls for old jailbreak exploits",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50764364"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;oaklandside.org\u0026#x2F;2026\u0026#x2F;06\u0026#x2F;15\u0026#x2F;pratum-eviction-occult-books-for-sale-oakland\u0026"
+      },
+      "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;oaklandside.org\u0026#x2F;2026\u0026#x2F;06\u0026#x2F;15\u0026#x2F;pratum-eviction-occult-books-for-sale-oakland\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50748207"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The Demise of Deno"
+      },
+      "Description": "The Demise of Deno",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50764602"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Our next chapter: Thunderbird Technologies Corporation"
+      },
+      "Description": "Our next chapter: Thunderbird Technologies Corporation",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50757517"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Intellectual Debt After Generative AI"
+      },
+      "Description": "Intellectual Debt After Generative AI",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50729878"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA"
+      },
+      "Description": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50739109"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Boris and Tibo: Silicon Valley Embraces the Franchise Player"
+      },
+      "Description": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50765700"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Measuring model capabilities for pacing the frontier"
+      },
+      "Description": "Measuring model capabilities for pacing the frontier",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50764457"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Open Source Volumetric Capture"
+      },
+      "Description": "Open Source Volumetric Capture",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50767100"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "I just heard from a reliable source that ECC P-256 was broken"
+      },
+      "Description": "I just heard from a reliable source that ECC P-256 was broken",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50729996"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Snowflake bill has a quiet line for every copy"
+      },
+      "Description": "Snowflake bill has a quiet line for every copy",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50763084"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The spectrum between coding and vibe coding"
+      },
+      "Description": "The spectrum between coding and vibe coding",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50758542"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "An OS with no threads: The Actor Model"
+      },
+      "Description": "An OS with no threads: The Actor Model",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50759568"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Got PQC?"
+      },
+      "Description": "Got PQC?",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50765213"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Rust (game) is being rewritten in C#"
+      },
+      "Description": "Rust (game) is being rewritten in C#",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50762625"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.\u003Cp\u003EPandoc ships as a 195 MB binary, and pr"
+      },
+      "Description": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.\u003Cp\u003EPandoc ships as a 195 MB binary, and producing PDFs usually requires ",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50764816"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Darling: Steam, WebKit and the Road to Mac OS 9"
+      },
+      "Description": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50767641"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
+      },
+      "Description": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50761885"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Wax: A User-Friendly Syntax for WebAssembly"
+      },
+      "Description": "Wax: A User-Friendly Syntax for WebAssembly",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50757548"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Avoiding embarrassment is getting expensive"
+      },
+      "Description": "Avoiding embarrassment is getting expensive",
+      "Suitability": "",
+      "Score": 0
+    }
+  ],
+  "Summary": "\u4ECA\u65E5\u5171 39 \u6761\u6280\u672F\u8D44\u8BAF\uFF0C\u6700\u9AD8\u8BC4\u5206 0/10",
+  "Status": 1
+}
