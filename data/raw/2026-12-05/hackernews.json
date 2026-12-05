@@ -301,36 +301,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:50772977"
-    },
-    "Type": 1,
-    "Title": "OpenSSH: \u0022switch default key type generated to ECDSA NISTP384\u0022",
-    "Url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-    "Description": "OpenSSH: \u0022switch default key type generated to ECDSA NISTP384\u0022",
-    "Metadata": {
-      "score": "70",
-      "author": "throw0101d",
-      "commentCount": "13"
-    },
-    "FetchedAt": "2026-12-05T14:58:12.6707674+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50770970"
-    },
-    "Type": 1,
-    "Title": "Google Play Integrity locks out alternative operating systems",
-    "Url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-    "Description": "Google Play Integrity locks out alternative operating systems",
-    "Metadata": {
-      "score": "459",
-      "author": "DeepLogin",
-      "commentCount": "206"
-    },
-    "FetchedAt": "2026-12-05T14:58:12.7046356+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50771319"
     },
     "Type": 1,
@@ -358,36 +328,6 @@
       "commentCount": "356"
     },
     "FetchedAt": "2026-12-05T14:58:12.7672433+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50772881"
-    },
-    "Type": 1,
-    "Title": "OpenEMR Electronic Health Record Platform Under Siege",
-    "Url": "https://www.vulncheck.com/blog/openemr-under-siege",
-    "Description": "OpenEMR Electronic Health Record Platform Under Siege",
-    "Metadata": {
-      "score": "19",
-      "author": "ersinesen",
-      "commentCount": "0"
-    },
-    "FetchedAt": "2026-12-05T14:58:12.7973918+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50773224"
-    },
-    "Type": 1,
-    "Title": "Why not rewrite ESLint in Rust?",
-    "Url": "https://github.com/eslint/eslint/discussions/21626",
-    "Description": "Why not rewrite ESLint in Rust?",
-    "Metadata": {
-      "score": "70",
-      "author": "ksec",
-      "commentCount": "65"
-    },
-    "FetchedAt": "2026-12-05T14:58:12.8296141+00:00"
   },
   {
     "ExternalId": {
@@ -451,21 +391,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:50770612"
-    },
-    "Type": 1,
-    "Title": "FreeHand",
-    "Url": "https://microsoft.github.io/FreeHand/",
-    "Description": "FreeHand",
-    "Metadata": {
-      "score": "168",
-      "author": "jhack",
-      "commentCount": "80"
-    },
-    "FetchedAt": "2026-12-05T14:58:12.9854218+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50770294"
     },
     "Type": 1,
@@ -508,21 +433,6 @@
       "commentCount": "1"
     },
     "FetchedAt": "2026-12-05T14:58:13.0778681+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50773105"
-    },
-    "Type": 1,
-    "Title": "OpenAI mcpfs: MCP Filesystem Tools",
-    "Url": "https://github.com/openai/mcpfs",
-    "Description": "OpenAI mcpfs: MCP Filesystem Tools",
-    "Metadata": {
-      "score": "6",
-      "author": "tosh",
-      "commentCount": "0"
-    },
-    "FetchedAt": "2026-12-05T14:58:13.109884+00:00"
   },
   {
     "ExternalId": {
@@ -733,5 +643,455 @@
       "commentCount": "3"
     },
     "FetchedAt": "2026-12-05T14:58:13.5577348+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50775641"
+    },
+    "Type": 1,
+    "Title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "Url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;openai.com\u0026#x2F;index\u0026#x2F;joint-statement-recent-advances-cryptography\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;openai.com\u0026#x2F;index\u0026#x2F;joint-statement-recent-advances-cry...\u003C/a\u003E",
+    "Metadata": {
+      "score": "792",
+      "author": "aghuang",
+      "commentCount": "596"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.3254116+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50778049"
+    },
+    "Type": 1,
+    "Title": "OpenBridge, a modern standard for industrial UIs",
+    "Url": "https://www.openbridge.no",
+    "Description": "OpenBridge, a modern standard for industrial UIs",
+    "Metadata": {
+      "score": "103",
+      "author": "starkparker",
+      "commentCount": "11"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.3746321+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50776787"
+    },
+    "Type": 1,
+    "Title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+    "Url": "https://dreamstation.systems/personal/dkimdebian.html",
+    "Description": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+    "Metadata": {
+      "score": "136",
+      "author": "robinpie",
+      "commentCount": "23"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.4250181+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50778105"
+    },
+    "Type": 1,
+    "Title": "RSS Still Works",
+    "Url": "https://toolbox.rss.here.now/",
+    "Description": "RSS Still Works",
+    "Metadata": {
+      "score": "175",
+      "author": "DeepLogin",
+      "commentCount": "71"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.4738853+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50777899"
+    },
+    "Type": 1,
+    "Title": "I\u0027m Archiving the GTK Bindings",
+    "Url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+    "Description": "I\u0027m Archiving the GTK Bindings",
+    "Metadata": {
+      "score": "46",
+      "author": "ht_th",
+      "commentCount": "23"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.524174+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50772977"
+    },
+    "Type": 1,
+    "Title": "OpenSSH: \u0022switch default key type generated to ECDSA NISTP384\u0022",
+    "Url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;www.undeadly.org\u0026#x2F;cgi?action=article;sid=20261205121940\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;www.undeadly.org\u0026#x2F;cgi?action=article;sid=202612051219...\u003C/a\u003E\u003Cp\u003E\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;web.archive.org\u0026#x2F;web\u0026#x2F;20261205154533\u0026#x2F;https:\u0026#x2F;\u0026#x2F;www.undeadly.org\u0026#x2F;cgi?action=article;sid=20261205121940\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;web.archive.org\u0026#x2F;web\u0026#x2F;20261205154533\u0026#x2F;https:\u0026#x2F;\u0026#x2F;www.undea...\u003C/a\u003E",
+    "Metadata": {
+      "score": "506",
+      "author": "throw0101d",
+      "commentCount": "261"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.5747093+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50774578"
+    },
+    "Type": 1,
+    "Title": "Mistral Vibe: The coding agent for chonky codebases",
+    "Url": "https://mistral.ai/products/vibe/",
+    "Description": "Mistral Vibe: The coding agent for chonky codebases",
+    "Metadata": {
+      "score": "288",
+      "author": "doener",
+      "commentCount": "107"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.6238492+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50777765"
+    },
+    "Type": 1,
+    "Title": "Cryptography rumors are getting more specific",
+    "Url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+    "Description": "Cryptography rumors are getting more specific",
+    "Metadata": {
+      "score": "57",
+      "author": "christophetd",
+      "commentCount": "32"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.6736413+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50778103"
+    },
+    "Type": 1,
+    "Title": "Royal Society Publishing Photography Competition Finalists 2026",
+    "Url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+    "Description": "Royal Society Publishing Photography Competition Finalists 2026",
+    "Metadata": {
+      "score": "28",
+      "author": "gnabgib",
+      "commentCount": "3"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.7223234+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50777858"
+    },
+    "Type": 1,
+    "Title": "Science Fiction for People Who Hate Science Fiction",
+    "Url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+    "Description": "Science Fiction for People Who Hate Science Fiction",
+    "Metadata": {
+      "score": "42",
+      "author": "rdmuser",
+      "commentCount": "60"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.7722516+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50775795"
+    },
+    "Type": 1,
+    "Title": "Yes, P-256 is probably cooked",
+    "Url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+    "Description": "Yes, P-256 is probably cooked",
+    "Metadata": {
+      "score": "175",
+      "author": "int08h",
+      "commentCount": "88"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.8417336+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50776982"
+    },
+    "Type": 1,
+    "Title": "The need for at least a third mobile OS option",
+    "Url": "https://blog.ovalerio.net/archives/3359",
+    "Description": "The need for at least a third mobile OS option",
+    "Metadata": {
+      "score": "67",
+      "author": "brazukadev",
+      "commentCount": "46"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.8903738+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50777949"
+    },
+    "Type": 1,
+    "Title": "Brazil Sends Google the Bill for YouTube\u0027s Fake AI Doctors",
+    "Url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "Description": "Brazil Sends Google the Bill for YouTube\u0027s Fake AI Doctors",
+    "Metadata": {
+      "score": "117",
+      "author": "gnabgib",
+      "commentCount": "32"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.9502133+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50743213"
+    },
+    "Type": 1,
+    "Title": "Proof-oriented programming in Verus vs. Lean",
+    "Url": "https://willcrichton.net/notes/verus-lean-bitset/",
+    "Description": "Proof-oriented programming in Verus vs. Lean",
+    "Metadata": {
+      "score": "21",
+      "author": "fanf2",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-05T23:39:53.9990974+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50722754"
+    },
+    "Type": 1,
+    "Title": "Celestial Navigation",
+    "Url": "https://calebkruse.com/10-projects/sextant/",
+    "Description": "Celestial Navigation",
+    "Metadata": {
+      "score": "7",
+      "author": "oliverkwebb",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.0477081+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50777628"
+    },
+    "Type": 1,
+    "Title": "Anthropic is not living up to its ideals",
+    "Url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "Description": "Anthropic is not living up to its ideals",
+    "Metadata": {
+      "score": "213",
+      "author": "eatitraw",
+      "commentCount": "141"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.0977858+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50777717"
+    },
+    "Type": 1,
+    "Title": "All-Attention Transformer",
+    "Url": "https://arxiv.org/abs/1907.01470",
+    "Description": "All-Attention Transformer",
+    "Metadata": {
+      "score": "22",
+      "author": "E-Reverance",
+      "commentCount": "5"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.1465194+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50773224"
+    },
+    "Type": 1,
+    "Title": "Why not rewrite ESLint in Rust?",
+    "Url": "https://github.com/eslint/eslint/discussions/21626",
+    "Description": "Why not rewrite ESLint in Rust?",
+    "Metadata": {
+      "score": "212",
+      "author": "ksec",
+      "commentCount": "202"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.1972797+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50773867"
+    },
+    "Type": 1,
+    "Title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "Url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "Description": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "Metadata": {
+      "score": "98",
+      "author": "rbanffy",
+      "commentCount": "42"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.2508873+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50773827"
+    },
+    "Type": 1,
+    "Title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+    "Url": "https://rlvrbook.com/",
+    "Description": "Reinforcement Learning from Verifiable Rewards (eBook)",
+    "Metadata": {
+      "score": "99",
+      "author": "jonbaer",
+      "commentCount": "12"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.3005834+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50772881"
+    },
+    "Type": 1,
+    "Title": "OpenEMR Electronic Health Record Platform Under Siege",
+    "Url": "https://www.vulncheck.com/blog/openemr-under-siege",
+    "Description": "OpenEMR Electronic Health Record Platform Under Siege",
+    "Metadata": {
+      "score": "122",
+      "author": "ersinesen",
+      "commentCount": "46"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.3495137+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50773386"
+    },
+    "Type": 1,
+    "Title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+    "Url": "https://kidger.site/thoughts/just-know-stuff/",
+    "Description": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+    "Metadata": {
+      "score": "81",
+      "author": "learner_yearner",
+      "commentCount": "38"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.3995657+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50770612"
+    },
+    "Type": 1,
+    "Title": "FreeHand",
+    "Url": "https://microsoft.github.io/FreeHand/",
+    "Description": "FreeHand",
+    "Metadata": {
+      "score": "374",
+      "author": "jhack",
+      "commentCount": "175"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.4568088+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50770970"
+    },
+    "Type": 1,
+    "Title": "Google Play Integrity locks out alternative operating systems",
+    "Url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "Description": "Google Play Integrity locks out alternative operating systems",
+    "Metadata": {
+      "score": "787",
+      "author": "DeepLogin",
+      "commentCount": "418"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.5079604+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50773105"
+    },
+    "Type": 1,
+    "Title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "Url": "https://github.com/openai/mcpfs",
+    "Description": "OpenAI mcpfs: MCP Filesystem Tools",
+    "Metadata": {
+      "score": "109",
+      "author": "tosh",
+      "commentCount": "57"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.5568928+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50778581"
+    },
+    "Type": 1,
+    "Title": "\u0022I Know Better Than You\u0022: Evaluating Silent Instruction Overrides \u2013 15 Models",
+    "Url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+    "Description": "\u0022I Know Better Than You\u0022: Evaluating Silent Instruction Overrides \u2013 15 Models",
+    "Metadata": {
+      "score": "3",
+      "author": "extraextra",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.6185707+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50778558"
+    },
+    "Type": 1,
+    "Title": "Literature and History: Assyriology, Religious Studies, and Classics",
+    "Url": "https://literatureandhistory.com/previous-seasons/",
+    "Description": "Literature and History: Assyriology, Religious Studies, and Classics",
+    "Metadata": {
+      "score": "4",
+      "author": "walterbell",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.6673644+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50778122"
+    },
+    "Type": 1,
+    "Title": "Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters",
+    "Url": "https://d20bench.com",
+    "Description": "Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters",
+    "Metadata": {
+      "score": "7",
+      "author": "johnpolacek",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.7181744+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50734761"
+    },
+    "Type": 1,
+    "Title": "Show HN: Scene.p10node \u2013 A handbook of camera angles, shots and film technique",
+    "Url": "https://scene.p10node.org/en",
+    "Description": "Show HN: Scene.p10node \u2013 A handbook of camera angles, shots and film technique",
+    "Metadata": {
+      "score": "138",
+      "author": "pierreneter",
+      "commentCount": "14"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.7678322+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50773480"
+    },
+    "Type": 1,
+    "Title": "A growing number of heists target cargoes of kit for data centres",
+    "Url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+    "Description": "A growing number of heists target cargoes of kit for data centres",
+    "Metadata": {
+      "score": "66",
+      "author": "edward",
+      "commentCount": "16"
+    },
+    "FetchedAt": "2026-12-05T23:39:54.8163646+00:00"
   }
 ]
