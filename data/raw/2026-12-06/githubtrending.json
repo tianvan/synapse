@@ -1,40 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "github:jundot/omlx"
-    },
-    "Type": 0,
-    "Title": "jundot/omlx",
-    "Url": "https://github.com/jundot/omlx",
-    "Description": "LLM inference server with continuous batching \u0026 SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
-    "Metadata": {
-      "owner": "jundot",
-      "repo": "omlx",
-      "language": "Python",
-      "stars": "81",
-      "topics": "apple-silicon, inference-server, llm, macos, mlx, openai-api"
-    },
-    "FetchedAt": "2026-12-06T05:05:37.1326546+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:bitcoin/bitcoin"
-    },
-    "Type": 0,
-    "Title": "bitcoin/bitcoin",
-    "Url": "https://github.com/bitcoin/bitcoin",
-    "Description": "Bitcoin Core integration/staging tree",
-    "Metadata": {
-      "owner": "bitcoin",
-      "repo": "bitcoin",
-      "language": "C\u002B\u002B",
-      "stars": "307",
-      "topics": "bitcoin, c-plus-plus, cryptocurrency, cryptography, p2p"
-    },
-    "FetchedAt": "2026-12-06T05:05:37.2902546+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:ggml-org/llama.cpp"
     },
     "Type": 0,
@@ -65,23 +31,6 @@
       "stars": "274"
     },
     "FetchedAt": "2026-12-06T05:05:37.642547+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:thesysdev/openui"
-    },
-    "Type": 0,
-    "Title": "thesysdev/openui",
-    "Url": "https://github.com/thesysdev/openui",
-    "Description": "The Open Standard for Generative UI",
-    "Metadata": {
-      "owner": "thesysdev",
-      "repo": "openui",
-      "language": "TypeScript",
-      "stars": "964",
-      "topics": "ag-ui, agent, agents, ai, generative-ui, javascript, langchain, llm, mastra, react"
-    },
-    "FetchedAt": "2026-12-06T05:05:37.7779589+00:00"
   },
   {
     "ExternalId": {
@@ -117,6 +66,56 @@
   },
   {
     "ExternalId": {
+      "Value": "github:bitcoin/bitcoin"
+    },
+    "Type": 0,
+    "Title": "bitcoin/bitcoin",
+    "Url": "https://github.com/bitcoin/bitcoin",
+    "Description": "Bitcoin Core integration/staging tree",
+    "Metadata": {
+      "owner": "bitcoin",
+      "repo": "bitcoin",
+      "language": "C\u002B\u002B",
+      "stars": "276",
+      "topics": "bitcoin, c-plus-plus, cryptocurrency, cryptography, p2p"
+    },
+    "FetchedAt": "2026-12-06T14:57:26.9982472+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:andrewyng/openworker"
+    },
+    "Type": 0,
+    "Title": "andrewyng/openworker",
+    "Url": "https://github.com/andrewyng/openworker",
+    "Description": "",
+    "Metadata": {
+      "owner": "andrewyng",
+      "repo": "openworker",
+      "language": "Python",
+      "stars": "423"
+    },
+    "FetchedAt": "2026-12-06T14:57:27.1753228+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:jundot/omlx"
+    },
+    "Type": 0,
+    "Title": "jundot/omlx",
+    "Url": "https://github.com/jundot/omlx",
+    "Description": "LLM inference server with continuous batching \u0026 SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+    "Metadata": {
+      "owner": "jundot",
+      "repo": "omlx",
+      "language": "Python",
+      "stars": "307",
+      "topics": "apple-silicon, inference-server, llm, macos, mlx, openai-api"
+    },
+    "FetchedAt": "2026-12-06T14:57:27.3074142+00:00"
+  },
+  {
+    "ExternalId": {
       "Value": "github:ChromeDevTools/chrome-devtools-mcp"
     },
     "Type": 0,
@@ -127,10 +126,43 @@
       "owner": "ChromeDevTools",
       "repo": "chrome-devtools-mcp",
       "language": "TypeScript",
-      "stars": "345",
+      "stars": "405",
       "topics": "browser, chrome, chrome-devtools, debugging, devtools, mcp, mcp-server, puppeteer"
     },
-    "FetchedAt": "2026-12-06T05:05:38.2317217+00:00"
+    "FetchedAt": "2026-12-06T14:57:27.4586657+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:RinDig/icm-architect"
+    },
+    "Type": 0,
+    "Title": "RinDig/icm-architect",
+    "Url": "https://github.com/RinDig/icm-architect",
+    "Description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "Metadata": {
+      "owner": "RinDig",
+      "repo": "icm-architect",
+      "language": "Python",
+      "stars": "2,810"
+    },
+    "FetchedAt": "2026-12-06T14:57:27.6447493+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:thesysdev/openui"
+    },
+    "Type": 0,
+    "Title": "thesysdev/openui",
+    "Url": "https://github.com/thesysdev/openui",
+    "Description": "The Open Standard for Generative UI",
+    "Metadata": {
+      "owner": "thesysdev",
+      "repo": "openui",
+      "language": "TypeScript",
+      "stars": "1,055",
+      "topics": "ag-ui, agent, agents, ai, generative-ui, javascript, langchain, llm, mastra, react"
+    },
+    "FetchedAt": "2026-12-06T14:57:27.805342+00:00"
   },
   {
     "ExternalId": {
@@ -144,9 +176,26 @@
       "owner": "ArnasDon",
       "repo": "wacrm",
       "language": "TypeScript",
-      "stars": "167",
+      "stars": "357",
       "topics": "crm, crm-template, mcp-server, nextjs, no-code, open-source-crm, sales-pipeline, self-hosted, shared-inbox, supabase, team-inbox, typescript, whatsapp, whatsapp-business-api, whatsapp-cloud-api, whatsapp-crm"
     },
-    "FetchedAt": "2026-12-06T05:05:38.3906578+00:00"
+    "FetchedAt": "2026-12-06T14:57:27.9945605+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:BitterSecurity/Decepticon"
+    },
+    "Type": 0,
+    "Title": "BitterSecurity/Decepticon",
+    "Url": "https://github.com/BitterSecurity/Decepticon",
+    "Description": "Autonomous Hacking Agent for Red Team",
+    "Metadata": {
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "language": "Python",
+      "stars": "73",
+      "topics": "agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting"
+    },
+    "FetchedAt": "2026-12-06T14:57:28.1611558+00:00"
   }
 ]

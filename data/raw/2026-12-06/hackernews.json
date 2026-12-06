@@ -1,156 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "hn:50780836"
-    },
-    "Type": 1,
-    "Title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-    "Url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-    "Description": "MAI Transcribe 2.5: The new frontier of speech recognition",
-    "Metadata": {
-      "score": "37",
-      "author": "gmays",
-      "commentCount": "4"
-    },
-    "FetchedAt": "2026-12-06T05:05:38.6973935+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50775641"
-    },
-    "Type": 1,
-    "Title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "Url": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;openai.com\u0026#x2F;index\u0026#x2F;joint-statement-recent-advances-cryptography\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;openai.com\u0026#x2F;index\u0026#x2F;joint-statement-recent-advances-cry...\u003C/a\u003E",
-    "Metadata": {
-      "score": "1012",
-      "author": "aghuang",
-      "commentCount": "701"
-    },
-    "FetchedAt": "2026-12-06T05:05:38.7539998+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50779419"
-    },
-    "Type": 1,
-    "Title": "The bitter lesson for agent memory",
-    "Url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-    "Description": "The bitter lesson for agent memory",
-    "Metadata": {
-      "score": "191",
-      "author": "tosh",
-      "commentCount": "66"
-    },
-    "FetchedAt": "2026-12-06T05:05:38.8069198+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50780145"
-    },
-    "Type": 1,
-    "Title": "Open Music Theory",
-    "Url": "https://viva.pressbooks.pub/openmusictheory/",
-    "Description": "Open Music Theory",
-    "Metadata": {
-      "score": "68",
-      "author": "gregsadetsky",
-      "commentCount": "13"
-    },
-    "FetchedAt": "2026-12-06T05:05:38.8540415+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50780204"
-    },
-    "Type": 1,
-    "Title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-    "Url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-    "Description": "Gaia unveils two-billion-star map of our galaxy and beyond",
-    "Metadata": {
-      "score": "40",
-      "author": "rexbee",
-      "commentCount": "11"
-    },
-    "FetchedAt": "2026-12-06T05:05:38.8872601+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50778976"
-    },
-    "Type": 1,
-    "Title": "I gave Claude a $100 drone and some instructions",
-    "Url": "https://oleksgorpynich.com/blog/claude-drone",
-    "Description": "I gave Claude a $100 drone and some instructions",
-    "Metadata": {
-      "score": "101",
-      "author": "oleksg",
-      "commentCount": "29"
-    },
-    "FetchedAt": "2026-12-06T05:05:38.9186859+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50779630"
-    },
-    "Type": 1,
-    "Title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-    "Url": "https://github.com/ActionRetro/nugget-linux",
-    "Description": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-    "Metadata": {
-      "score": "88",
-      "author": "hochmartinez",
-      "commentCount": "23"
-    },
-    "FetchedAt": "2026-12-06T05:05:39.0503292+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50778049"
-    },
-    "Type": 1,
-    "Title": "OpenBridge, a modern standard for industrial UIs",
-    "Url": "https://www.openbridge.no",
-    "Description": "OpenBridge, a modern standard for industrial UIs",
-    "Metadata": {
-      "score": "237",
-      "author": "starkparker",
-      "commentCount": "48"
-    },
-    "FetchedAt": "2026-12-06T05:05:39.0981201+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50780294"
-    },
-    "Type": 1,
-    "Title": "Plato\u0027s Key-a rotation and a global scale let an LLM use other\u0027s representations",
-    "Url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-    "Description": "Plato\u0027s Key-a rotation and a global scale let an LLM use other\u0027s representations",
-    "Metadata": {
-      "score": "26",
-      "author": "tomrod",
-      "commentCount": "1"
-    },
-    "FetchedAt": "2026-12-06T05:05:39.1479948+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50727227"
-    },
-    "Type": 1,
-    "Title": "Two-Photon Mesoscope",
-    "Url": "https://github.com/benkrasnow/Two_photon_mesoscope",
-    "Description": "Two-Photon Mesoscope",
-    "Metadata": {
-      "score": "10",
-      "author": "tobr",
-      "commentCount": "1"
-    },
-    "FetchedAt": "2026-12-06T05:05:39.3374137+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50772977"
     },
     "Type": 1,
@@ -166,21 +16,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:50776982"
-    },
-    "Type": 1,
-    "Title": "The need for at least a third mobile OS option",
-    "Url": "https://blog.ovalerio.net/archives/3359",
-    "Description": "The need for at least a third mobile OS option",
-    "Metadata": {
-      "score": "173",
-      "author": "brazukadev",
-      "commentCount": "134"
-    },
-    "FetchedAt": "2026-12-06T05:05:39.5968616+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50761662"
     },
     "Type": 1,
@@ -193,66 +28,6 @@
       "commentCount": "40"
     },
     "FetchedAt": "2026-12-06T05:05:39.7056869+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50774578"
-    },
-    "Type": 1,
-    "Title": "Mistral Vibe: The coding agent for chonky codebases",
-    "Url": "https://mistral.ai/products/vibe/",
-    "Description": "Mistral Vibe: The coding agent for chonky codebases",
-    "Metadata": {
-      "score": "357",
-      "author": "doener",
-      "commentCount": "127"
-    },
-    "FetchedAt": "2026-12-06T05:05:39.7424703+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50717499"
-    },
-    "Type": 1,
-    "Title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-    "Url": "https://github.com/baidu/Unlimited-SVG/",
-    "Description": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-    "Metadata": {
-      "score": "23",
-      "author": "tingletech",
-      "commentCount": "0"
-    },
-    "FetchedAt": "2026-12-06T05:05:39.7886556+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50776787"
-    },
-    "Type": 1,
-    "Title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-    "Url": "https://dreamstation.systems/personal/dkimdebian.html",
-    "Description": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-    "Metadata": {
-      "score": "192",
-      "author": "robinpie",
-      "commentCount": "32"
-    },
-    "FetchedAt": "2026-12-06T05:05:39.8413824+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50775795"
-    },
-    "Type": 1,
-    "Title": "Yes, P-256 is probably cooked",
-    "Url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-    "Description": "Yes, P-256 is probably cooked",
-    "Metadata": {
-      "score": "266",
-      "author": "int08h",
-      "commentCount": "144"
-    },
-    "FetchedAt": "2026-12-06T05:05:39.8736733+00:00"
   },
   {
     "ExternalId": {
@@ -448,5 +223,455 @@
       "commentCount": "11"
     },
     "FetchedAt": "2026-12-06T05:05:40.277551+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50783316"
+    },
+    "Type": 1,
+    "Title": "Local models are good enough now",
+    "Url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "Description": "Local models are good enough now",
+    "Metadata": {
+      "score": "87",
+      "author": "potluri",
+      "commentCount": "33"
+    },
+    "FetchedAt": "2026-12-06T14:57:28.691829+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50716565"
+    },
+    "Type": 1,
+    "Title": "How Hot Are Mitochondria?",
+    "Url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+    "Description": "How Hot Are Mitochondria?",
+    "Metadata": {
+      "score": "106",
+      "author": "mleighton",
+      "commentCount": "20"
+    },
+    "FetchedAt": "2026-12-06T14:57:28.7458539+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50781297"
+    },
+    "Type": 1,
+    "Title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "Url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "Description": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "Metadata": {
+      "score": "292",
+      "author": "weeha",
+      "commentCount": "79"
+    },
+    "FetchedAt": "2026-12-06T14:57:28.8005212+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50783703"
+    },
+    "Type": 1,
+    "Title": "LLM UI Smells and How to Avoid Them",
+    "Url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "Description": "LLM UI Smells and How to Avoid Them",
+    "Metadata": {
+      "score": "90",
+      "author": "supermatt",
+      "commentCount": "47"
+    },
+    "FetchedAt": "2026-12-06T14:57:28.8547236+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50775641"
+    },
+    "Type": 1,
+    "Title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "Url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;openai.com\u0026#x2F;index\u0026#x2F;joint-statement-recent-advances-cryptography\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;openai.com\u0026#x2F;index\u0026#x2F;joint-statement-recent-advances-cry...\u003C/a\u003E",
+    "Metadata": {
+      "score": "1168",
+      "author": "aghuang",
+      "commentCount": "776"
+    },
+    "FetchedAt": "2026-12-06T14:57:28.9112115+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50780836"
+    },
+    "Type": 1,
+    "Title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "Url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "Description": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "Metadata": {
+      "score": "314",
+      "author": "gmays",
+      "commentCount": "99"
+    },
+    "FetchedAt": "2026-12-06T14:57:28.9754226+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50722008"
+    },
+    "Type": 1,
+    "Title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+    "Url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+    "Description": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+    "Metadata": {
+      "score": "270",
+      "author": "ColinWright",
+      "commentCount": "54"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.0291099+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50781605"
+    },
+    "Type": 1,
+    "Title": "Minisign 2 Is Here",
+    "Url": "https://00f.net/2026/12/04/minisign2/",
+    "Description": "Minisign 2 Is Here",
+    "Metadata": {
+      "score": "135",
+      "author": "chmaynard",
+      "commentCount": "15"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.0871112+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50781892"
+    },
+    "Type": 1,
+    "Title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "Url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+    "Description": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "Metadata": {
+      "score": "194",
+      "author": "lucamark",
+      "commentCount": "97"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.1408437+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50728683"
+    },
+    "Type": 1,
+    "Title": "Evidence for the Tomb of Alexander the Great at Alexandria\u0027s Shallalat Gardens",
+    "Url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+    "Description": "Evidence for the Tomb of Alexander the Great at Alexandria\u0027s Shallalat Gardens",
+    "Metadata": {
+      "score": "90",
+      "author": "tsaki",
+      "commentCount": "6"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.1957861+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50780204"
+    },
+    "Type": 1,
+    "Title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "Url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "Description": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "Metadata": {
+      "score": "249",
+      "author": "rexbee",
+      "commentCount": "95"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.2516406+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50779419"
+    },
+    "Type": 1,
+    "Title": "The bitter lesson for agent memory",
+    "Url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "Description": "The bitter lesson for agent memory",
+    "Metadata": {
+      "score": "421",
+      "author": "tosh",
+      "commentCount": "138"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.3066278+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50726214"
+    },
+    "Type": 1,
+    "Title": "Variable-Length Integers in Go",
+    "Url": "https://kmcd.dev/posts/variable-length-integers/",
+    "Description": "Variable-Length Integers in Go",
+    "Metadata": {
+      "score": "5",
+      "author": "ingve",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.3623265+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50778049"
+    },
+    "Type": 1,
+    "Title": "OpenBridge, a modern standard for industrial UIs",
+    "Url": "https://www.openbridge.no",
+    "Description": "OpenBridge, a modern standard for industrial UIs",
+    "Metadata": {
+      "score": "388",
+      "author": "starkparker",
+      "commentCount": "90"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.4171366+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50776982"
+    },
+    "Type": 1,
+    "Title": "The need for at least a third mobile OS option",
+    "Url": "https://blog.ovalerio.net/archives/3359",
+    "Description": "The need for at least a third mobile OS option",
+    "Metadata": {
+      "score": "352",
+      "author": "brazukadev",
+      "commentCount": "289"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.4729371+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50783448"
+    },
+    "Type": 1,
+    "Title": "An Antikythera Field Trip",
+    "Url": "https://analogue.press/p/an-antikythera-field-trip",
+    "Description": "An Antikythera Field Trip",
+    "Metadata": {
+      "score": "9",
+      "author": "jkly",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.5276483+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50755200"
+    },
+    "Type": 1,
+    "Title": "Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
+    "Url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+    "Description": "Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
+    "Metadata": {
+      "score": "154",
+      "author": "froh",
+      "commentCount": "46"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.5812925+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50719589"
+    },
+    "Type": 1,
+    "Title": "Dexterity assessment of hospital workers: prospective comparative study",
+    "Url": "https://www.bmj.com/content/387/bmj-2024-081814",
+    "Description": "Dexterity assessment of hospital workers: prospective comparative study",
+    "Metadata": {
+      "score": "9",
+      "author": "ot",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.6357887+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50778976"
+    },
+    "Type": 1,
+    "Title": "I gave Claude a $100 drone and some instructions",
+    "Url": "https://oleksgorpynich.com/blog/claude-drone",
+    "Description": "I gave Claude a $100 drone and some instructions",
+    "Metadata": {
+      "score": "267",
+      "author": "oleksg",
+      "commentCount": "100"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.6918314+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50765632"
+    },
+    "Type": 1,
+    "Title": "The Busy Beaver Frontier (2020) [pdf]",
+    "Url": "https://www.scottaaronson.com/papers/bb.pdf",
+    "Description": "The Busy Beaver Frontier (2020) [pdf]",
+    "Metadata": {
+      "score": "22",
+      "author": "srcreigh",
+      "commentCount": "3"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.7451563+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50780145"
+    },
+    "Type": 1,
+    "Title": "Open Music Theory",
+    "Url": "https://viva.pressbooks.pub/openmusictheory/",
+    "Description": "Open Music Theory",
+    "Metadata": {
+      "score": "210",
+      "author": "gregsadetsky",
+      "commentCount": "64"
+    },
+    "FetchedAt": "2026-12-06T14:57:29.8320335+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50743840"
+    },
+    "Type": 1,
+    "Title": "Handling dates and times in SQL queries with PostgreSQL",
+    "Url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
+    "Description": "Handling dates and times in SQL queries with PostgreSQL",
+    "Metadata": {
+      "score": "21",
+      "author": "metfan",
+      "commentCount": "13"
+    },
+    "FetchedAt": "2026-12-06T14:57:30.0132938+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50779630"
+    },
+    "Type": 1,
+    "Title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "Url": "https://github.com/ActionRetro/nugget-linux",
+    "Description": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "Metadata": {
+      "score": "170",
+      "author": "hochmartinez",
+      "commentCount": "45"
+    },
+    "FetchedAt": "2026-12-06T14:57:30.0875655+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50774578"
+    },
+    "Type": 1,
+    "Title": "Mistral Vibe: The coding agent for chonky codebases",
+    "Url": "https://mistral.ai/products/vibe/",
+    "Description": "Mistral Vibe: The coding agent for chonky codebases",
+    "Metadata": {
+      "score": "450",
+      "author": "doener",
+      "commentCount": "152"
+    },
+    "FetchedAt": "2026-12-06T14:57:30.1448265+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50781441"
+    },
+    "Type": 1,
+    "Title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+    "Url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+    "Description": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+    "Metadata": {
+      "score": "40",
+      "author": "sucuri2",
+      "commentCount": "22"
+    },
+    "FetchedAt": "2026-12-06T14:57:30.2046586+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50775795"
+    },
+    "Type": 1,
+    "Title": "Yes, P-256 is probably cooked",
+    "Url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+    "Description": "Yes, P-256 is probably cooked",
+    "Metadata": {
+      "score": "372",
+      "author": "int08h",
+      "commentCount": "200"
+    },
+    "FetchedAt": "2026-12-06T14:57:30.2824742+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50717499"
+    },
+    "Type": 1,
+    "Title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+    "Url": "https://github.com/baidu/Unlimited-SVG/",
+    "Description": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+    "Metadata": {
+      "score": "107",
+      "author": "tingletech",
+      "commentCount": "11"
+    },
+    "FetchedAt": "2026-12-06T14:57:30.4072909+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50780294"
+    },
+    "Type": 1,
+    "Title": "Plato\u0027s Key-a rotation and a global scale let an LLM use other\u0027s representations",
+    "Url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "Description": "Plato\u0027s Key-a rotation and a global scale let an LLM use other\u0027s representations",
+    "Metadata": {
+      "score": "90",
+      "author": "tomrod",
+      "commentCount": "29"
+    },
+    "FetchedAt": "2026-12-06T14:57:30.4808943+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50776787"
+    },
+    "Type": 1,
+    "Title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+    "Url": "https://dreamstation.systems/personal/dkimdebian.html",
+    "Description": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+    "Metadata": {
+      "score": "226",
+      "author": "robinpie",
+      "commentCount": "37"
+    },
+    "FetchedAt": "2026-12-06T14:57:30.5419444+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50727227"
+    },
+    "Type": 1,
+    "Title": "Two-Photon Mesoscope",
+    "Url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+    "Description": "Two-Photon Mesoscope",
+    "Metadata": {
+      "score": "75",
+      "author": "tobr",
+      "commentCount": "9"
+    },
+    "FetchedAt": "2026-12-06T14:57:30.6086739+00:00"
   }
 ]
