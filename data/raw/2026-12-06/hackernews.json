@@ -226,36 +226,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:50783316"
-    },
-    "Type": 1,
-    "Title": "Local models are good enough now",
-    "Url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-    "Description": "Local models are good enough now",
-    "Metadata": {
-      "score": "87",
-      "author": "potluri",
-      "commentCount": "33"
-    },
-    "FetchedAt": "2026-12-06T14:57:28.691829+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50716565"
-    },
-    "Type": 1,
-    "Title": "How Hot Are Mitochondria?",
-    "Url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-    "Description": "How Hot Are Mitochondria?",
-    "Metadata": {
-      "score": "106",
-      "author": "mleighton",
-      "commentCount": "20"
-    },
-    "FetchedAt": "2026-12-06T14:57:28.7458539+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50781297"
     },
     "Type": 1,
@@ -268,21 +238,6 @@
       "commentCount": "79"
     },
     "FetchedAt": "2026-12-06T14:57:28.8005212+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50783703"
-    },
-    "Type": 1,
-    "Title": "LLM UI Smells and How to Avoid Them",
-    "Url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-    "Description": "LLM UI Smells and How to Avoid Them",
-    "Metadata": {
-      "score": "90",
-      "author": "supermatt",
-      "commentCount": "47"
-    },
-    "FetchedAt": "2026-12-06T14:57:28.8547236+00:00"
   },
   {
     "ExternalId": {
@@ -346,36 +301,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:50781892"
-    },
-    "Type": 1,
-    "Title": "Intel confirms Hyper-Threading flaw in several CPUs",
-    "Url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-    "Description": "Intel confirms Hyper-Threading flaw in several CPUs",
-    "Metadata": {
-      "score": "194",
-      "author": "lucamark",
-      "commentCount": "97"
-    },
-    "FetchedAt": "2026-12-06T14:57:29.1408437+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50728683"
-    },
-    "Type": 1,
-    "Title": "Evidence for the Tomb of Alexander the Great at Alexandria\u0027s Shallalat Gardens",
-    "Url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-    "Description": "Evidence for the Tomb of Alexander the Great at Alexandria\u0027s Shallalat Gardens",
-    "Metadata": {
-      "score": "90",
-      "author": "tsaki",
-      "commentCount": "6"
-    },
-    "FetchedAt": "2026-12-06T14:57:29.1957861+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50780204"
     },
     "Type": 1,
@@ -388,21 +313,6 @@
       "commentCount": "95"
     },
     "FetchedAt": "2026-12-06T14:57:29.2516406+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50779419"
-    },
-    "Type": 1,
-    "Title": "The bitter lesson for agent memory",
-    "Url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-    "Description": "The bitter lesson for agent memory",
-    "Metadata": {
-      "score": "421",
-      "author": "tosh",
-      "commentCount": "138"
-    },
-    "FetchedAt": "2026-12-06T14:57:29.3066278+00:00"
   },
   {
     "ExternalId": {
@@ -673,5 +583,455 @@
       "commentCount": "9"
     },
     "FetchedAt": "2026-12-06T14:57:30.6086739+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50784883"
+    },
+    "Type": 1,
+    "Title": "Making open-source models reliable research assistants for mathematicians",
+    "Url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "Description": "Making open-source models reliable research assistants for mathematicians",
+    "Metadata": {
+      "score": "725",
+      "author": "iamjs",
+      "commentCount": "278"
+    },
+    "FetchedAt": "2026-12-06T23:47:29.9208719+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50788058"
+    },
+    "Type": 1,
+    "Title": "Show HN: German Enigma Machine Walkthrough",
+    "Url": "https://raemond.com/enigma/",
+    "Description": "Show HN: German Enigma Machine Walkthrough",
+    "Metadata": {
+      "score": "57",
+      "author": "stingrae",
+      "commentCount": "6"
+    },
+    "FetchedAt": "2026-12-06T23:47:29.9990926+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50785014"
+    },
+    "Type": 1,
+    "Title": "Cracking the cryptogram in a Z\u00FCrich law firm\u0027s window",
+    "Url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+    "Description": "Cracking the cryptogram in a Z\u00FCrich law firm\u0027s window",
+    "Metadata": {
+      "score": "379",
+      "author": "thetrustworthy",
+      "commentCount": "66"
+    },
+    "FetchedAt": "2026-12-06T23:47:30.0511069+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50788025"
+    },
+    "Type": 1,
+    "Title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+    "Url": "https://github.com/matu6968/open-mt7601u-fw",
+    "Description": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+    "Metadata": {
+      "score": "37",
+      "author": "mateusz6768",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-12-06T23:47:30.1150369+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50716851"
+    },
+    "Type": 1,
+    "Title": "I randomly started caring about coconut water",
+    "Url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;natewooding.com\u0026#x2F;coconut-water-data.html\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;natewooding.com\u0026#x2F;coconut-water-data.html\u003C/a\u003E",
+    "Metadata": {
+      "score": "264",
+      "author": "mcbobgorge",
+      "commentCount": "177"
+    },
+    "FetchedAt": "2026-12-06T23:47:30.1609255+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50787943"
+    },
+    "Type": 1,
+    "Title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+    "Url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+    "Description": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+    "Metadata": {
+      "score": "36",
+      "author": "robrain",
+      "commentCount": "9"
+    },
+    "FetchedAt": "2026-12-06T23:47:30.2679409+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50785772"
+    },
+    "Type": 1,
+    "Title": "How fast can you break an elliptic curve?",
+    "Url": "https://ecdlp.live/",
+    "Description": "How fast can you break an elliptic curve?",
+    "Metadata": {
+      "score": "201",
+      "author": "grittygrease",
+      "commentCount": "60"
+    },
+    "FetchedAt": "2026-12-06T23:47:30.3374196+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50787332"
+    },
+    "Type": 1,
+    "Title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "Url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "Description": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "Metadata": {
+      "score": "338",
+      "author": "cdrnsf",
+      "commentCount": "191"
+    },
+    "FetchedAt": "2026-12-06T23:47:30.383561+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50783703"
+    },
+    "Type": 1,
+    "Title": "LLM UI smells and how to avoid them",
+    "Url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "Description": "LLM UI smells and how to avoid them",
+    "Metadata": {
+      "score": "620",
+      "author": "supermatt",
+      "commentCount": "270"
+    },
+    "FetchedAt": "2026-12-06T23:47:30.4270878+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50736518"
+    },
+    "Type": 1,
+    "Title": "Quantization Everywhere with Rotated Fourier Surrogate",
+    "Url": "https://arxiv.org/abs/2612.00568",
+    "Description": "Quantization Everywhere with Rotated Fourier Surrogate",
+    "Metadata": {
+      "score": "42",
+      "author": "E-Reverance",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-06T23:47:30.4719173+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50784058"
+    },
+    "Type": 1,
+    "Title": "Mt. Gox still hasn\u0027t finished paying creditors, 12 years on",
+    "Url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+    "Description": "Mt. Gox still hasn\u0027t finished paying creditors, 12 years on",
+    "Metadata": {
+      "score": "229",
+      "author": "martin_hansen",
+      "commentCount": "163"
+    },
+    "FetchedAt": "2026-12-06T23:47:30.5172013+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50762109"
+    },
+    "Type": 1,
+    "Title": "Chrome\u0027s P-256 CA distrust is about the intermediate\u0027s key, not your site key",
+    "Url": "https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html",
+    "Description": "Chrome\u0027s P-256 CA distrust is about the intermediate\u0027s key, not your site key",
+    "Metadata": {
+      "score": "20",
+      "author": "titusblair",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-06T23:47:30.6526463+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50787125"
+    },
+    "Type": 1,
+    "Title": "Learnings from running an LLM honeypot network",
+    "Url": "https://vectoral.com/blog/llm-honeypot-network",
+    "Description": "Learnings from running an LLM honeypot network",
+    "Metadata": {
+      "score": "50",
+      "author": "konnora",
+      "commentCount": "11"
+    },
+    "FetchedAt": "2026-12-06T23:47:30.8161547+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50716565"
+    },
+    "Type": 1,
+    "Title": "How Hot Are Mitochondria?",
+    "Url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+    "Description": "How Hot Are Mitochondria?",
+    "Metadata": {
+      "score": "281",
+      "author": "mleighton",
+      "commentCount": "111"
+    },
+    "FetchedAt": "2026-12-06T23:47:30.8937573+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50787980"
+    },
+    "Type": 1,
+    "Title": "Mainline Linux 7.1 on the $29 Cubie A7Z \u2013 Dual 4-Lane ISP and Open NPU",
+    "Url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+    "Description": "Mainline Linux 7.1 on the $29 Cubie A7Z \u2013 Dual 4-Lane ISP and Open NPU",
+    "Metadata": {
+      "score": "10",
+      "author": "tcmichals",
+      "commentCount": "5"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.0229998+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50779419"
+    },
+    "Type": 1,
+    "Title": "The bitter lesson for agent memory",
+    "Url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "Description": "The bitter lesson for agent memory",
+    "Metadata": {
+      "score": "550",
+      "author": "tosh",
+      "commentCount": "172"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.1930731+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50785178"
+    },
+    "Type": 1,
+    "Title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+    "Url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+    "Description": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+    "Metadata": {
+      "score": "84",
+      "author": "issei",
+      "commentCount": "66"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.2664157+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50765469"
+    },
+    "Type": 1,
+    "Title": "Show HN: Plastic disk force chain simulator",
+    "Url": "https://forcechains.jkool.dev/",
+    "Description": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.\u003Cp\u003EYou can add disks or increase pressure and see how the force redistibutes itself through the pile.",
+    "Metadata": {
+      "score": "30",
+      "author": "qtk8",
+      "commentCount": "12"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.3170941+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50785408"
+    },
+    "Type": 1,
+    "Title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+    "Url": "https://artie.com/careers",
+    "Description": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+    "Metadata": {
+      "score": "1",
+      "author": "j-cheong",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.3620698+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50787563"
+    },
+    "Type": 1,
+    "Title": "Trump Waived the Pollution Rules at a Texas Plant. It\u0027s Spewing Carcinogens",
+    "Url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+    "Description": "Trump Waived the Pollution Rules at a Texas Plant. It\u0027s Spewing Carcinogens",
+    "Metadata": {
+      "score": "153",
+      "author": "vinni2",
+      "commentCount": "58"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.4088105+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50754507"
+    },
+    "Type": 1,
+    "Title": "What It Takes to Make Critical Mineral Recovery Bankable and Insurable",
+    "Url": "https://ccsi.columbia.edu/news/what-it-takes-to-make-critical-mineral-recovery-bankable-and-insurable/",
+    "Description": "What It Takes to Make Critical Mineral Recovery Bankable and Insurable",
+    "Metadata": {
+      "score": "10",
+      "author": "crookedroad44",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.4534157+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50788769"
+    },
+    "Type": 1,
+    "Title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "Url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "Description": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "Metadata": {
+      "score": "40",
+      "author": "bennydog224",
+      "commentCount": "5"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.496805+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50785139"
+    },
+    "Type": 1,
+    "Title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+    "Url": "https://cactuscompute.com/blog/mirage",
+    "Description": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+    "Metadata": {
+      "score": "58",
+      "author": "modinfo",
+      "commentCount": "12"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.5399631+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50783316"
+    },
+    "Type": 1,
+    "Title": "Local models are good enough now",
+    "Url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "Description": "Local models are good enough now",
+    "Metadata": {
+      "score": "488",
+      "author": "potluri",
+      "commentCount": "401"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.586785+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50788570"
+    },
+    "Type": 1,
+    "Title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+    "Url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+    "Description": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+    "Metadata": {
+      "score": "17",
+      "author": "MrBuddyCasino",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.6493704+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50737051"
+    },
+    "Type": 1,
+    "Title": "Making It Easier to Build and Ship Games on Xbox",
+    "Url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+    "Description": "Making It Easier to Build and Ship Games on Xbox",
+    "Metadata": {
+      "score": "143",
+      "author": "msephton",
+      "commentCount": "65"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.6959395+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50785466"
+    },
+    "Type": 1,
+    "Title": "Mid-conversation system instructions in the Gemini API",
+    "Url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "Description": "Mid-conversation system instructions in the Gemini API",
+    "Metadata": {
+      "score": "80",
+      "author": "gmays",
+      "commentCount": "26"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.7394665+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50788056"
+    },
+    "Type": 1,
+    "Title": "Lisp machines refuse to stay consigned to the parentheses of history",
+    "Url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+    "Description": "Lisp machines refuse to stay consigned to the parentheses of history",
+    "Metadata": {
+      "score": "32",
+      "author": "gjvc",
+      "commentCount": "4"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.7840162+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50781892"
+    },
+    "Type": 1,
+    "Title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "Url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+    "Description": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "Metadata": {
+      "score": "298",
+      "author": "lucamark",
+      "commentCount": "141"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.8284323+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50728683"
+    },
+    "Type": 1,
+    "Title": "Evidence for the Tomb of Alexander the Great at Alexandria\u0027s Shallalat Gardens",
+    "Url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+    "Description": "Evidence for the Tomb of Alexander the Great at Alexandria\u0027s Shallalat Gardens",
+    "Metadata": {
+      "score": "149",
+      "author": "tsaki",
+      "commentCount": "26"
+    },
+    "FetchedAt": "2026-12-06T23:47:31.8720956+00:00"
   }
 ]
