@@ -1,23 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "github:bitcoin/bitcoin"
-    },
-    "Type": 0,
-    "Title": "bitcoin/bitcoin",
-    "Url": "https://github.com/bitcoin/bitcoin",
-    "Description": "Bitcoin Core integration/staging tree",
-    "Metadata": {
-      "owner": "bitcoin",
-      "repo": "bitcoin",
-      "language": "C\u002B\u002B",
-      "stars": "276",
-      "topics": "bitcoin, c-plus-plus, cryptocurrency, cryptography, p2p"
-    },
-    "FetchedAt": "2026-12-07T05:30:30.4423428+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:andrewyng/openworker"
     },
     "Type": 0,
@@ -31,73 +14,6 @@
       "stars": "427"
     },
     "FetchedAt": "2026-12-07T05:30:30.6912917+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:jundot/omlx"
-    },
-    "Type": 0,
-    "Title": "jundot/omlx",
-    "Url": "https://github.com/jundot/omlx",
-    "Description": "LLM inference server with continuous batching \u0026 SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
-    "Metadata": {
-      "owner": "jundot",
-      "repo": "omlx",
-      "language": "Python",
-      "stars": "306",
-      "topics": "apple-silicon, inference-server, llm, macos, mlx, openai-api"
-    },
-    "FetchedAt": "2026-12-07T05:30:30.8473317+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:ChromeDevTools/chrome-devtools-mcp"
-    },
-    "Type": 0,
-    "Title": "ChromeDevTools/chrome-devtools-mcp",
-    "Url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "Description": "Chrome DevTools for coding agents",
-    "Metadata": {
-      "owner": "ChromeDevTools",
-      "repo": "chrome-devtools-mcp",
-      "language": "TypeScript",
-      "stars": "405",
-      "topics": "browser, chrome, chrome-devtools, debugging, devtools, mcp, mcp-server, puppeteer"
-    },
-    "FetchedAt": "2026-12-07T05:30:31.0542854+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:RinDig/icm-architect"
-    },
-    "Type": 0,
-    "Title": "RinDig/icm-architect",
-    "Url": "https://github.com/RinDig/icm-architect",
-    "Description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-    "Metadata": {
-      "owner": "RinDig",
-      "repo": "icm-architect",
-      "language": "Python",
-      "stars": "2,723"
-    },
-    "FetchedAt": "2026-12-07T05:30:31.2401667+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:thesysdev/openui"
-    },
-    "Type": 0,
-    "Title": "thesysdev/openui",
-    "Url": "https://github.com/thesysdev/openui",
-    "Description": "The Open Standard for Generative UI",
-    "Metadata": {
-      "owner": "thesysdev",
-      "repo": "openui",
-      "language": "TypeScript",
-      "stars": "1,056",
-      "topics": "ag-ui, agent, agents, ai, generative-ui, javascript, langchain, llm, mastra, react"
-    },
-    "FetchedAt": "2026-12-07T05:30:31.4415997+00:00"
   },
   {
     "ExternalId": {
@@ -118,6 +34,139 @@
   },
   {
     "ExternalId": {
+      "Value": "github:RinDig/icm-architect"
+    },
+    "Type": 0,
+    "Title": "RinDig/icm-architect",
+    "Url": "https://github.com/RinDig/icm-architect",
+    "Description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "Metadata": {
+      "owner": "RinDig",
+      "repo": "icm-architect",
+      "language": "Python",
+      "stars": "1,292"
+    },
+    "FetchedAt": "2026-12-07T18:00:10.2139886+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:bitcoin/bitcoin"
+    },
+    "Type": 0,
+    "Title": "bitcoin/bitcoin",
+    "Url": "https://github.com/bitcoin/bitcoin",
+    "Description": "Bitcoin Core integration/staging tree",
+    "Metadata": {
+      "owner": "bitcoin",
+      "repo": "bitcoin",
+      "language": "C\u002B\u002B",
+      "stars": "573",
+      "topics": "bitcoin, c-plus-plus, cryptocurrency, cryptography, p2p"
+    },
+    "FetchedAt": "2026-12-07T18:00:10.553154+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:thesysdev/openui"
+    },
+    "Type": 0,
+    "Title": "thesysdev/openui",
+    "Url": "https://github.com/thesysdev/openui",
+    "Description": "The Open Standard for Generative UI",
+    "Metadata": {
+      "owner": "thesysdev",
+      "repo": "openui",
+      "language": "TypeScript",
+      "stars": "1,306",
+      "topics": "ag-ui, agent, agents, ai, generative-ui, javascript, langchain, llm, mastra, react"
+    },
+    "FetchedAt": "2026-12-07T18:00:10.8356331+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:magnitudedev/magnitude"
+    },
+    "Type": 0,
+    "Title": "magnitudedev/magnitude",
+    "Url": "https://github.com/magnitudedev/magnitude",
+    "Description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "Metadata": {
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "language": "Rust",
+      "stars": "1,026"
+    },
+    "FetchedAt": "2026-12-07T18:00:11.0893386+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:jundot/omlx"
+    },
+    "Type": 0,
+    "Title": "jundot/omlx",
+    "Url": "https://github.com/jundot/omlx",
+    "Description": "LLM inference server with continuous batching \u0026 SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+    "Metadata": {
+      "owner": "jundot",
+      "repo": "omlx",
+      "language": "Python",
+      "stars": "305",
+      "topics": "apple-silicon, inference-server, llm, macos, mlx, openai-api"
+    },
+    "FetchedAt": "2026-12-07T18:00:11.4459693+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:lukasz-madon/awesome-remote-job"
+    },
+    "Type": 0,
+    "Title": "lukasz-madon/awesome-remote-job",
+    "Url": "https://github.com/lukasz-madon/awesome-remote-job",
+    "Description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+    "Metadata": {
+      "owner": "lukasz-madon",
+      "repo": "awesome-remote-job",
+      "stars": "1,076",
+      "topics": "awesome, awesome-list, list"
+    },
+    "FetchedAt": "2026-12-07T18:00:11.6286492+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:ChromeDevTools/chrome-devtools-mcp"
+    },
+    "Type": 0,
+    "Title": "ChromeDevTools/chrome-devtools-mcp",
+    "Url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "Description": "Chrome DevTools for coding agents",
+    "Metadata": {
+      "owner": "ChromeDevTools",
+      "repo": "chrome-devtools-mcp",
+      "language": "TypeScript",
+      "stars": "432",
+      "topics": "browser, chrome, chrome-devtools, debugging, devtools, mcp, mcp-server, puppeteer"
+    },
+    "FetchedAt": "2026-12-07T18:00:12.0732979+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:tt-a1i/archify"
+    },
+    "Type": 0,
+    "Title": "tt-a1i/archify",
+    "Url": "https://github.com/tt-a1i/archify",
+    "Description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "Metadata": {
+      "owner": "tt-a1i",
+      "repo": "archify",
+      "language": "JavaScript",
+      "stars": "713",
+      "topics": "agent-skills, ai-agents, architecture-diagram, claude-code, claude-skills, code-analysis, codex, coding-agents, deepseek-harness, developer-tools, diagrams, diagrams-as-code, dsh-plugin, flowchart, llm, mermaid, opencode, software-architecture, system-design, visualization"
+    },
+    "FetchedAt": "2026-12-07T18:00:12.2770348+00:00"
+  },
+  {
+    "ExternalId": {
       "Value": "github:BitterSecurity/Decepticon"
     },
     "Type": 0,
@@ -128,9 +177,9 @@
       "owner": "BitterSecurity",
       "repo": "Decepticon",
       "language": "Python",
-      "stars": "73",
+      "stars": "751",
       "topics": "agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting"
     },
-    "FetchedAt": "2026-12-07T05:30:31.7882243+00:00"
+    "FetchedAt": "2026-12-07T18:00:12.4577663+00:00"
   }
 ]
