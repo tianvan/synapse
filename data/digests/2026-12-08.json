@@ -1,0 +1,593 @@
+{
+  "Id": "2026-12-08",
+  "GeneratedAt": "2026-12-08T10:03:27.670113+00:00",
+  "Items": [
+    {
+      "SourceRef": {
+        "Value": "github:RinDig/icm-architect"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or res"
+      },
+      "Description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder in",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:bitcoin/bitcoin"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Bitcoin Core integration/staging tree"
+      },
+      "Description": "Bitcoin Core integration/staging tree",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:thesysdev/openui"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The Open Standard for Generative UI"
+      },
+      "Description": "The Open Standard for Generative UI",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:magnitudedev/magnitude"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Wor"
+      },
+      "Description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, A",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:jundot/omlx"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "LLM inference server with continuous batching \u0026 SSD caching for Apple Silicon \u2014 managed from the macOS menu bar"
+      },
+      "Description": "LLM inference server with continuous batching \u0026 SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:lukasz-madon/awesome-remote-job"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python"
+      },
+      "Description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:ChromeDevTools/chrome-devtools-mcp"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Chrome DevTools for coding agents"
+      },
+      "Description": "Chrome DevTools for coding agents",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:tt-a1i/archify"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosi"
+      },
+      "Description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthro",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:BitterSecurity/Decepticon"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Autonomous Hacking Agent for Red Team"
+      },
+      "Description": "Autonomous Hacking Agent for Red Team",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50803268"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Allstate CEO: widespread tech outage was \u0027necessary\u0027 and done \u0027intentionally\u0027"
+      },
+      "Description": "Allstate CEO: widespread tech outage was \u0027necessary\u0027 and done \u0027intentionally\u0027",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50800677"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;agus.red\u0026#x2F;writeups\u0026#x2F;tcp-port-hijack\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;agus.red\u0026"
+      },
+      "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;agus.red\u0026#x2F;writeups\u0026#x2F;tcp-port-hijack\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;agus.red\u0026#x2F;writeups\u0026#x2F;tcp-port-hi",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50798828"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Six years ago, the HN comment \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=22407624\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;n"
+      },
+      "Description": "Six years ago, the HN comment \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=22407624\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50803168"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Finding a zero-day RCE in Zoom\u0027s custom video codec"
+      },
+      "Description": "Finding a zero-day RCE in Zoom\u0027s custom video codec",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50803387"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation"
+      },
+      "Description": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50797973"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.\u003Cp\u003EI was proud of a "
+      },
+      "Description": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.\u003Cp\u003EI was proud of a small design for the timer I h",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50800830"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets"
+      },
+      "Description": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50767286"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Real Tracks Are Becoming Too Expensive for Racing Games"
+      },
+      "Description": "Real Tracks Are Becoming Too Expensive for Racing Games",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50797510"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "They are vibecoding in the field"
+      },
+      "Description": "They are vibecoding in the field",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50799662"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Cohere Transcribe 2: Open-Weight Speech Recognition"
+      },
+      "Description": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50796504"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And"
+      },
+      "Description": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opin",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50802361"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The life and times of \u0022Colorless green ideas sleep furiously\u0022"
+      },
+      "Description": "The life and times of \u0022Colorless green ideas sleep furiously\u0022",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50780079"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "First footage of an anglerfish sucking prey into its toothed maw"
+      },
+      "Description": "First footage of an anglerfish sucking prey into its toothed maw",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50797321"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Small acts of kindness matter more than you think (2023)"
+      },
+      "Description": "Small acts of kindness matter more than you think (2023)",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50802424"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Previous writing by David Bessis includes his article \u201CThe fall of the theorem economy\u201D (https:\u0026#x2F;\u0026#x2F;davidbessis.s"
+      },
+      "Description": "Previous writing by David Bessis includes his article \u201CThe fall of the theorem economy\u201D (https:\u0026#x2F;\u0026#x2F;davidbessis.substack.com\u0026#x2F;p\u0026#x2F;the-fa",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50799160"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it"
+      },
+      "Description": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50793983"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Critical Vulnerability Chain in TeamViewer Clients"
+      },
+      "Description": "Critical Vulnerability Chain in TeamViewer Clients",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50803342"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Show HN: Postbird \u2013 Lightweight Postgres GUI for Mac, Linux and Windows"
+      },
+      "Description": "Show HN: Postbird \u2013 Lightweight Postgres GUI for Mac, Linux and Windows",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50802686"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.\u003Cp\u003EThe entire Riemann hypot"
+      },
+      "Description": "All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.\u003Cp\u003EThe entire Riemann hypothesis proof exported fully int",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50802312"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Let\u0027s Make a Theremin"
+      },
+      "Description": "Let\u0027s Make a Theremin",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50802246"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Hi HN! I\u0026#x27;m Thomas.\u003Cp\u003EI\u0026#x27;ve been triyng to build and plan apps since I was 13 (I\u0026#x27;m 22 now). I\u0026#x27;ve tried"
+      },
+      "Description": "Hi HN! I\u0026#x27;m Thomas.\u003Cp\u003EI\u0026#x27;ve been triyng to build and plan apps since I was 13 (I\u0026#x27;m 22 now). I\u0026#x27;ve tried using Trello, Notion, Linear ",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50779738"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o"
+      },
+      "Description": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50762214"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Dehydrated tardigrades may be able to survive a millennium on Mars"
+      },
+      "Description": "Dehydrated tardigrades may be able to survive a millennium on Mars",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50776206"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The enduring appeal of the puzzle game"
+      },
+      "Description": "The enduring appeal of the puzzle game",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50793627"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut"
+      },
+      "Description": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50772341"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The trouble with five (2007)"
+      },
+      "Description": "The trouble with five (2007)",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50802780"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Sidewalk Archive: How has ordinary life changed since the earliest films?"
+      },
+      "Description": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50794287"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;apnews.com\u0026#x2F;article\u0026#x2F;tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf942"
+      },
+      "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;apnews.com\u0026#x2F;article\u0026#x2F;tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50797440"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "GitHub needs collective moderation primitives"
+      },
+      "Description": "GitHub needs collective moderation primitives",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50796259"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Lawmakers Probe Data Security at ID Verification Firms"
+      },
+      "Description": "Lawmakers Probe Data Security at ID Verification Firms",
+      "Suitability": "",
+      "Score": 0
+    }
+  ],
+  "Summary": "\u4ECA\u65E5\u5171 39 \u6761\u6280\u672F\u8D44\u8BAF\uFF0C\u6700\u9AD8\u8BC4\u5206 0/10",
+  "Status": 1
+}
