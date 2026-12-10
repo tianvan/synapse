@@ -1,0 +1,578 @@
+{
+  "Id": "2026-12-10",
+  "GeneratedAt": "2026-12-10T13:21:12.5378725+00:00",
+  "Items": [
+    {
+      "SourceRef": {
+        "Value": "github:magnitudedev/magnitude"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Wor"
+      },
+      "Description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, A",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:BitterSecurity/Decepticon"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Autonomous Hacking Agent for Red Team"
+      },
+      "Description": "Autonomous Hacking Agent for Red Team",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:hindsightai/hindsight"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Hindsight: Agent Memory That Learns"
+      },
+      "Description": "Hindsight: Agent Memory That Learns",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:ruvnet/ruflo"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\uD83C\uDF0A The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conver"
+      },
+      "Description": "\uD83C\uDF0A The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features ",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:langbot-app/LangBot"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Production-grade platform for building agentic IM bots - \u751F\u4EA7\u7EA7\u591A\u5E73\u53F0\u667A\u80FD\u673A\u5668\u4EBA\u5F00\u53D1\u5E73\u53F0/ Agent\u3001\u77E5\u8BC6\u5E93\u7F16\u6392\u3001\u63D2\u4EF6\u7CFB\u7EDF / Bots for Discord / Slack / "
+      },
+      "Description": "Production-grade platform for building agentic IM bots - \u751F\u4EA7\u7EA7\u591A\u5E73\u53F0\u667A\u80FD\u673A\u5668\u4EBA\u5F00\u53D1\u5E73\u53F0/ Agent\u3001\u77E5\u8BC6\u5E93\u7F16\u6392\u3001\u63D2\u4EF6\u7CFB\u7EDF / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4F01\u4E1A\u5FAE\u4FE1,",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:rancher/rancher"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Complete container management platform"
+      },
+      "Description": "Complete container management platform",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:XiaomingX/ai-money-maker-handbook"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "ai\u526F\u4E1A\u8D5A\u94B1\u5927\u96C6\u5408\uFF0C\u6559\u4F60\u5982\u4F55\u5229\u7528ai\u505A\u4E00\u4E9B\u526F\u4E1A\u9879\u76EE\uFF0C\u8D5A\u53D6\u66F4\u591A\u989D\u5916\u6536\u76CA\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for"
+      },
+      "Description": "ai\u526F\u4E1A\u8D5A\u94B1\u5927\u96C6\u5408\uFF0C\u6559\u4F60\u5982\u4F55\u5229\u7528ai\u505A\u4E00\u4E9B\u526F\u4E1A\u9879\u76EE\uFF0C\u8D5A\u53D6\u66F4\u591A\u989D\u5916\u6536\u76CA\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake ",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:elastic/elasticsearch"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Free and Open Source, Distributed, RESTful Search Engine"
+      },
+      "Description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50826306"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The internet needs new locks. Don\u0027t let NSA pick them"
+      },
+      "Description": "The internet needs new locks. Don\u0027t let NSA pick them",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50831338"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation"
+      },
+      "Description": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50829167"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS"
+      },
+      "Description": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50831882"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)"
+      },
+      "Description": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50828982"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "After Oakland installed classroom air purifiers, kids missed less school"
+      },
+      "Description": "After Oakland installed classroom air purifiers, kids missed less school",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50828804"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": ".NET Framework flaw lets unauthenticated attackers run code"
+      },
+      "Description": ".NET Framework flaw lets unauthenticated attackers run code",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50823377"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Theta \u2013 A foundation model trained on neural network weights directly"
+      },
+      "Description": "Theta \u2013 A foundation model trained on neural network weights directly",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50827147"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "GPUI Has Its Own Repository"
+      },
+      "Description": "GPUI Has Its Own Repository",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50829443"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Anthropic announces Explore, a Claude artifacts app store"
+      },
+      "Description": "Anthropic announces Explore, a Claude artifacts app store",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50826766"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say"
+      },
+      "Description": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50827884"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "LibreOffice downloads and donations surge as Europe grows wary of US tech"
+      },
+      "Description": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50828344"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Plants That Live Off Fungi"
+      },
+      "Description": "Plants That Live Off Fungi",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50826406"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Proofs for Free"
+      },
+      "Description": "Proofs for Free",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50831784"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "For the curious and the paranoid.\nEncrypted on your device with AES-256-GCM.\nHybrid ML-KEM \u002B X25519 protects the file ke"
+      },
+      "Description": "For the curious and the paranoid.\nEncrypted on your device with AES-256-GCM.\nHybrid ML-KEM \u002B X25519 protects the file key.",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50825254"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "HashiCorp has identified unauthorized access to HCP Terraform"
+      },
+      "Description": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50820868"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when n"
+      },
+      "Description": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing tech",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50828924"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn"
+      },
+      "Description": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50822639"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "SwiftCrossUI"
+      },
+      "Description": "SwiftCrossUI",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50831613"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Free Domainsproject.org Tool \u2013 Domain Overview"
+      },
+      "Description": "Free Domainsproject.org Tool \u2013 Domain Overview",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50808547"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives"
+      },
+      "Description": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50826435"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
+      },
+      "Description": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50828791"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "How much water and electricity does AI use?"
+      },
+      "Description": "How much water and electricity does AI use?",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50831834"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer\u0027s Disease"
+      },
+      "Description": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer\u0027s Disease",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50831621"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business"
+      },
+      "Description": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50829799"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Zerostack Client SDK \u2013 the Unix-like library for building agents"
+      },
+      "Description": "Zerostack Client SDK \u2013 the Unix-like library for building agents",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50822139"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Looks Like the Intelligence Explosion Will Happen in 2027 After All"
+      },
+      "Description": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50828392"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day"
+      },
+      "Description": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50774622"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Understanding the VP \u2260 VNP Proof"
+      },
+      "Description": "Understanding the VP \u2260 VNP Proof",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50821821"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;decrypt.co\u0026#x2F;384889\u0026#x2F;google-13-quantum-computers-crack-bitcoin-21-seconds\u0022 rel=\u0022nofoll"
+      },
+      "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;decrypt.co\u0026#x2F;384889\u0026#x2F;google-13-quantum-computers-crack-bitcoin-21-seconds\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;decrypt.",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50780575"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The 10 Levels of Shader Math"
+      },
+      "Description": "The 10 Levels of Shader Math",
+      "Suitability": "",
+      "Score": 0
+    }
+  ],
+  "Summary": "\u4ECA\u65E5\u5171 38 \u6761\u6280\u672F\u8D44\u8BAF\uFF0C\u6700\u9AD8\u8BC4\u5206 0/10",
+  "Status": 1
+}
