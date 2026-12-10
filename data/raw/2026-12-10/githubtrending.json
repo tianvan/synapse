@@ -1,22 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "github:magnitudedev/magnitude"
-    },
-    "Type": 0,
-    "Title": "magnitudedev/magnitude",
-    "Url": "https://github.com/magnitudedev/magnitude",
-    "Description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "Metadata": {
-      "owner": "magnitudedev",
-      "repo": "magnitude",
-      "language": "Rust",
-      "stars": "1,598"
-    },
-    "FetchedAt": "2026-12-10T02:01:37.8580552+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:BitterSecurity/Decepticon"
     },
     "Type": 0,
@@ -31,23 +15,6 @@
       "topics": "agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting"
     },
     "FetchedAt": "2026-12-10T02:01:38.1714421+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:hindsightai/hindsight"
-    },
-    "Type": 0,
-    "Title": "hindsightai/hindsight",
-    "Url": "https://github.com/hindsightai/hindsight",
-    "Description": "Hindsight: Agent Memory That Learns",
-    "Metadata": {
-      "owner": "hindsightai",
-      "repo": "hindsight",
-      "language": "Python",
-      "stars": "1,573",
-      "topics": "agentic-ai, agents, ai-memory, memory"
-    },
-    "FetchedAt": "2026-12-10T02:01:38.4301332+00:00"
   },
   {
     "ExternalId": {
@@ -68,23 +35,6 @@
   },
   {
     "ExternalId": {
-      "Value": "github:langbot-app/LangBot"
-    },
-    "Type": 0,
-    "Title": "langbot-app/LangBot",
-    "Url": "https://github.com/langbot-app/LangBot",
-    "Description": "Production-grade platform for building agentic IM bots - \u751F\u4EA7\u7EA7\u591A\u5E73\u53F0\u667A\u80FD\u673A\u5668\u4EBA\u5F00\u53D1\u5E73\u53F0/ Agent\u3001\u77E5\u8BC6\u5E93\u7F16\u6392\u3001\u63D2\u4EF6\u7CFB\u7EDF / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4F01\u4E1A\u5FAE\u4FE1, \u4F01\u5FAE\u667A\u80FD\u673A\u5668\u4EBA, \u516C\u4F17\u53F7) / \u98DE\u4E66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-    "Metadata": {
-      "owner": "langbot-app",
-      "repo": "LangBot",
-      "language": "Python",
-      "stars": "265",
-      "topics": "agent, coze, deepseek, dify, dingtalk, discord, feishu, kook, langbot, lark, line, llm, n8n, ollama, openai, plugins, qq, rag, telegram, wechat"
-    },
-    "FetchedAt": "2026-12-10T02:01:38.7630738+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:rancher/rancher"
     },
     "Type": 0,
@@ -102,6 +52,89 @@
   },
   {
     "ExternalId": {
+      "Value": "github:langbot-app/LangBot"
+    },
+    "Type": 0,
+    "Title": "langbot-app/LangBot",
+    "Url": "https://github.com/langbot-app/LangBot",
+    "Description": "AI agents that work in your chats - \u8BA9 AI \u5728\u5BF9\u8BDD\u91CC\u5E72\u6D3B / Workflow\u3001Agent\u3001\u77E5\u8BC6\u5E93\u7F16\u6392\u3001\u63D2\u4EF6\u7CFB\u7EDF / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4F01\u4E1A\u5FAE\u4FE1, \u4F01\u5FAE\u667A\u80FD\u673A\u5668\u4EBA, \u516C\u4F17\u53F7) / \u98DE\u4E66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "Metadata": {
+      "owner": "langbot-app",
+      "repo": "LangBot",
+      "language": "Python",
+      "stars": "845",
+      "topics": "agent, coze, deepseek, dify, dingtalk, discord, feishu, kook, langbot, lark, line, llm, n8n, ollama, openai, plugins, qq, rag, telegram, wechat"
+    },
+    "FetchedAt": "2026-12-10T21:42:43.2173866+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:magnitudedev/magnitude"
+    },
+    "Type": 0,
+    "Title": "magnitudedev/magnitude",
+    "Url": "https://github.com/magnitudedev/magnitude",
+    "Description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "Metadata": {
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "language": "Rust",
+      "stars": "1,750"
+    },
+    "FetchedAt": "2026-12-10T21:42:43.5097878+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:forcedotcom/sf-skills"
+    },
+    "Type": 0,
+    "Title": "forcedotcom/sf-skills",
+    "Url": "https://github.com/forcedotcom/sf-skills",
+    "Description": "Salesforce\u0027s curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "Metadata": {
+      "owner": "forcedotcom",
+      "repo": "sf-skills",
+      "language": "Python",
+      "stars": "4"
+    },
+    "FetchedAt": "2026-12-10T21:42:43.6912611+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:NousResearch/hermes-agent"
+    },
+    "Type": 0,
+    "Title": "NousResearch/hermes-agent",
+    "Url": "https://github.com/NousResearch/hermes-agent",
+    "Description": "The agent that grows with you",
+    "Metadata": {
+      "owner": "NousResearch",
+      "repo": "hermes-agent",
+      "language": "Python",
+      "stars": "376",
+      "topics": "ai, ai-agent, ai-agents, anthropic, chatgpt, claude, claude-code, codex, hermes, hermes-agent, llm, nous-research, openai"
+    },
+    "FetchedAt": "2026-12-10T21:42:43.8855834+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:hindsightai/hindsight"
+    },
+    "Type": 0,
+    "Title": "hindsightai/hindsight",
+    "Url": "https://github.com/hindsightai/hindsight",
+    "Description": "Hindsight: Agent Memory That Learns",
+    "Metadata": {
+      "owner": "hindsightai",
+      "repo": "hindsight",
+      "language": "Python",
+      "stars": "2,236",
+      "topics": "agentic-ai, agents, ai-memory, memory"
+    },
+    "FetchedAt": "2026-12-10T21:42:43.9338233+00:00"
+  },
+  {
+    "ExternalId": {
       "Value": "github:XiaomingX/ai-money-maker-handbook"
     },
     "Type": 0,
@@ -112,10 +145,44 @@
       "owner": "XiaomingX",
       "repo": "ai-money-maker-handbook",
       "language": "CSS",
-      "stars": "232",
+      "stars": "1,193",
       "topics": "awesome, jobleap"
     },
-    "FetchedAt": "2026-12-10T02:01:39.3776877+00:00"
+    "FetchedAt": "2026-12-10T21:42:44.1161175+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:koala73/worldmonitor"
+    },
+    "Type": 0,
+    "Title": "koala73/worldmonitor",
+    "Url": "https://github.com/koala73/worldmonitor",
+    "Description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "Metadata": {
+      "owner": "koala73",
+      "repo": "worldmonitor",
+      "language": "TypeScript",
+      "stars": "357",
+      "topics": "agent, ai, dashboard, gemini-cli-extension, geopolitics, mcp, mcp-server, monitoring, news, opensource, osint, palantir, situation"
+    },
+    "FetchedAt": "2026-12-10T21:42:44.3147679+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:MiniMax-AI/minimax-code"
+    },
+    "Type": 0,
+    "Title": "MiniMax-AI/minimax-code",
+    "Url": "https://github.com/MiniMax-AI/minimax-code",
+    "Description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "Metadata": {
+      "owner": "MiniMax-AI",
+      "repo": "minimax-code",
+      "language": "TypeScript",
+      "stars": "200",
+      "topics": "coding-agents, harness, minimax"
+    },
+    "FetchedAt": "2026-12-10T21:42:44.5217145+00:00"
   },
   {
     "ExternalId": {
@@ -129,9 +196,9 @@
       "owner": "elastic",
       "repo": "elasticsearch",
       "language": "Java",
-      "stars": "202",
+      "stars": "233",
       "topics": "elasticsearch, java, search-engine"
     },
-    "FetchedAt": "2026-12-10T02:01:39.526198+00:00"
+    "FetchedAt": "2026-12-10T21:42:44.756361+00:00"
   }
 ]
