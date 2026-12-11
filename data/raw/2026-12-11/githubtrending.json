@@ -1,0 +1,203 @@
+[
+  {
+    "ExternalId": {
+      "Value": "github:cloudflare/security-audit-skill"
+    },
+    "Type": 0,
+    "Title": "cloudflare/security-audit-skill",
+    "Url": "https://github.com/cloudflare/security-audit-skill",
+    "Description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "Metadata": {
+      "owner": "cloudflare",
+      "repo": "security-audit-skill",
+      "language": "JavaScript",
+      "stars": "453"
+    },
+    "FetchedAt": "2026-12-11T13:00:34.5310791+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:langbot-app/LangBot"
+    },
+    "Type": 0,
+    "Title": "langbot-app/LangBot",
+    "Url": "https://github.com/langbot-app/LangBot",
+    "Description": "AI agents that work in your chats - \u8BA9 AI \u5728\u5BF9\u8BDD\u91CC\u5E72\u6D3B / Workflow\u3001Agent\u3001\u77E5\u8BC6\u5E93\u7F16\u6392\u3001\u63D2\u4EF6\u7CFB\u7EDF / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4F01\u4E1A\u5FAE\u4FE1, \u4F01\u5FAE\u667A\u80FD\u673A\u5668\u4EBA, \u516C\u4F17\u53F7) / \u98DE\u4E66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "Metadata": {
+      "owner": "langbot-app",
+      "repo": "LangBot",
+      "language": "Python",
+      "stars": "1,555",
+      "topics": "agent, coze, deepseek, dify, dingtalk, discord, feishu, kook, langbot, lark, line, llm, n8n, ollama, openai, plugins, qq, rag, telegram, wechat"
+    },
+    "FetchedAt": "2026-12-11T13:00:34.8757377+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:koala73/worldmonitor"
+    },
+    "Type": 0,
+    "Title": "koala73/worldmonitor",
+    "Url": "https://github.com/koala73/worldmonitor",
+    "Description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "Metadata": {
+      "owner": "koala73",
+      "repo": "worldmonitor",
+      "language": "TypeScript",
+      "stars": "673",
+      "topics": "agent, ai, dashboard, gemini-cli-extension, geopolitics, mcp, mcp-server, monitoring, news, opensource, osint, palantir, situation"
+    },
+    "FetchedAt": "2026-12-11T13:00:35.0932809+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:KKKKhazix/khazix-skills"
+    },
+    "Type": 0,
+    "Title": "KKKKhazix/khazix-skills",
+    "Url": "https://github.com/KKKKhazix/khazix-skills",
+    "Description": "\u6570\u5B57\u751F\u547D\u5361\u5179\u514B\u5F00\u6E90\u7684 AI Skills \u5408\u96C6 | agent-cast\uFF08\u591A\u6A21\u578B\u534F\u4F5C\uFF09\u3001leader\u3001storage-analyzer\u3001aihot\u3001neat-freak\u3001hv-analysis\u3001khazix-writer \u2014 Claude Code, Codex \u0026 40\u002B agents",
+    "Metadata": {
+      "owner": "KKKKhazix",
+      "repo": "khazix-skills",
+      "language": "Python",
+      "stars": "175",
+      "topics": "agent-skills, ai-agents, claude, claude-code, codex, developer-tools, llm, skills, vibe-coding"
+    },
+    "FetchedAt": "2026-12-11T13:00:35.2863908+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:hindsightai/hindsight"
+    },
+    "Type": 0,
+    "Title": "hindsightai/hindsight",
+    "Url": "https://github.com/hindsightai/hindsight",
+    "Description": "Hindsight: Agent Memory That Learns",
+    "Metadata": {
+      "owner": "hindsightai",
+      "repo": "hindsight",
+      "language": "Python",
+      "stars": "1,288",
+      "topics": "agentic-ai, agents, ai-memory, memory"
+    },
+    "FetchedAt": "2026-12-11T13:00:35.4979433+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:forcedotcom/sf-skills"
+    },
+    "Type": 0,
+    "Title": "forcedotcom/sf-skills",
+    "Url": "https://github.com/forcedotcom/sf-skills",
+    "Description": "Salesforce\u0027s curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "Metadata": {
+      "owner": "forcedotcom",
+      "repo": "sf-skills",
+      "language": "Python",
+      "stars": "213"
+    },
+    "FetchedAt": "2026-12-11T13:00:35.7374879+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:MiniMax-AI/minimax-code"
+    },
+    "Type": 0,
+    "Title": "MiniMax-AI/minimax-code",
+    "Url": "https://github.com/MiniMax-AI/minimax-code",
+    "Description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "Metadata": {
+      "owner": "MiniMax-AI",
+      "repo": "minimax-code",
+      "language": "TypeScript",
+      "stars": "413",
+      "topics": "coding-agents, harness, minimax"
+    },
+    "FetchedAt": "2026-12-11T13:00:35.9467511+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:MervinPraison/PraisonAI"
+    },
+    "Type": 0,
+    "Title": "MervinPraison/PraisonAI",
+    "Url": "https://github.com/MervinPraison/PraisonAI",
+    "Description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "Metadata": {
+      "owner": "MervinPraison",
+      "repo": "PraisonAI",
+      "language": "Python",
+      "stars": "24",
+      "topics": "agents, ai, ai-agent-framework, ai-agent-sdk, ai-agents, ai-agents-sdk, aiagents, air-gapped, framework, llm, multi-agent, multi-agent-system, multi-agents, on-premise, openclaw, private-ai, python, regulated-industries, self-hosted"
+    },
+    "FetchedAt": "2026-12-11T13:00:36.152624+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:weave-os/router"
+    },
+    "Type": 0,
+    "Title": "weave-os/router",
+    "Url": "https://github.com/weave-os/router",
+    "Description": "Model router for agentic systems. Routes every prompt to the right model in \u003C50ms. Cut costs 40-70% with just an endpoint change.",
+    "Metadata": {
+      "owner": "weave-os",
+      "repo": "router",
+      "language": "Go",
+      "stars": "65",
+      "topics": "agentic-coding, ai-gateway, anthropic, claude-code, codex, model-router, openai-compatible"
+    },
+    "FetchedAt": "2026-12-11T13:00:36.3368505+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:PathOfBuildingCommunity/PathOfBuilding-PoE2"
+    },
+    "Type": 0,
+    "Title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "Url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "Description": "",
+    "Metadata": {
+      "owner": "PathOfBuildingCommunity",
+      "repo": "PathOfBuilding-PoE2",
+      "language": "Lua",
+      "stars": "12"
+    },
+    "FetchedAt": "2026-12-11T13:00:36.5381574+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:XiaomingX/ai-money-maker-handbook"
+    },
+    "Type": 0,
+    "Title": "XiaomingX/ai-money-maker-handbook",
+    "Url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+    "Description": "ai\u526F\u4E1A\u8D5A\u94B1\u5927\u96C6\u5408\uFF0C\u6559\u4F60\u5982\u4F55\u5229\u7528ai\u505A\u4E00\u4E9B\u526F\u4E1A\u9879\u76EE\uFF0C\u8D5A\u53D6\u66F4\u591A\u989D\u5916\u6536\u76CA\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "Metadata": {
+      "owner": "XiaomingX",
+      "repo": "ai-money-maker-handbook",
+      "language": "CSS",
+      "stars": "1,312",
+      "topics": "awesome, jobleap"
+    },
+    "FetchedAt": "2026-12-11T13:00:36.7742695+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:xtool-org/xtool"
+    },
+    "Type": 0,
+    "Title": "xtool-org/xtool",
+    "Url": "https://github.com/xtool-org/xtool",
+    "Description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+    "Metadata": {
+      "owner": "xtool-org",
+      "repo": "xtool",
+      "language": "Swift",
+      "stars": "531",
+      "topics": "ios, linux, swift, swift-package-manager, windows, xcode"
+    },
+    "FetchedAt": "2026-12-11T13:00:36.9738209+00:00"
+  }
+]
