@@ -1,0 +1,638 @@
+{
+  "Id": "2026-12-12",
+  "GeneratedAt": "2026-12-12T13:54:49.5891334+00:00",
+  "Items": [
+    {
+      "SourceRef": {
+        "Value": "github:cloudflare/security-audit-skill"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+      },
+      "Description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:langbot-app/LangBot"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "AI agents that work in your chats - \u8BA9 AI \u5728\u5BF9\u8BDD\u91CC\u5E72\u6D3B / Workflow\u3001Agent\u3001\u77E5\u8BC6\u5E93\u7F16\u6392\u3001\u63D2\u4EF6\u7CFB\u7EDF / Bots for Discord / Slack / LINE / Telegram"
+      },
+      "Description": "AI agents that work in your chats - \u8BA9 AI \u5728\u5BF9\u8BDD\u91CC\u5E72\u6D3B / Workflow\u3001Agent\u3001\u77E5\u8BC6\u5E93\u7F16\u6392\u3001\u63D2\u4EF6\u7CFB\u7EDF / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4F01\u4E1A\u5FAE\u4FE1, \u4F01\u5FAE\u667A\u80FD\u673A\u5668\u4EBA, \u516C\u4F17\u53F7) ",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:koala73/worldmonitor"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping ch"
+      },
+      "Description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and countr",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:KKKKhazix/khazix-skills"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\u6570\u5B57\u751F\u547D\u5361\u5179\u514B\u5F00\u6E90\u7684 AI Skills \u5408\u96C6 | agent-cast\uFF08\u591A\u6A21\u578B\u534F\u4F5C\uFF09\u3001leader\u3001storage-analyzer\u3001aihot\u3001neat-freak\u3001hv-analysis\u3001khazix-writer \u2014 Claude "
+      },
+      "Description": "\u6570\u5B57\u751F\u547D\u5361\u5179\u514B\u5F00\u6E90\u7684 AI Skills \u5408\u96C6 | agent-cast\uFF08\u591A\u6A21\u578B\u534F\u4F5C\uFF09\u3001leader\u3001storage-analyzer\u3001aihot\u3001neat-freak\u3001hv-analysis\u3001khazix-writer \u2014 Claude Code, Codex \u0026 40\u002B agents",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:hindsightai/hindsight"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Hindsight: Agent Memory That Learns"
+      },
+      "Description": "Hindsight: Agent Memory That Learns",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:forcedotcom/sf-skills"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Salesforce\u0027s curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible wi"
+      },
+      "Description": "Salesforce\u0027s curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:MiniMax-AI/minimax-code"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
+      },
+      "Description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:MervinPraison/PraisonAI"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agen"
+      },
+      "Description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully of",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:weave-os/router"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Model router for agentic systems. Routes every prompt to the right model in \u003C50ms. Cut costs 40-70% with just an endpoin"
+      },
+      "Description": "Model router for agentic systems. Routes every prompt to the right model in \u003C50ms. Cut costs 40-70% with just an endpoint change.",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:PathOfBuildingCommunity/PathOfBuilding-PoE2"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": ""
+      },
+      "Description": "",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:XiaomingX/ai-money-maker-handbook"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "ai\u526F\u4E1A\u8D5A\u94B1\u5927\u96C6\u5408\uFF0C\u6559\u4F60\u5982\u4F55\u5229\u7528ai\u505A\u4E00\u4E9B\u526F\u4E1A\u9879\u76EE\uFF0C\u8D5A\u53D6\u66F4\u591A\u989D\u5916\u6536\u76CA\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for"
+      },
+      "Description": "ai\u526F\u4E1A\u8D5A\u94B1\u5927\u96C6\u5408\uFF0C\u6559\u4F60\u5982\u4F55\u5229\u7528ai\u505A\u4E00\u4E9B\u526F\u4E1A\u9879\u76EE\uFF0C\u8D5A\u53D6\u66F4\u591A\u989D\u5916\u6536\u76CA\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake ",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:xtool-org/xtool"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
+      },
+      "Description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50863491"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Humans Have Rights. Machines Do Not"
+      },
+      "Description": "Humans Have Rights. Machines Do Not",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50857431"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;ArtificialAnlys\u0026#x2F;status\u0026#x2F;2131467792155312418\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026"
+      },
+      "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;ArtificialAnlys\u0026#x2F;status\u0026#x2F;2131467792155312418\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;ArtificialAnly",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50862859"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Notes on the TRACE Act"
+      },
+      "Description": "Notes on the TRACE Act",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50863065"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Search smuggling: AI rigs its research to prove its point"
+      },
+      "Description": "Search smuggling: AI rigs its research to prove its point",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50860580"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Cosmopolitan v5.0"
+      },
+      "Description": "Cosmopolitan v5.0",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50859578"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Portable Markdown \u2013 A PDF Alternative"
+      },
+      "Description": "Portable Markdown \u2013 A PDF Alternative",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50861500"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "How Diplomats See the World"
+      },
+      "Description": "How Diplomats See the World",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50838363"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Hi, built a retro game console where my kids can place NFC tokens onto the console to \u0026quot;login\u0026quot; and pick games. "
+      },
+      "Description": "Hi, built a retro game console where my kids can place NFC tokens onto the console to \u0026quot;login\u0026quot; and pick games. My first time 3D printing, a v",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50863489"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Is AI killing Advent of Code? It\u0027s half the size it used to be"
+      },
+      "Description": "Is AI killing Advent of Code? It\u0027s half the size it used to be",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50859662"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Detecting unreported random number generation in scientific papers"
+      },
+      "Description": "Detecting unreported random number generation in scientific papers",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50829379"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Managing Ubuntu Desktops \u0022As Code\u0022"
+      },
+      "Description": "Managing Ubuntu Desktops \u0022As Code\u0022",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50857365"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Jank is being renamed to ClojureNative"
+      },
+      "Description": "Jank is being renamed to ClojureNative",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50825488"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet"
+      },
+      "Description": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50786618"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The Ardent Titan, part 1"
+      },
+      "Description": "The Ardent Titan, part 1",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50860741"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "TensorFlow Enters Maintenance Mode"
+      },
+      "Description": "TensorFlow Enters Maintenance Mode",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50859459"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "A kind thing more people should do"
+      },
+      "Description": "A kind thing more people should do",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50788801"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "My bike was stolen. I tracked it down and got it back"
+      },
+      "Description": "My bike was stolen. I tracked it down and got it back",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50852427"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "A Statement from Cryptography Researchers"
+      },
+      "Description": "A Statement from Cryptography Researchers",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50854831"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. "
+      },
+      "Description": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes in",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50861666"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
+      },
+      "Description": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50859326"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
+      },
+      "Description": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50856699"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;charmbracelet\u0026#x2F;crush\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;ch"
+      },
+      "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;charmbracelet\u0026#x2F;crush\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;charmbracelet\u0026#x2F;crush\u003C/a\u003E",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50853931"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Radius"
+      },
+      "Description": "Radius",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50856392"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Lean is cool, but have you heard of Dafny?"
+      },
+      "Description": "Lean is cool, but have you heard of Dafny?",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50855968"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"
+      },
+      "Description": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50850750"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;donmclean.com\u0026#x2F;don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81\u0026#x2F;\u0022"
+      },
+      "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;donmclean.com\u0026#x2F;don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50806671"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "France\u0027s first electronic instrument library to open in Saint-Denis"
+      },
+      "Description": "France\u0027s first electronic instrument library to open in Saint-Denis",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50860362"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "PostHog got attacked and what we\u0027re doing about it"
+      },
+      "Description": "PostHog got attacked and what we\u0027re doing about it",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50856761"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;0x0SojalSec\u0026#x2F;status\u0026#x2F;2131363096803586440\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F"
+      },
+      "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;0x0SojalSec\u0026#x2F;status\u0026#x2F;2131363096803586440\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;0x0SojalSec\u0026#x2F;s",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50852005"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;news.ycomb"
+      },
+      "Description": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=508478",
+      "Suitability": "",
+      "Score": 0
+    }
+  ],
+  "Summary": "\u4ECA\u65E5\u5171 42 \u6761\u6280\u672F\u8D44\u8BAF\uFF0C\u6700\u9AD8\u8BC4\u5206 0/10",
+  "Status": 1
+}
