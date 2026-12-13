@@ -1,0 +1,593 @@
+{
+  "Id": "2026-12-13",
+  "GeneratedAt": "2026-12-13T11:58:59.8849274+00:00",
+  "Items": [
+    {
+      "SourceRef": {
+        "Value": "github:langbot-app/LangBot"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "AI agents that work in your chats - \u8BA9 AI \u5728\u5BF9\u8BDD\u91CC\u5E72\u6D3B / Workflow\u3001Agent\u3001\u77E5\u8BC6\u5E93\u7F16\u6392\u3001\u63D2\u4EF6\u7CFB\u7EDF / Bots for Discord / Slack / LINE / Telegram"
+      },
+      "Description": "AI agents that work in your chats - \u8BA9 AI \u5728\u5BF9\u8BDD\u91CC\u5E72\u6D3B / Workflow\u3001Agent\u3001\u77E5\u8BC6\u5E93\u7F16\u6392\u3001\u63D2\u4EF6\u7CFB\u7EDF / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4F01\u4E1A\u5FAE\u4FE1, \u4F01\u5FAE\u667A\u80FD\u673A\u5668\u4EBA, \u516C\u4F17\u53F7) ",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:BaaRai/ARTEX"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community contin"
+      },
+      "Description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGP",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:PathOfBuildingCommunity/PathOfBuilding-PoE2"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": ""
+      },
+      "Description": "",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:cloudflare/security-audit-skill"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+      },
+      "Description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:koala73/worldmonitor"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping ch"
+      },
+      "Description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and countr",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:CopilotKit/OpenBot"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack:"
+      },
+      "Description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any too",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:NousResearch/hermes-agent"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The agent that grows with you"
+      },
+      "Description": "The agent that grows with you",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:weave-os/router"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Model router for agentic systems. Routes every prompt to the right model in \u003C50ms. Cut costs 40-70% with just an endpoin"
+      },
+      "Description": "Model router for agentic systems. Routes every prompt to the right model in \u003C50ms. Cut costs 40-70% with just an endpoint change.",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:twobirdsfly/Hentai-Park"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\u8DE8\u5E73\u53F0\u6210\u4EBA\u5185\u5BB9\u805A\u5408\u5BA2\u6237\u7AEF\uFF1A\u56FE\u96C6\u3001\u89C6\u9891\u3001\u97F3\u58F0\u3001\u5C0F\u8BF4\u4E0E\u6E38\u620F\u8D44\u6E90\uFF0C\u652F\u6301\u805A\u5408\u641C\u7D22\u3001\u6392\u884C\u699C\u3001\u9605\u8BFB\u64AD\u653E\u3001\u8BA2\u9605\u8FFD\u66F4\u3001\u79BB\u7EBF\u4E0B\u8F7D\u4E0E\u9690\u79C1\u4FDD\u62A4 | Cross-platform adult content client for images, videos, a"
+      },
+      "Description": "\u8DE8\u5E73\u53F0\u6210\u4EBA\u5185\u5BB9\u805A\u5408\u5BA2\u6237\u7AEF\uFF1A\u56FE\u96C6\u3001\u89C6\u9891\u3001\u97F3\u58F0\u3001\u5C0F\u8BF4\u4E0E\u6E38\u620F\u8D44\u6E90\uFF0C\u652F\u6301\u805A\u5408\u641C\u7D22\u3001\u6392\u884C\u699C\u3001\u9605\u8BFB\u64AD\u653E\u3001\u8BA2\u9605\u8FFD\u66F4\u3001\u79BB\u7EBF\u4E0B\u8F7D\u4E0E\u9690\u79C1\u4FDD\u62A4 | Cross-platform adult content client for images, videos, asmr, novels and game resources",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50870018"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "I found re-used images in Alzheimer\u0027s papers"
+      },
+      "Description": "I found re-used images in Alzheimer\u0027s papers",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50870672"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "OpenAI\u0027s proof of the Extended Riemann Hypothesis passes lean checks"
+      },
+      "Description": "OpenAI\u0027s proof of the Extended Riemann Hypothesis passes lean checks",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50867875"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The abc conjecture [pdf]"
+      },
+      "Description": "The abc conjecture [pdf]",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50871717"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors"
+      },
+      "Description": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50871407"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Installing PWA just became way easier"
+      },
+      "Description": "Installing PWA just became way easier",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50867196"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games"
+      },
+      "Description": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50869674"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Zinc: An OCaml Bytecode CPU on FPGA"
+      },
+      "Description": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50869171"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Cat Petting Simulator"
+      },
+      "Description": "Cat Petting Simulator",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50867581"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more"
+      },
+      "Description": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50861722"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Acorn Computers co-founder Chris Curry dies aged 80"
+      },
+      "Description": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50867211"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;lwn.net\u0026#x2F;Articles\u0026#x2F;1113166\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;lwn.net\u0026#x2F;Artic"
+      },
+      "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;lwn.net\u0026#x2F;Articles\u0026#x2F;1113166\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;lwn.net\u0026#x2F;Articles\u0026#x2F;1113166\u0026#x2F;\u003C/a\u003E\u003Cp\u003E\u003C",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50870327"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "BMDS \u2013 Bare Metal Do Stuff"
+      },
+      "Description": "BMDS \u2013 Bare Metal Do Stuff",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50796581"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Building a 3\u2033 1S Toothpick FPV Drone"
+      },
+      "Description": "Building a 3\u2033 1S Toothpick FPV Drone",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50865757"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ern"
+      },
+      "Description": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)\u003Cp\u003EA fe",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50825662"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Teaching distributed SQLite to agree on what time it is"
+      },
+      "Description": "Teaching distributed SQLite to agree on what time it is",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50870425"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Algebraic Independence of Odd Zeta Values [pdf]"
+      },
+      "Description": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50842627"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "A Brain Tumor Patient\u0027s Journey"
+      },
+      "Description": "A Brain Tumor Patient\u0027s Journey",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50871734"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Seagate has sold out all of next years HDD supply, raising prices to test demand"
+      },
+      "Description": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50872367"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Where does P-256 live in a passport?"
+      },
+      "Description": "Where does P-256 live in a passport?",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50869295"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Debian Linux on 2020 iPad Pro with A12Z SoC"
+      },
+      "Description": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50868134"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Show HN: Fixing IKEA\u0027s locked air monitor by writing to its sensor\u0027s I\u00B2C bus"
+      },
+      "Description": "Show HN: Fixing IKEA\u0027s locked air monitor by writing to its sensor\u0027s I\u00B2C bus",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50861500"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "How Diplomats See the World"
+      },
+      "Description": "How Diplomats See the World",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50797621"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The Beauty of Curtis\u0027s Botanical Magazine"
+      },
+      "Description": "The Beauty of Curtis\u0027s Botanical Magazine",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50854703"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Stop the STOP CSAM Act"
+      },
+      "Description": "Stop the STOP CSAM Act",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50865101"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I\u0026#x27;m anything but a g"
+      },
+      "Description": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I\u0026#x27;m anything but a great UI designer, led me to cr",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50869526"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The Making of a Market Maker (2025)"
+      },
+      "Description": "The Making of a Market Maker (2025)",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50866006"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon"
+      },
+      "Description": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50863119"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen.\u003Cp\u003ETh"
+      },
+      "Description": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen.\u003Cp\u003EThe blog post walks through the ",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50867684"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "QEMU is wasting your time"
+      },
+      "Description": "QEMU is wasting your time",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50866224"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Where we live, and where we don\u0027t"
+      },
+      "Description": "Where we live, and where we don\u0027t",
+      "Suitability": "",
+      "Score": 0
+    }
+  ],
+  "Summary": "\u4ECA\u65E5\u5171 39 \u6761\u6280\u672F\u8D44\u8BAF\uFF0C\u6700\u9AD8\u8BC4\u5206 0/10",
+  "Status": 1
+}
