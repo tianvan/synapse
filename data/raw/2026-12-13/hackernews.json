@@ -1,51 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "hn:50870018"
-    },
-    "Type": 1,
-    "Title": "I found re-used images in Alzheimer\u0027s papers",
-    "Url": "https://science.caseyhandmer.com/alzheimers/",
-    "Description": "I found re-used images in Alzheimer\u0027s papers",
-    "Metadata": {
-      "score": "356",
-      "author": "momentmaker",
-      "commentCount": "157"
-    },
-    "FetchedAt": "2026-12-13T03:38:24.2896404+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50870672"
-    },
-    "Type": 1,
-    "Title": "OpenAI\u0027s proof of the Extended Riemann Hypothesis passes lean checks",
-    "Url": "https://math.mit.edu/~drew/erh/",
-    "Description": "OpenAI\u0027s proof of the Extended Riemann Hypothesis passes lean checks",
-    "Metadata": {
-      "score": "215",
-      "author": "pelican0",
-      "commentCount": "128"
-    },
-    "FetchedAt": "2026-12-13T03:38:24.4557907+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50867875"
-    },
-    "Type": 1,
-    "Title": "The abc conjecture [pdf]",
-    "Url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-    "Description": "The abc conjecture [pdf]",
-    "Metadata": {
-      "score": "502",
-      "author": "asdfologist",
-      "commentCount": "481"
-    },
-    "FetchedAt": "2026-12-13T03:38:24.6580576+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50871717"
     },
     "Type": 1,
@@ -103,21 +58,6 @@
       "commentCount": "5"
     },
     "FetchedAt": "2026-12-13T03:38:24.9563225+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50869171"
-    },
-    "Type": 1,
-    "Title": "Cat Petting Simulator",
-    "Url": "https://pet-the-cat.pages.dev/",
-    "Description": "Cat Petting Simulator",
-    "Metadata": {
-      "score": "152",
-      "author": "cainxinth",
-      "commentCount": "60"
-    },
-    "FetchedAt": "2026-12-13T03:38:25.0024691+00:00"
   },
   {
     "ExternalId": {
@@ -448,5 +388,455 @@
       "commentCount": "66"
     },
     "FetchedAt": "2026-12-13T03:38:26.2399849+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50879862"
+    },
+    "Type": 1,
+    "Title": "AI is writing the equivalent of the public internet every 15 days",
+    "Url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "Description": "AI is writing the equivalent of the public internet every 15 days",
+    "Metadata": {
+      "score": "136",
+      "author": "theanonymousone",
+      "commentCount": "117"
+    },
+    "FetchedAt": "2026-12-13T20:41:57.6510037+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50880229"
+    },
+    "Type": 1,
+    "Title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "Url": "https://gravitylinux.org/blog/m4-release/",
+    "Description": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "Metadata": {
+      "score": "49",
+      "author": "ADevWithAnIdea",
+      "commentCount": "9"
+    },
+    "FetchedAt": "2026-12-13T20:41:57.6851043+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50880426"
+    },
+    "Type": 1,
+    "Title": "Ask HN: What are you working on? (December 2026)",
+    "Url": "https://news.ycombinator.com/item?id=50880426",
+    "Description": "What are you working on? What have you been curious about lately?",
+    "Metadata": {
+      "score": "29",
+      "author": "david927",
+      "commentCount": "52"
+    },
+    "FetchedAt": "2026-12-13T20:41:57.7186837+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50839932"
+    },
+    "Type": 1,
+    "Title": "The S\u00D8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+    "Url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+    "Description": "The S\u00D8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+    "Metadata": {
+      "score": "102",
+      "author": "leephillips",
+      "commentCount": "48"
+    },
+    "FetchedAt": "2026-12-13T20:41:57.7509615+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50869724"
+    },
+    "Type": 1,
+    "Title": "AI agent cracks HDMI\u0027s HDCP 2.x encryption with keys from 303 monitors",
+    "Url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "Description": "AI agent cracks HDMI\u0027s HDCP 2.x encryption with keys from 303 monitors",
+    "Metadata": {
+      "score": "74",
+      "author": "xnx",
+      "commentCount": "15"
+    },
+    "FetchedAt": "2026-12-13T20:41:57.795279+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50876802"
+    },
+    "Type": 1,
+    "Title": "First steps on a new server",
+    "Url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+    "Description": "First steps on a new server",
+    "Metadata": {
+      "score": "272",
+      "author": "dalvrosa",
+      "commentCount": "137"
+    },
+    "FetchedAt": "2026-12-13T20:41:57.8498717+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50879699"
+    },
+    "Type": 1,
+    "Title": "Consider the Lobster (2004) [pdf]",
+    "Url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+    "Description": "Consider the Lobster (2004) [pdf]",
+    "Metadata": {
+      "score": "42",
+      "author": "Rygian",
+      "commentCount": "10"
+    },
+    "FetchedAt": "2026-12-13T20:41:57.8915389+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50876644"
+    },
+    "Type": 1,
+    "Title": "I turned my hometown into a 144 km\u00B2 open world by talking to an old Echo Dot",
+    "Url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+    "Description": "I turned my hometown into a 144 km\u00B2 open world by talking to an old Echo Dot",
+    "Metadata": {
+      "score": "240",
+      "author": "kotrys_bartas",
+      "commentCount": "113"
+    },
+    "FetchedAt": "2026-12-13T20:41:57.928313+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50879762"
+    },
+    "Type": 1,
+    "Title": "Google Fi adds Verizon as a second 5G network",
+    "Url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;www.reddit.com\u0026#x2F;r\u0026#x2F;GoogleFi\u0026#x2F;comments\u0026#x2F;1xt0uqi\u0026#x2F;fis_new_network_is_verizon\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;www.reddit.com\u0026#x2F;r\u0026#x2F;GoogleFi\u0026#x2F;comments\u0026#x2F;1xt0uqi\u0026#x2F;fis_new_n...\u003C/a\u003E\u003Cp\u003E\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;arstechnica.com\u0026#x2F;google\u0026#x2F;2026\u0026#x2F;11\u0026#x2F;google-fi-adds-support-for-a-second-5g-network-wont-say-which-one\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;arstechnica.com\u0026#x2F;google\u0026#x2F;2026\u0026#x2F;11\u0026#x2F;google-fi-adds-s",
+    "Metadata": {
+      "score": "70",
+      "author": "pcvetkovski",
+      "commentCount": "47"
+    },
+    "FetchedAt": "2026-12-13T20:41:57.9827825+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50876782"
+    },
+    "Type": 1,
+    "Title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+    "Url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "Description": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+    "Metadata": {
+      "score": "184",
+      "author": "thepirateface",
+      "commentCount": "31"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.0206361+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50877748"
+    },
+    "Type": 1,
+    "Title": "Rust Needs to Decentralize",
+    "Url": "https://jyn.dev/rust-needs-to-decentralize/",
+    "Description": "Rust Needs to Decentralize",
+    "Metadata": {
+      "score": "84",
+      "author": "emschwartz",
+      "commentCount": "46"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.0883876+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50875205"
+    },
+    "Type": 1,
+    "Title": "Engineered fabric cools skin by up to 12\u00B0C in extreme heat",
+    "Url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+    "Description": "Engineered fabric cools skin by up to 12\u00B0C in extreme heat",
+    "Metadata": {
+      "score": "205",
+      "author": "giuliomagnifico",
+      "commentCount": "98"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.1200786+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50872798"
+    },
+    "Type": 1,
+    "Title": "Ask HN: What are you optimistic about?",
+    "Url": "https://news.ycombinator.com/item?id=50872798",
+    "Description": "I\u2019m trying to do a Brockman\u0026#x2F;edge.org (https:\u0026#x2F;\u0026#x2F;www.edge.org\u0026#x2F;annual-questions) style annual question series on HN.\u003Cp\u003ELink to the question on edge.org (https:\u0026#x2F;\u0026#x2F;www.edge.org\u0026#x2F;annual-question\u0026#x2F;what-are-you-optimistic-about)",
+    "Metadata": {
+      "score": "535",
+      "author": "joddystreet",
+      "commentCount": "1035"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.1718986+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50878383"
+    },
+    "Type": 1,
+    "Title": "A Language for Nobody",
+    "Url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+    "Description": "A Language for Nobody",
+    "Metadata": {
+      "score": "24",
+      "author": "Tomte",
+      "commentCount": "5"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.2280085+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50874752"
+    },
+    "Type": 1,
+    "Title": "Disappearing White Christmas",
+    "Url": "https://www.adriankrebs.ch/blog/white-christmas/",
+    "Description": "Disappearing White Christmas",
+    "Metadata": {
+      "score": "325",
+      "author": "hubraumhugo",
+      "commentCount": "179"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.2659782+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50812187"
+    },
+    "Type": 1,
+    "Title": "An FSK radio on a tiny open-source chip",
+    "Url": "https://zerotoasiccourse.com/fsk-radio/",
+    "Description": "An FSK radio on a tiny open-source chip",
+    "Metadata": {
+      "score": "37",
+      "author": "hasheddan",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.296021+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50876124"
+    },
+    "Type": 1,
+    "Title": "Ask HN: Best Podcasts of 2026?",
+    "Url": "https://news.ycombinator.com/item?id=50876124",
+    "Description": "For me:\n- TBPN\n- World War II with Tom Hanks\n- Bear Hunt\n- Prof G Markets\n- Philosphize This!\n- Stratechery\n- Sean Carroll\u2019s Mindscape\n- Cheeky Pint",
+    "Metadata": {
+      "score": "93",
+      "author": "adriancooney",
+      "commentCount": "143"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.3293104+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50872748"
+    },
+    "Type": 1,
+    "Title": "A guide through civil court for people who show up alone",
+    "Url": "https://free.law/justice-initiatives/litigant-portal/",
+    "Description": "A guide through civil court for people who show up alone",
+    "Metadata": {
+      "score": "20",
+      "author": "mooreds",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.3598932+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50839509"
+    },
+    "Type": 1,
+    "Title": "Lap: A Lisp Assembly Program for x86-64",
+    "Url": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
+    "Description": "Lap: A Lisp Assembly Program for x86-64",
+    "Metadata": {
+      "score": "60",
+      "author": "nemoniac",
+      "commentCount": "12"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.3903553+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50875702"
+    },
+    "Type": 1,
+    "Title": "Apple\u0027s password reset is offline with error 503",
+    "Url": "https://iforgot.apple.com/",
+    "Description": "Apple\u0027s password reset is offline with error 503",
+    "Metadata": {
+      "score": "342",
+      "author": "sandebert",
+      "commentCount": "188"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.4214278+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50879674"
+    },
+    "Type": 1,
+    "Title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "Url": "https://www.air.security/blog-posts/ai-hulud",
+    "Description": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "Metadata": {
+      "score": "61",
+      "author": "Anon84",
+      "commentCount": "26"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.4554759+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50870018"
+    },
+    "Type": 1,
+    "Title": "I found re-used images in Alzheimer\u0027s papers",
+    "Url": "https://science.caseyhandmer.com/alzheimers/",
+    "Description": "I found re-used images in Alzheimer\u0027s papers",
+    "Metadata": {
+      "score": "684",
+      "author": "momentmaker",
+      "commentCount": "311"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.5026492+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50873078"
+    },
+    "Type": 1,
+    "Title": "Memory safe C and C\u002B\u002B, checked at compile time",
+    "Url": "https://safe-c-project.github.io/",
+    "Description": "Memory safe C and C\u002B\u002B, checked at compile time",
+    "Metadata": {
+      "score": "318",
+      "author": "rurban",
+      "commentCount": "220"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.5403433+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50809004"
+    },
+    "Type": 1,
+    "Title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
+    "Url": "https://garo-lang.interjectedfuture.com/",
+    "Description": "Show HN: A mashup between array-oriented lang and Korean Hangul",
+    "Metadata": {
+      "score": "92",
+      "author": "iamwil",
+      "commentCount": "30"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.5715987+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50870672"
+    },
+    "Type": 1,
+    "Title": "The extended Riemann hypothesis",
+    "Url": "https://math.mit.edu/~drew/erh/",
+    "Description": "The extended Riemann hypothesis",
+    "Metadata": {
+      "score": "458",
+      "author": "pelican0",
+      "commentCount": "273"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.6165075+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50839955"
+    },
+    "Type": 1,
+    "Title": "3D Printed Octocontrabass Clarinet [video]",
+    "Url": "https://www.youtube.com/watch?v=-MZY_Eo-awA",
+    "Description": "3D Printed Octocontrabass Clarinet [video]",
+    "Metadata": {
+      "score": "10",
+      "author": "agarv",
+      "commentCount": "6"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.6462495+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50845823"
+    },
+    "Type": 1,
+    "Title": "The history\u2013and pleasures\u2013of traveling and reading",
+    "Url": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/",
+    "Description": "The history\u2013and pleasures\u2013of traveling and reading",
+    "Metadata": {
+      "score": "31",
+      "author": "lermontov",
+      "commentCount": "7"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.675127+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50878719"
+    },
+    "Type": 1,
+    "Title": "\u0027The era of NDAs is over\u0027: Tech companies retrench under pressure",
+    "Url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
+    "Description": "\u0027The era of NDAs is over\u0027: Tech companies retrench under pressure",
+    "Metadata": {
+      "score": "78",
+      "author": "JumpCrisscross",
+      "commentCount": "25"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.7428368+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50869171"
+    },
+    "Type": 1,
+    "Title": "Cat Petting Simulator",
+    "Url": "https://pet-the-cat.pages.dev/",
+    "Description": "Cat Petting Simulator",
+    "Metadata": {
+      "score": "484",
+      "author": "cainxinth",
+      "commentCount": "145"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.7717028+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50867875"
+    },
+    "Type": 1,
+    "Title": "The abc conjecture [pdf]",
+    "Url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "Description": "The abc conjecture [pdf]",
+    "Metadata": {
+      "score": "609",
+      "author": "asdfologist",
+      "commentCount": "569"
+    },
+    "FetchedAt": "2026-12-13T20:41:58.839182+00:00"
   }
 ]

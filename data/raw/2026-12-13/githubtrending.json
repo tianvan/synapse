@@ -51,39 +51,6 @@
   },
   {
     "ExternalId": {
-      "Value": "github:cloudflare/security-audit-skill"
-    },
-    "Type": 0,
-    "Title": "cloudflare/security-audit-skill",
-    "Url": "https://github.com/cloudflare/security-audit-skill",
-    "Description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "Metadata": {
-      "owner": "cloudflare",
-      "repo": "security-audit-skill",
-      "language": "JavaScript",
-      "stars": "1,416"
-    },
-    "FetchedAt": "2026-12-13T03:38:22.9143441+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:koala73/worldmonitor"
-    },
-    "Type": 0,
-    "Title": "koala73/worldmonitor",
-    "Url": "https://github.com/koala73/worldmonitor",
-    "Description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "Metadata": {
-      "owner": "koala73",
-      "repo": "worldmonitor",
-      "language": "TypeScript",
-      "stars": "607",
-      "topics": "agent, ai, dashboard, gemini-cli-extension, geopolitics, mcp, mcp-server, monitoring, news, opensource, osint, palantir, situation"
-    },
-    "FetchedAt": "2026-12-13T03:38:23.0914173+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:CopilotKit/OpenBot"
     },
     "Type": 0,
@@ -98,23 +65,6 @@
       "topics": "ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp"
     },
     "FetchedAt": "2026-12-13T03:38:23.2690004+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:NousResearch/hermes-agent"
-    },
-    "Type": 0,
-    "Title": "NousResearch/hermes-agent",
-    "Url": "https://github.com/NousResearch/hermes-agent",
-    "Description": "The agent that grows with you",
-    "Metadata": {
-      "owner": "NousResearch",
-      "repo": "hermes-agent",
-      "language": "Python",
-      "stars": "342",
-      "topics": "ai, ai-agent, ai-agents, anthropic, chatgpt, claude, claude-code, codex, hermes, hermes-agent, llm, nous-research, openai"
-    },
-    "FetchedAt": "2026-12-13T03:38:23.4492005+00:00"
   },
   {
     "ExternalId": {
@@ -135,6 +85,22 @@
   },
   {
     "ExternalId": {
+      "Value": "github:cloudflare/security-audit-skill"
+    },
+    "Type": 0,
+    "Title": "cloudflare/security-audit-skill",
+    "Url": "https://github.com/cloudflare/security-audit-skill",
+    "Description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "Metadata": {
+      "owner": "cloudflare",
+      "repo": "security-audit-skill",
+      "language": "JavaScript",
+      "stars": "835"
+    },
+    "FetchedAt": "2026-12-13T20:41:56.1460495+00:00"
+  },
+  {
+    "ExternalId": {
       "Value": "github:twobirdsfly/Hentai-Park"
     },
     "Type": 0,
@@ -145,8 +111,109 @@
       "owner": "twobirdsfly",
       "repo": "Hentai-Park",
       "language": "TypeScript",
-      "stars": "1,618"
+      "stars": "1,651"
     },
-    "FetchedAt": "2026-12-13T03:38:23.8294962+00:00"
+    "FetchedAt": "2026-12-13T20:41:56.3383806+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:koala73/worldmonitor"
+    },
+    "Type": 0,
+    "Title": "koala73/worldmonitor",
+    "Url": "https://github.com/koala73/worldmonitor",
+    "Description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "Metadata": {
+      "owner": "koala73",
+      "repo": "worldmonitor",
+      "language": "TypeScript",
+      "stars": "606",
+      "topics": "agent, ai, dashboard, gemini-cli-extension, geopolitics, mcp, mcp-server, monitoring, news, opensource, osint, palantir, situation"
+    },
+    "FetchedAt": "2026-12-13T20:41:56.4825355+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:KeygraphHQ/shannon"
+    },
+    "Type": 0,
+    "Title": "KeygraphHQ/shannon",
+    "Url": "https://github.com/KeygraphHQ/shannon",
+    "Description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "Metadata": {
+      "owner": "KeygraphHQ",
+      "repo": "shannon",
+      "language": "TypeScript",
+      "stars": "78",
+      "topics": "ai-penetration-testing, ai-security, api-security, appsec, ci-cd, cybersecurity, devsecops, ethical-hacking, offensive-security, owasp, penetration-testing, pentesting, pentesting-tools, red-teaming, sarif, security, security-audit, security-automation, security-testing, security-tools"
+    },
+    "FetchedAt": "2026-12-13T20:41:56.6205206+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:NousResearch/hermes-agent"
+    },
+    "Type": 0,
+    "Title": "NousResearch/hermes-agent",
+    "Url": "https://github.com/NousResearch/hermes-agent",
+    "Description": "The agent that grows with you",
+    "Metadata": {
+      "owner": "NousResearch",
+      "repo": "hermes-agent",
+      "language": "Python",
+      "stars": "579",
+      "topics": "ai, ai-agent, ai-agents, anthropic, chatgpt, claude, claude-code, codex, hermes, hermes-agent, llm, nous-research, openai"
+    },
+    "FetchedAt": "2026-12-13T20:41:56.7919658+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:shiyu-coder/Kronos"
+    },
+    "Type": 0,
+    "Title": "shiyu-coder/Kronos",
+    "Url": "https://github.com/shiyu-coder/Kronos",
+    "Description": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "Metadata": {
+      "owner": "shiyu-coder",
+      "repo": "Kronos",
+      "language": "Python",
+      "stars": "65"
+    },
+    "FetchedAt": "2026-12-13T20:41:56.9685603+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:MervinPraison/PraisonAI"
+    },
+    "Type": 0,
+    "Title": "MervinPraison/PraisonAI",
+    "Url": "https://github.com/MervinPraison/PraisonAI",
+    "Description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "Metadata": {
+      "owner": "MervinPraison",
+      "repo": "PraisonAI",
+      "language": "Python",
+      "stars": "27",
+      "topics": "agents, ai, ai-agent-framework, ai-agent-sdk, ai-agents, ai-agents-sdk, aiagents, air-gapped, framework, llm, multi-agent, multi-agent-system, multi-agents, on-premise, openclaw, private-ai, python, regulated-industries, self-hosted"
+    },
+    "FetchedAt": "2026-12-13T20:41:57.1161093+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:antoniaci/blackbird"
+    },
+    "Type": 0,
+    "Title": "antoniaci/blackbird",
+    "Url": "https://github.com/antoniaci/blackbird",
+    "Description": "An OSINT tool to search for accounts by username and email in social networks.",
+    "Metadata": {
+      "owner": "antoniaci",
+      "repo": "blackbird",
+      "language": "Python",
+      "stars": "61",
+      "topics": "cybersecurity, osint, pentesting, python"
+    },
+    "FetchedAt": "2026-12-13T20:41:57.2676772+00:00"
   }
 ]
