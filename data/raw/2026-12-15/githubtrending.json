@@ -1,0 +1,169 @@
+[
+  {
+    "ExternalId": {
+      "Value": "github:heygen-com/hyperframes"
+    },
+    "Type": 0,
+    "Title": "heygen-com/hyperframes",
+    "Url": "https://github.com/heygen-com/hyperframes",
+    "Description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "Metadata": {
+      "owner": "heygen-com",
+      "repo": "hyperframes",
+      "language": "TypeScript",
+      "stars": "1,514",
+      "topics": "agent-skills, ai, ai-agents, ai-video, ai-video-editor, animation, claude-code, ffmpeg, gsap, html, html-to-video, mcp, motion-graphics, puppeteer, remotion-alternative, rendering, typescript, video-editing, video-editor, video-generation"
+    },
+    "FetchedAt": "2026-12-15T09:14:32.621121+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:horizon-rust/horizon"
+    },
+    "Type": 0,
+    "Title": "horizon-rust/horizon",
+    "Url": "https://github.com/horizon-rust/horizon",
+    "Description": "Minecraft 26.3 rewritten in Rust.",
+    "Metadata": {
+      "owner": "horizon-rust",
+      "repo": "horizon",
+      "language": "Rust",
+      "stars": "85",
+      "topics": "game-engine, gamedev, linux, minecraft, minecraft-java, reimplementation, rust, voxel, vulkan, wgpu"
+    },
+    "FetchedAt": "2026-12-15T09:14:32.9119138+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:openai/skills"
+    },
+    "Type": 0,
+    "Title": "openai/skills",
+    "Url": "https://github.com/openai/skills",
+    "Description": "Skills Catalog for Codex",
+    "Metadata": {
+      "owner": "openai",
+      "repo": "skills",
+      "language": "Python",
+      "stars": "95"
+    },
+    "FetchedAt": "2026-12-15T09:14:33.0923675+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:Alishahryar1/free-claude-code"
+    },
+    "Type": 0,
+    "Title": "Alishahryar1/free-claude-code",
+    "Url": "https://github.com/Alishahryar1/free-claude-code",
+    "Description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B\u002B free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness \u002B multi-model) like OpenClaw (voice supported \u002B ToS friendly)",
+    "Metadata": {
+      "owner": "Alishahryar1",
+      "repo": "free-claude-code",
+      "language": "Python",
+      "stars": "496"
+    },
+    "FetchedAt": "2026-12-15T09:14:33.2845963+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:twobirdsfly/Hentai-Park"
+    },
+    "Type": 0,
+    "Title": "twobirdsfly/Hentai-Park",
+    "Url": "https://github.com/twobirdsfly/Hentai-Park",
+    "Description": "\u8DE8\u5E73\u53F0\u6210\u4EBA\u5185\u5BB9\u805A\u5408\u5BA2\u6237\u7AEF\uFF1A\u56FE\u96C6\u3001\u89C6\u9891\u3001\u97F3\u58F0\u3001\u5C0F\u8BF4\u4E0E\u6E38\u620F\u8D44\u6E90\uFF0C\u652F\u6301\u805A\u5408\u641C\u7D22\u3001\u6392\u884C\u699C\u3001\u9605\u8BFB\u64AD\u653E\u3001\u8BA2\u9605\u8FFD\u66F4\u3001\u79BB\u7EBF\u4E0B\u8F7D\u4E0E\u9690\u79C1\u4FDD\u62A4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "Metadata": {
+      "owner": "twobirdsfly",
+      "repo": "Hentai-Park",
+      "language": "TypeScript",
+      "stars": "3,377"
+    },
+    "FetchedAt": "2026-12-15T09:14:33.4630248+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:KeygraphHQ/shannon"
+    },
+    "Type": 0,
+    "Title": "KeygraphHQ/shannon",
+    "Url": "https://github.com/KeygraphHQ/shannon",
+    "Description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "Metadata": {
+      "owner": "KeygraphHQ",
+      "repo": "shannon",
+      "language": "TypeScript",
+      "stars": "673",
+      "topics": "ai-penetration-testing, ai-security, api-security, appsec, ci-cd, cybersecurity, devsecops, ethical-hacking, offensive-security, owasp, penetration-testing, pentesting, pentesting-tools, red-teaming, sarif, security, security-audit, security-automation, security-testing, security-tools"
+    },
+    "FetchedAt": "2026-12-15T09:14:33.6446926+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:NousResearch/hermes-agent"
+    },
+    "Type": 0,
+    "Title": "NousResearch/hermes-agent",
+    "Url": "https://github.com/NousResearch/hermes-agent",
+    "Description": "The agent that grows with you",
+    "Metadata": {
+      "owner": "NousResearch",
+      "repo": "hermes-agent",
+      "language": "Python",
+      "stars": "671",
+      "topics": "ai, ai-agent, ai-agents, anthropic, chatgpt, claude, claude-code, codex, hermes, hermes-agent, llm, nous-research, openai"
+    },
+    "FetchedAt": "2026-12-15T09:14:33.861357+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:qbittorrent/qBittorrent"
+    },
+    "Type": 0,
+    "Title": "qbittorrent/qBittorrent",
+    "Url": "https://github.com/qbittorrent/qBittorrent",
+    "Description": "qBittorrent BitTorrent client",
+    "Metadata": {
+      "owner": "qbittorrent",
+      "repo": "qBittorrent",
+      "language": "C\u002B\u002B",
+      "stars": "45",
+      "topics": "bittorrent, bittorrent-client, c-plus-plus, crossplatform, torrent, torrent-client"
+    },
+    "FetchedAt": "2026-12-15T09:14:34.0553344+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:openai/openai-cookbook"
+    },
+    "Type": 0,
+    "Title": "openai/openai-cookbook",
+    "Url": "https://github.com/openai/openai-cookbook",
+    "Description": "Examples and guides for using the OpenAI API",
+    "Metadata": {
+      "owner": "openai",
+      "repo": "openai-cookbook",
+      "language": "Jupyter Notebook",
+      "stars": "61",
+      "topics": "chatgpt, gpt-4, openai, openai-api"
+    },
+    "FetchedAt": "2026-12-15T09:14:34.2845121+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:Genymobile/scrcpy"
+    },
+    "Type": 0,
+    "Title": "Genymobile/scrcpy",
+    "Url": "https://github.com/Genymobile/scrcpy",
+    "Description": "Display and control your Android device",
+    "Metadata": {
+      "owner": "Genymobile",
+      "repo": "scrcpy",
+      "language": "C",
+      "stars": "174",
+      "topics": "android, c, camera, ffmpeg, libav, mirroring, recording, screen, sdl3, virtualdisplay"
+    },
+    "FetchedAt": "2026-12-15T09:14:34.4645915+00:00"
+  }
+]
