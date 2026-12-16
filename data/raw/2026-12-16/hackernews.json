@@ -316,96 +316,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:50921547"
-    },
-    "Type": 1,
-    "Title": "Gemini Titanium",
-    "Url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "Description": "Gemini Titanium",
-    "Metadata": {
-      "score": "92",
-      "author": "acossta",
-      "commentCount": "28"
-    },
-    "FetchedAt": "2026-12-16T16:32:04.5606758+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50920167"
-    },
-    "Type": 1,
-    "Title": "Micron and Apple expand partnership with American-made memory",
-    "Url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-    "Description": "Micron and Apple expand partnership with American-made memory",
-    "Metadata": {
-      "score": "143",
-      "author": "frizlab",
-      "commentCount": "43"
-    },
-    "FetchedAt": "2026-12-16T16:32:04.5950533+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50920909"
-    },
-    "Type": 1,
-    "Title": "Opensky \u2013 The best open-source alternative to OpenAI Skydive",
-    "Url": "https://github.com/saadkamal/opensky",
-    "Description": "Opensky \u2013 The best open-source alternative to OpenAI Skydive",
-    "Metadata": {
-      "score": "88",
-      "author": "alfanick",
-      "commentCount": "28"
-    },
-    "FetchedAt": "2026-12-16T16:32:04.6289343+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50919789"
-    },
-    "Type": 1,
-    "Title": "Decoupling the Unix Dynamic Linker from the C Library",
-    "Url": "https://arxiv.org/abs/2612.23815",
-    "Description": "Decoupling the Unix Dynamic Linker from the C Library",
-    "Metadata": {
-      "score": "112",
-      "author": "mfrw",
-      "commentCount": "37"
-    },
-    "FetchedAt": "2026-12-16T16:32:04.6637168+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50918356"
-    },
-    "Type": 1,
-    "Title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-    "Url": "https://blog.ui.com/article/introducing-unifi-remote",
-    "Description": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-    "Metadata": {
-      "score": "166",
-      "author": "reimertz",
-      "commentCount": "66"
-    },
-    "FetchedAt": "2026-12-16T16:32:04.6980593+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50917360"
-    },
-    "Type": 1,
-    "Title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-    "Url": "https://cloud-lab-lovis.vercel.app",
-    "Description": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-    "Metadata": {
-      "score": "333",
-      "author": "Ericuka",
-      "commentCount": "62"
-    },
-    "FetchedAt": "2026-12-16T16:32:04.7327923+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50921426"
     },
     "Type": 1,
@@ -763,5 +673,455 @@
       "commentCount": "24"
     },
     "FetchedAt": "2026-12-16T16:32:05.5790527+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50924202"
+    },
+    "Type": 1,
+    "Title": "The end of Anna\u0027s Archive",
+    "Url": "https://annas-archive.gl/",
+    "Description": "The end of Anna\u0027s Archive",
+    "Metadata": {
+      "score": "1978",
+      "author": "jarboot",
+      "commentCount": "449"
+    },
+    "FetchedAt": "2026-12-16T23:40:25.7707285+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50925154"
+    },
+    "Type": 1,
+    "Title": "Own Your Phone Initiative",
+    "Url": "https://www.ownyourphone.org/",
+    "Description": "Own Your Phone Initiative",
+    "Metadata": {
+      "score": "525",
+      "author": "todsacerdoti",
+      "commentCount": "173"
+    },
+    "FetchedAt": "2026-12-16T23:40:25.8207699+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50925298"
+    },
+    "Type": 1,
+    "Title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "Url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "Description": "Gemini Live 1 and Gemini Live Duplex 1",
+    "Metadata": {
+      "score": "193",
+      "author": "acossta",
+      "commentCount": "80"
+    },
+    "FetchedAt": "2026-12-16T23:40:25.871446+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50924548"
+    },
+    "Type": 1,
+    "Title": "Tapping Don\u0027t Allow did not stop an app from accessing camera in iOS",
+    "Url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+    "Description": "Tapping Don\u0027t Allow did not stop an app from accessing camera in iOS",
+    "Metadata": {
+      "score": "278",
+      "author": "MrFinch",
+      "commentCount": "78"
+    },
+    "FetchedAt": "2026-12-16T23:40:25.9215658+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50923985"
+    },
+    "Type": 1,
+    "Title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "Url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "Description": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "Metadata": {
+      "score": "217",
+      "author": "wondersky",
+      "commentCount": "62"
+    },
+    "FetchedAt": "2026-12-16T23:40:25.9730604+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50925118"
+    },
+    "Type": 1,
+    "Title": "Xorg-Server 26.1.0",
+    "Url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+    "Description": "Xorg-Server 26.1.0",
+    "Metadata": {
+      "score": "119",
+      "author": "marmight",
+      "commentCount": "33"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.0243889+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50925648"
+    },
+    "Type": 1,
+    "Title": "Muse Ember 1.1",
+    "Url": "https://dev.meta.ai/models/muse-ember",
+    "Description": "Muse Ember 1.1",
+    "Metadata": {
+      "score": "95",
+      "author": "nthypes",
+      "commentCount": "35"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.1099504+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50921804"
+    },
+    "Type": 1,
+    "Title": "AI undermines decades of research on effective problem solving",
+    "Url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "Description": "AI undermines decades of research on effective problem solving",
+    "Metadata": {
+      "score": "332",
+      "author": "eigenBasis",
+      "commentCount": "148"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.160587+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50920167"
+    },
+    "Type": 1,
+    "Title": "Micron and Apple expand partnership with American-made memory",
+    "Url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "Description": "Micron and Apple expand partnership with American-made memory",
+    "Metadata": {
+      "score": "397",
+      "author": "frizlab",
+      "commentCount": "182"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.2142063+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50924467"
+    },
+    "Type": 1,
+    "Title": "Further theorems beyond the 41 dropped by Alp\u00F6ge\u2013Anon\u2013Claude",
+    "Url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "Description": "Further theorems beyond the 41 dropped by Alp\u00F6ge\u2013Anon\u2013Claude",
+    "Metadata": {
+      "score": "119",
+      "author": "throwway262515",
+      "commentCount": "72"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.2833436+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50925121"
+    },
+    "Type": 1,
+    "Title": "Upcoming Critical PHP Security Release",
+    "Url": "https://www.php.net/archive/2026.php",
+    "Description": "Upcoming Critical PHP Security Release",
+    "Metadata": {
+      "score": "26",
+      "author": "xd",
+      "commentCount": "7"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.333295+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50920909"
+    },
+    "Type": 1,
+    "Title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+    "Url": "https://github.com/saadkamal/opensky",
+    "Description": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+    "Metadata": {
+      "score": "404",
+      "author": "alfanick",
+      "commentCount": "106"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.3842056+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50921498"
+    },
+    "Type": 1,
+    "Title": "What\u0027s using all my System Data on iOS?",
+    "Url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+    "Description": "What\u0027s using all my System Data on iOS?",
+    "Metadata": {
+      "score": "70",
+      "author": "skimberk1",
+      "commentCount": "18"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.4343686+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50919927"
+    },
+    "Type": 1,
+    "Title": "Finding Shakespeare in a Haystack",
+    "Url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+    "Description": "Finding Shakespeare in a Haystack",
+    "Metadata": {
+      "score": "21",
+      "author": "benbreen",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.4848665+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50921547"
+    },
+    "Type": 1,
+    "Title": "Gemini Titanium",
+    "Url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "Description": "Gemini Titanium",
+    "Metadata": {
+      "score": "615",
+      "author": "acossta",
+      "commentCount": "293"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.5346705+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50873899"
+    },
+    "Type": 1,
+    "Title": "What Is Entropy? A Measure of Just How Little We Know",
+    "Url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
+    "Description": "What Is Entropy? A Measure of Just How Little We Know",
+    "Metadata": {
+      "score": "13",
+      "author": "yeetosaurusrex",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.5986355+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50921788"
+    },
+    "Type": 1,
+    "Title": "Allstate has been attacked almost continuously by AI tools",
+    "Url": "https://www.allstate.com/serviceupdate",
+    "Description": "Allstate has been attacked almost continuously by AI tools",
+    "Metadata": {
+      "score": "387",
+      "author": "deroe",
+      "commentCount": "299"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.6516017+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50924795"
+    },
+    "Type": 1,
+    "Title": "ClickHouse: Add the \u0060KDB\u0060 table engine and the \u0060kdb\u0060 table function",
+    "Url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+    "Description": "ClickHouse: Add the \u0060KDB\u0060 table engine and the \u0060kdb\u0060 table function",
+    "Metadata": {
+      "score": "34",
+      "author": "tosh",
+      "commentCount": "16"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.7030523+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50922351"
+    },
+    "Type": 1,
+    "Title": "Statular (YC S23) Is Hiring a Founding Engineer",
+    "Url": "https://www.workatastartup.com/jobs/130698",
+    "Description": "Statular (YC S23) Is Hiring a Founding Engineer",
+    "Metadata": {
+      "score": "1",
+      "author": "brianjkim21",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.7546584+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50923155"
+    },
+    "Type": 1,
+    "Title": "SDR32 \u2013 A Modern RTL-SDR Alternative",
+    "Url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+    "Description": "SDR32 \u2013 A Modern RTL-SDR Alternative",
+    "Metadata": {
+      "score": "102",
+      "author": "zdw",
+      "commentCount": "33"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.8059203+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50897442"
+    },
+    "Type": 1,
+    "Title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+    "Url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+    "Description": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+    "Metadata": {
+      "score": "108",
+      "author": "xavdid",
+      "commentCount": "27"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.8562562+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50925475"
+    },
+    "Type": 1,
+    "Title": "Evaluating AI agents on open-ended computer architecture design",
+    "Url": "https://arxiv.org/abs/2612.21142",
+    "Description": "Evaluating AI agents on open-ended computer architecture design",
+    "Metadata": {
+      "score": "7",
+      "author": "wangbr145",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.9062953+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50872453"
+    },
+    "Type": 1,
+    "Title": "PGPony: Real PGP encryption, in your pocket",
+    "Url": "https://pgpony.app/",
+    "Description": "PGPony: Real PGP encryption, in your pocket",
+    "Metadata": {
+      "score": "28",
+      "author": "jonbaer",
+      "commentCount": "6"
+    },
+    "FetchedAt": "2026-12-16T23:40:26.9587556+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50927560"
+    },
+    "Type": 1,
+    "Title": "Show HN: I\u0027m 80 and built a wisdom playground with AI",
+    "Url": "https://wisdomtable.ai/",
+    "Description": "Show HN: I\u0027m 80 and built a wisdom playground with AI",
+    "Metadata": {
+      "score": "16",
+      "author": "pmandelstein",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-12-16T23:40:27.0095501+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50869337"
+    },
+    "Type": 1,
+    "Title": "How Redis Stays Fast with a Single-Threaded Event Loop",
+    "Url": "https://sushantdhiman.dev/blog/redis-decode-2/",
+    "Description": "How Redis Stays Fast with a Single-Threaded Event Loop",
+    "Metadata": {
+      "score": "38",
+      "author": "thunderbong",
+      "commentCount": "15"
+    },
+    "FetchedAt": "2026-12-16T23:40:27.0606265+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50919789"
+    },
+    "Type": 1,
+    "Title": "Decoupling the Unix Dynamic Linker from the C Library",
+    "Url": "https://arxiv.org/abs/2612.23815",
+    "Description": "Decoupling the Unix Dynamic Linker from the C Library",
+    "Metadata": {
+      "score": "205",
+      "author": "mfrw",
+      "commentCount": "78"
+    },
+    "FetchedAt": "2026-12-16T23:40:27.1104921+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50918356"
+    },
+    "Type": 1,
+    "Title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+    "Url": "https://blog.ui.com/article/introducing-unifi-remote",
+    "Description": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+    "Metadata": {
+      "score": "269",
+      "author": "reimertz",
+      "commentCount": "118"
+    },
+    "FetchedAt": "2026-12-16T23:40:27.1603304+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50926021"
+    },
+    "Type": 1,
+    "Title": "OpenCode \u2013 Degraded Performance",
+    "Url": "https://opencode.ai/status/",
+    "Description": "OpenCode \u2013 Degraded Performance",
+    "Metadata": {
+      "score": "20",
+      "author": "skram",
+      "commentCount": "7"
+    },
+    "FetchedAt": "2026-12-16T23:40:27.210849+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50917360"
+    },
+    "Type": 1,
+    "Title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+    "Url": "https://cloud-lab-lovis.vercel.app",
+    "Description": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+    "Metadata": {
+      "score": "431",
+      "author": "Ericuka",
+      "commentCount": "85"
+    },
+    "FetchedAt": "2026-12-16T23:40:27.2605003+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50922922"
+    },
+    "Type": 1,
+    "Title": "LoomNano: Three tiny transformers you can train from scratch",
+    "Url": "https://github.com/kaicianflone/LoomNano",
+    "Description": "LoomNano: Three tiny transformers you can train from scratch",
+    "Metadata": {
+      "score": "81",
+      "author": "kfrancesco1",
+      "commentCount": "9"
+    },
+    "FetchedAt": "2026-12-16T23:40:27.310917+00:00"
   }
 ]
