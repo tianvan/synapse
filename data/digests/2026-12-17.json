@@ -1,0 +1,578 @@
+{
+  "Id": "2026-12-17",
+  "GeneratedAt": "2026-12-17T04:54:08.1887077+00:00",
+  "Items": [
+    {
+      "SourceRef": {
+        "Value": "github:openai/plugins"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "OpenAI Plugins"
+      },
+      "Description": "OpenAI Plugins",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:heygen-com/hyperframes"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free S"
+      },
+      "Description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render ",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:shanraisshan/claude-code-best-practice"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "from vibe coding to agentic engineering - practice makes claude perfect"
+      },
+      "Description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:BitterSecurity/Decepticon"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Autonomous Hacking Agent for Red Team"
+      },
+      "Description": "Autonomous Hacking Agent for Red Team",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:Zaneris/passenger"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own "
+      },
+      "Description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CP",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:horizon-rust/horizon"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Minecraft 26.3 rewritten in Rust."
+      },
+      "Description": "Minecraft 26.3 rewritten in Rust.",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:jamwithai/production-agentic-rag-course"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": ""
+      },
+      "Description": "",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "github:aquasecurity/trivy"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+      },
+      "Description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50927980"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service\u2013your messa"
+      },
+      "Description": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service\u2013your messaging apps, smart home devices,",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50924202"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "The end of Anna\u0027s Archive"
+      },
+      "Description": "The end of Anna\u0027s Archive",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50925154"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Own Your Phone"
+      },
+      "Description": "Own Your Phone",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50928210"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Linux privilege escalation on every kernel from v4.20"
+      },
+      "Description": "Linux privilege escalation on every kernel from v4.20",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50928992"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password \u0027MD5\u0027"
+      },
+      "Description": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password \u0027MD5\u0027",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50924548"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Tapping Don\u0027t Allow did not stop an app from accessing camera in iOS"
+      },
+      "Description": "Tapping Don\u0027t Allow did not stop an app from accessing camera in iOS",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50925298"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Gemini Live 1 and Gemini Live Duplex 1"
+      },
+      "Description": "Gemini Live 1 and Gemini Live Duplex 1",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50927560"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Hi HN. I\u0026#x27;m 80. Over a long life I\u0026#x27;ve been a tailor, co-founded The Farm community in Tennessee and The Book Pu"
+      },
+      "Description": "Hi HN. I\u0026#x27;m 80. Over a long life I\u0026#x27;ve been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent si",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50923985"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken"
+      },
+      "Description": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50925121"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Upcoming Critical PHP Security Release"
+      },
+      "Description": "Upcoming Critical PHP Security Release",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50890124"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Pixel Art for an Incompetent Artist"
+      },
+      "Description": "Pixel Art for an Incompetent Artist",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50926931"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Windscribe Is Leaving Canada"
+      },
+      "Description": "Windscribe Is Leaving Canada",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50867238"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "One of the Largest Crab Aggregations Ever Recorded [video]"
+      },
+      "Description": "One of the Largest Crab Aggregations Ever Recorded [video]",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50921804"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "AI undermines decades of research on effective problem solving"
+      },
+      "Description": "AI undermines decades of research on effective problem solving",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50920167"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Micron and Apple expand partnership with American-made memory"
+      },
+      "Description": "Micron and Apple expand partnership with American-made memory",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50920909"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Opensky \u2013 Open-source alternative to OpenAI Skydive"
+      },
+      "Description": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50927987"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "CU scientists discover first new land mammal from the US in 8 decades"
+      },
+      "Description": "CU scientists discover first new land mammal from the US in 8 decades",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50929378"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "A woman buried in France 23k years ago carried Siberian DNA"
+      },
+      "Description": "A woman buried in France 23k years ago carried Siberian DNA",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50925648"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Muse Ember 1.1"
+      },
+      "Description": "Muse Ember 1.1",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50925118"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Xorg-Server 26.1.0"
+      },
+      "Description": "Xorg-Server 26.1.0",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50885457"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Rilke in Spain and the Spirit World"
+      },
+      "Description": "Rilke in Spain and the Spirit World",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50924467"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Further theorems beyond the 41 dropped by Alp\u00F6ge\u2013Anon\u2013Claude"
+      },
+      "Description": "Further theorems beyond the 41 dropped by Alp\u00F6ge\u2013Anon\u2013Claude",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50921498"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "What\u0027s using all my System Data on iOS?"
+      },
+      "Description": "What\u0027s using all my System Data on iOS?",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50921788"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Allstate has been attacked almost continuously by AI tools"
+      },
+      "Description": "Allstate has been attacked almost continuously by AI tools",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50921547"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Gemini Titanium"
+      },
+      "Description": "Gemini Titanium",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50927814"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, "
+      },
+      "Description": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50923155"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "SDR32 \u2013 A Modern RTL-SDR Alternative"
+      },
+      "Description": "SDR32 \u2013 A Modern RTL-SDR Alternative",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50922351"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Statular (YC S23) Is Hiring a Founding Engineer"
+      },
+      "Description": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50873899"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "What Is Entropy? A Measure of Just How Little We Know"
+      },
+      "Description": "What Is Entropy? A Measure of Just How Little We Know",
+      "Suitability": "",
+      "Score": 0
+    },
+    {
+      "SourceRef": {
+        "Value": "hn:50897442"
+      },
+      "Category": "\u672A\u5206\u7C7B",
+      "TechStack": {
+        "Tags": []
+      },
+      "Highlight": {
+        "Text": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier"
+      },
+      "Description": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+      "Suitability": "",
+      "Score": 0
+    }
+  ],
+  "Summary": "\u4ECA\u65E5\u5171 38 \u6761\u6280\u672F\u8D44\u8BAF\uFF0C\u6700\u9AD8\u8BC4\u5206 0/10",
+  "Status": 1
+}
