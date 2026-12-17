@@ -1,22 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "github:openai/plugins"
-    },
-    "Type": 0,
-    "Title": "openai/plugins",
-    "Url": "https://github.com/openai/plugins",
-    "Description": "OpenAI Plugins",
-    "Metadata": {
-      "owner": "openai",
-      "repo": "plugins",
-      "language": "JavaScript",
-      "stars": "620"
-    },
-    "FetchedAt": "2026-12-17T04:04:37.5252508+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:heygen-com/hyperframes"
     },
     "Type": 0,
@@ -31,57 +15,6 @@
       "topics": "agent-skills, ai, ai-agents, ai-video, ai-video-editor, animation, claude-code, ffmpeg, gsap, html, html-to-video, mcp, motion-graphics, puppeteer, remotion-alternative, rendering, typescript, video-editing, video-editor, video-generation"
     },
     "FetchedAt": "2026-12-17T04:04:37.8548124+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:shanraisshan/claude-code-best-practice"
-    },
-    "Type": 0,
-    "Title": "shanraisshan/claude-code-best-practice",
-    "Url": "https://github.com/shanraisshan/claude-code-best-practice",
-    "Description": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "Metadata": {
-      "owner": "shanraisshan",
-      "repo": "claude-code-best-practice",
-      "language": "HTML",
-      "stars": "753",
-      "topics": "agentic-ai, agentic-coding, agentic-engineering, agentic-workflow, ai, ai-agents, anthropic, best-practices, boris, claude, claude-ai, claude-code, claude-code-agents, claude-code-best-practices, claude-code-commands, claude-code-skills, context-engineering, pakistan, pakistani-developer, vibe-coding"
-    },
-    "FetchedAt": "2026-12-17T04:04:37.9111739+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:BitterSecurity/Decepticon"
-    },
-    "Type": 0,
-    "Title": "BitterSecurity/Decepticon",
-    "Url": "https://github.com/BitterSecurity/Decepticon",
-    "Description": "Autonomous Hacking Agent for Red Team",
-    "Metadata": {
-      "owner": "BitterSecurity",
-      "repo": "Decepticon",
-      "language": "Python",
-      "stars": "2,614",
-      "topics": "agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting"
-    },
-    "FetchedAt": "2026-12-17T04:04:38.1087687+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:Zaneris/passenger"
-    },
-    "Type": 0,
-    "Title": "Zaneris/passenger",
-    "Url": "https://github.com/Zaneris/passenger",
-    "Description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-    "Metadata": {
-      "owner": "Zaneris",
-      "repo": "passenger",
-      "language": "C#",
-      "stars": "523",
-      "topics": "avalonia, csharp, debugger, dotnet, ide, mcp, profiler, roslyn"
-    },
-    "FetchedAt": "2026-12-17T04:04:38.2942125+00:00"
   },
   {
     "ExternalId": {
@@ -118,6 +51,73 @@
   },
   {
     "ExternalId": {
+      "Value": "github:openai/plugins"
+    },
+    "Type": 0,
+    "Title": "openai/plugins",
+    "Url": "https://github.com/openai/plugins",
+    "Description": "OpenAI Plugins",
+    "Metadata": {
+      "owner": "openai",
+      "repo": "plugins",
+      "language": "JavaScript",
+      "stars": "1,238"
+    },
+    "FetchedAt": "2026-12-17T12:09:57.4875702+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:shanraisshan/claude-code-best-practice"
+    },
+    "Type": 0,
+    "Title": "shanraisshan/claude-code-best-practice",
+    "Url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "Description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "Metadata": {
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "language": "HTML",
+      "stars": "1,270",
+      "topics": "agentic-ai, agentic-coding, agentic-engineering, agentic-workflow, ai, ai-agents, anthropic, best-practices, boris, claude, claude-ai, claude-code, claude-code-agents, claude-code-best-practices, claude-code-commands, claude-code-skills, context-engineering, pakistan, pakistani-developer, vibe-coding"
+    },
+    "FetchedAt": "2026-12-17T12:09:57.8100899+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google-gemini/gemini-skills"
+    },
+    "Type": 0,
+    "Title": "google-gemini/gemini-skills",
+    "Url": "https://github.com/google-gemini/gemini-skills",
+    "Description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "Metadata": {
+      "owner": "google-gemini",
+      "repo": "gemini-skills",
+      "language": "Python",
+      "stars": "242",
+      "topics": "gemini, gemini-api, skills"
+    },
+    "FetchedAt": "2026-12-17T12:09:57.9875926+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:commaai/openpilot"
+    },
+    "Type": 0,
+    "Title": "commaai/openpilot",
+    "Url": "https://github.com/commaai/openpilot",
+    "Description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300\u002B supported cars.",
+    "Metadata": {
+      "owner": "commaai",
+      "repo": "openpilot",
+      "language": "Python",
+      "stars": "359",
+      "topics": "advanced-driver-assistance-systems, driver-assistance-systems, robotics"
+    },
+    "FetchedAt": "2026-12-17T12:09:58.1994197+00:00"
+  },
+  {
+    "ExternalId": {
       "Value": "github:aquasecurity/trivy"
     },
     "Type": 0,
@@ -128,9 +128,43 @@
       "owner": "aquasecurity",
       "repo": "trivy",
       "language": "Go",
-      "stars": "48",
+      "stars": "366",
       "topics": "containers, devsecops, docker, go, golang, hacktoberfest, iac, infrastructure-as-code, kubernetes, misconfiguration, security, security-tools, vulnerability, vulnerability-detection, vulnerability-scanners"
     },
-    "FetchedAt": "2026-12-17T04:04:38.8734871+00:00"
+    "FetchedAt": "2026-12-17T12:09:58.3929349+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:Zaneris/passenger"
+    },
+    "Type": 0,
+    "Title": "Zaneris/passenger",
+    "Url": "https://github.com/Zaneris/passenger",
+    "Description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "Metadata": {
+      "owner": "Zaneris",
+      "repo": "passenger",
+      "language": "C#",
+      "stars": "388",
+      "topics": "avalonia, csharp, debugger, dotnet, ide, mcp, profiler, roslyn"
+    },
+    "FetchedAt": "2026-12-17T12:09:58.5753519+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:BitterSecurity/Decepticon"
+    },
+    "Type": 0,
+    "Title": "BitterSecurity/Decepticon",
+    "Url": "https://github.com/BitterSecurity/Decepticon",
+    "Description": "Autonomous Hacking Agent for Red Team",
+    "Metadata": {
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "language": "Python",
+      "stars": "1,432",
+      "topics": "agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting"
+    },
+    "FetchedAt": "2026-12-17T12:09:58.7468355+00:00"
   }
 ]
