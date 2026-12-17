@@ -1,21 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "hn:50890124"
-    },
-    "Type": 1,
-    "Title": "Pixel Art for an Incompetent Artist",
-    "Url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
-    "Description": "Pixel Art for an Incompetent Artist",
-    "Metadata": {
-      "score": "15",
-      "author": "lawn",
-      "commentCount": "5"
-    },
-    "FetchedAt": "2026-12-17T04:04:41.177021+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50867238"
     },
     "Type": 1,
@@ -193,36 +178,6 @@
       "commentCount": "815"
     },
     "FetchedAt": "2026-12-17T12:09:59.2043482+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50933107"
-    },
-    "Type": 1,
-    "Title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-    "Url": "https://news.ycombinator.com/item?id=50933107",
-    "Description": "My prompt \u0026quot;Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\u0026quot;\u003Cp\u003Eit flagged due to \u0026quot;Frontier AI\u0026quot; and sent me to opus5",
-    "Metadata": {
-      "score": "176",
-      "author": "busssard",
-      "commentCount": "84"
-    },
-    "FetchedAt": "2026-12-17T12:09:59.2396047+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50925154"
-    },
-    "Type": 1,
-    "Title": "Own Your Phone",
-    "Url": "https://www.ownyourphone.org/",
-    "Description": "Own Your Phone",
-    "Metadata": {
-      "score": "1348",
-      "author": "todsacerdoti",
-      "commentCount": "365"
-    },
-    "FetchedAt": "2026-12-17T12:09:59.2746674+00:00"
   },
   {
     "ExternalId": {
@@ -613,5 +568,455 @@
       "commentCount": "327"
     },
     "FetchedAt": "2026-12-17T12:10:00.2522386+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50940325"
+    },
+    "Type": 1,
+    "Title": "Mistral 5 Nano and Flash",
+    "Url": "https://mistral.ai/news/mistral-5/",
+    "Description": "Mistral 5 Nano and Flash",
+    "Metadata": {
+      "score": "551",
+      "author": "terramex",
+      "commentCount": "179"
+    },
+    "FetchedAt": "2026-12-17T21:39:54.5897427+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50936183"
+    },
+    "Type": 1,
+    "Title": "Bill C-22\u0027s passage is a generational mistake",
+    "Url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "Description": "See also \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;www.michaelgeist.ca\u0026#x2F;2026\u0026#x2F;12\u0026#x2F;lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;www.michaelgeist.ca\u0026#x2F;2026\u0026#x2F;12\u0026#x2F;lawful-access-vs-cyber-s...\u003C/a\u003E\u003Cp\u003ERelated ongoing threads:\u003Cp\u003E\u003Ci\u003ETell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving\u003C/i\u003E - \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=5092798",
+    "Metadata": {
+      "score": "1064",
+      "author": "laurex",
+      "commentCount": "288"
+    },
+    "FetchedAt": "2026-12-17T21:39:54.6327296+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50942394"
+    },
+    "Type": 1,
+    "Title": "9.6 CVE in RedHat\u0027s Keycloak actively being exploited",
+    "Url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "Description": "9.6 CVE in RedHat\u0027s Keycloak actively being exploited",
+    "Metadata": {
+      "score": "69",
+      "author": "mahmoudimus",
+      "commentCount": "9"
+    },
+    "FetchedAt": "2026-12-17T21:39:54.691326+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50928360"
+    },
+    "Type": 1,
+    "Title": "Google Search now forcing login after 30 results",
+    "Url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+    "Description": "Google Search now forcing login after 30 results",
+    "Metadata": {
+      "score": "165",
+      "author": "ihuman",
+      "commentCount": "102"
+    },
+    "FetchedAt": "2026-12-17T21:39:54.7355842+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50936753"
+    },
+    "Type": 1,
+    "Title": "Goodbye Electron: Native desktop and web on Rune",
+    "Url": "https://opencode.ai/changelog/v2.6.0",
+    "Description": "Goodbye Electron: Native desktop and web on Rune",
+    "Metadata": {
+      "score": "704",
+      "author": "wondersky",
+      "commentCount": "392"
+    },
+    "FetchedAt": "2026-12-17T21:39:54.7765165+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50930817"
+    },
+    "Type": 1,
+    "Title": "Unshredding the Epstein Files",
+    "Url": "https://thijs.net/posts/epstein-files-unshredded",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;jmail.world\u0026#x2F;jshred\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;jmail.world\u0026#x2F;jshred\u003C/a\u003E",
+    "Metadata": {
+      "score": "221",
+      "author": "dvrp",
+      "commentCount": "52"
+    },
+    "FetchedAt": "2026-12-17T21:39:54.8178692+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50942629"
+    },
+    "Type": 1,
+    "Title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+    "Url": "https://www.workatastartup.com/jobs/131519",
+    "Description": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+    "Metadata": {
+      "score": "1",
+      "author": "siamakfrey",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-17T21:39:54.8588265+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50938868"
+    },
+    "Type": 1,
+    "Title": "Claude Conjectures",
+    "Url": "https://www.anthropic.com/conjectures",
+    "Description": "Claude Conjectures",
+    "Metadata": {
+      "score": "369",
+      "author": "acossta",
+      "commentCount": "208"
+    },
+    "FetchedAt": "2026-12-17T21:39:54.8992762+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50939439"
+    },
+    "Type": 1,
+    "Title": "1Password autofill leaked name, email and partial card numbers",
+    "Url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "Description": "1Password autofill leaked name, email and partial card numbers",
+    "Metadata": {
+      "score": "183",
+      "author": "mkmk",
+      "commentCount": "92"
+    },
+    "FetchedAt": "2026-12-17T21:39:54.9394114+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50927911"
+    },
+    "Type": 1,
+    "Title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+    "Url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;www.scientificamerican.com\u0026#x2F;article\u0026#x2F;scientists-just-set-a-new-superconductivity-record\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;www.scientificamerican.com\u0026#x2F;article\u0026#x2F;scientists-just-s...\u003C/a\u003E\u003Cp\u003E\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;www.nature.com\u0026#x2F;articles\u0026#x2F;s41586-026-11367-w\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;www.nature.com\u0026#x2F;articles\u0026#x2F;s41586-026-11367-w\u003C/a\u003E",
+    "Metadata": {
+      "score": "62",
+      "author": "develatio",
+      "commentCount": "66"
+    },
+    "FetchedAt": "2026-12-17T21:39:54.9802996+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50933214"
+    },
+    "Type": 1,
+    "Title": "Sergey Brin\u0027s remaking of Google",
+    "Url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;2jPQK\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;2jPQK\u003C/a\u003E",
+    "Metadata": {
+      "score": "81",
+      "author": "boramalper",
+      "commentCount": "37"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.0228042+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50940786"
+    },
+    "Type": 1,
+    "Title": "Mojo v1.3.0",
+    "Url": "https://mojolang.org/releases/v1.3.0/",
+    "Description": "Mojo v1.3.0",
+    "Metadata": {
+      "score": "58",
+      "author": "melodyogonna",
+      "commentCount": "19"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.0659808+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50935913"
+    },
+    "Type": 1,
+    "Title": "BX3D Engine for NES",
+    "Url": "https://www.bxfoundry.com/bx3d/",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;benjedwards\u0026#x2F;status\u0026#x2F;2133306912720486587\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;benjedwards\u0026#x2F;status\u0026#x2F;2133306912720486587\u003C/a\u003E",
+    "Metadata": {
+      "score": "47",
+      "author": "npongratz",
+      "commentCount": "3"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.1087364+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50924121"
+    },
+    "Type": 1,
+    "Title": "Internet Friends",
+    "Url": "https://xkcd.com/3338/",
+    "Description": "Related: \u003Ci\u003EReflections on xkcd\u0026#x27;s \u201CInternet Friends\u201D\u003C/i\u003E - \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=50931374\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=50931374\u003C/a\u003E",
+    "Metadata": {
+      "score": "1208",
+      "author": "bergie",
+      "commentCount": "252"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.1497868+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50936177"
+    },
+    "Type": 1,
+    "Title": "Ask HN: Google disabled my company\u0027s billing mail out of the blue",
+    "Url": "https://news.ycombinator.com/item?id=50936177",
+    "Description": "Hey,\u003Cp\u003ELong time lurker here.\u003Cp\u003EI simply don\u0026#x27;t know where to ask for advice.\nMy company\u0026#x27;s billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can\u0026#x27;t login because of the broken SMS loop so I can\u0026#x27;t appeal. Called google one from my recovery email and it didn\u0026#x27;t work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.\u003Cp\u003EI cannot access multiple accounts that I accessed through oauth (foolis",
+    "Metadata": {
+      "score": "548",
+      "author": "natezwe",
+      "commentCount": "217"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.1899716+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50938897"
+    },
+    "Type": 1,
+    "Title": "Go 1.28 Release Candidate is released",
+    "Url": "https://go.dev/doc/go1.28",
+    "Description": "Go 1.28 Release Candidate is released",
+    "Metadata": {
+      "score": "125",
+      "author": "typical182",
+      "commentCount": "56"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.2320959+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50926093"
+    },
+    "Type": 1,
+    "Title": "Evolving a Coding Font for Astigmatism",
+    "Url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+    "Description": "Evolving a Coding Font for Astigmatism",
+    "Metadata": {
+      "score": "131",
+      "author": "evakhoury",
+      "commentCount": "44"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.2732981+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50934614"
+    },
+    "Type": 1,
+    "Title": "UK House of Lords to be replaced with elected Senate",
+    "Url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+    "Description": "UK House of Lords to be replaced with elected Senate",
+    "Metadata": {
+      "score": "136",
+      "author": "hcaz",
+      "commentCount": "123"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.3198619+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50936130"
+    },
+    "Type": 1,
+    "Title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+    "Url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "Description": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+    "Metadata": {
+      "score": "204",
+      "author": "petecooper",
+      "commentCount": "76"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.3666328+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50943084"
+    },
+    "Type": 1,
+    "Title": "AI companies said the quiet part out loud",
+    "Url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+    "Description": "AI companies said the quiet part out loud",
+    "Metadata": {
+      "score": "4",
+      "author": "coryalthoff",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.4082886+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50937027"
+    },
+    "Type": 1,
+    "Title": "USB Lidar",
+    "Url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+    "Description": "USB Lidar",
+    "Metadata": {
+      "score": "154",
+      "author": "kristianpaul",
+      "commentCount": "46"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.4489376+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50936289"
+    },
+    "Type": 1,
+    "Title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+    "Url": "https://openii.gs/",
+    "Description": "This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren\u0026#x27;t documented or even intended to be used as ROM entry points. The general estimation is that you\u0026#x27;d need about a million 1984 dollars, a dozen humans, and two years to get a highly compatible clone. Licensing BASIC from Microsoft (as VTech\u0026#x2F;Laser did) gave you a leg up on the effort. Fortunately Microsoft 6502 BASIC is MIT-lice",
+    "Metadata": {
+      "score": "20",
+      "author": "justanother",
+      "commentCount": "5"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.4904622+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50933107"
+    },
+    "Type": 1,
+    "Title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+    "Url": "https://news.ycombinator.com/item?id=50933107",
+    "Description": "My prompt \u0026quot;Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\u0026quot;\u003Cp\u003Eit flagged due to \u0026quot;Frontier AI\u0026quot; and sent me to opus5",
+    "Metadata": {
+      "score": "651",
+      "author": "busssard",
+      "commentCount": "306"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.5359072+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50932152"
+    },
+    "Type": 1,
+    "Title": "Bumbition \u2013 An alternative route to success in life",
+    "Url": "https://www.noahpinion.blog/p/bumbition",
+    "Description": "Bumbition \u2013 An alternative route to success in life",
+    "Metadata": {
+      "score": "86",
+      "author": "ls65536",
+      "commentCount": "55"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.5765834+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50926759"
+    },
+    "Type": 1,
+    "Title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=\u003E2]",
+    "Url": "https://hexagonmath.org/2612.03048v1",
+    "Description": "Previous thread: \u003Ci\u003EElliptic Curve Discrete Logarithms in L[1\u0026#x2F;2] Time\u003C/i\u003E - https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=50914594 - Dec 2026 (137 comments)",
+    "Metadata": {
+      "score": "47",
+      "author": "tptacek",
+      "commentCount": "11"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.6176304+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50890124"
+    },
+    "Type": 1,
+    "Title": "Pixel art for an incompetent artist",
+    "Url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+    "Description": "Pixel art for an incompetent artist",
+    "Metadata": {
+      "score": "174",
+      "author": "lawn",
+      "commentCount": "105"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.6612165+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50931374"
+    },
+    "Type": 1,
+    "Title": "Reflections on xkcd\u0027s \u201CInternet Friends\u201D",
+    "Url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+    "Description": "Related: \u003Ci\u003EInternet Friends\u003C/i\u003E - \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=50924121\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=50924121\u003C/a\u003E",
+    "Metadata": {
+      "score": "325",
+      "author": "standingpad",
+      "commentCount": "239"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.7031331+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50938459"
+    },
+    "Type": 1,
+    "Title": "WebKit Features for Safari 27.3",
+    "Url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+    "Description": "WebKit Features for Safari 27.3",
+    "Metadata": {
+      "score": "73",
+      "author": "ksec",
+      "commentCount": "51"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.7435846+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50925154"
+    },
+    "Type": 1,
+    "Title": "Own Your Phone",
+    "Url": "https://www.ownyourphone.org/",
+    "Description": "Own Your Phone",
+    "Metadata": {
+      "score": "1700",
+      "author": "todsacerdoti",
+      "commentCount": "488"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.7843634+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50942178"
+    },
+    "Type": 1,
+    "Title": "Magnolia, a free post-quantum CA operated in Europe",
+    "Url": "https://blog.magnolia-ca.eu/hello/",
+    "Description": "Magnolia, a free post-quantum CA operated in Europe",
+    "Metadata": {
+      "score": "18",
+      "author": "toomuchtodo",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-12-17T21:39:55.8288119+00:00"
   }
 ]
