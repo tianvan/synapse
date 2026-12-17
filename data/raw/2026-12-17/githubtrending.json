@@ -1,0 +1,136 @@
+[
+  {
+    "ExternalId": {
+      "Value": "github:openai/plugins"
+    },
+    "Type": 0,
+    "Title": "openai/plugins",
+    "Url": "https://github.com/openai/plugins",
+    "Description": "OpenAI Plugins",
+    "Metadata": {
+      "owner": "openai",
+      "repo": "plugins",
+      "language": "JavaScript",
+      "stars": "620"
+    },
+    "FetchedAt": "2026-12-17T04:04:37.5252508+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:heygen-com/hyperframes"
+    },
+    "Type": 0,
+    "Title": "heygen-com/hyperframes",
+    "Url": "https://github.com/heygen-com/hyperframes",
+    "Description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "Metadata": {
+      "owner": "heygen-com",
+      "repo": "hyperframes",
+      "language": "TypeScript",
+      "stars": "2,118",
+      "topics": "agent-skills, ai, ai-agents, ai-video, ai-video-editor, animation, claude-code, ffmpeg, gsap, html, html-to-video, mcp, motion-graphics, puppeteer, remotion-alternative, rendering, typescript, video-editing, video-editor, video-generation"
+    },
+    "FetchedAt": "2026-12-17T04:04:37.8548124+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:shanraisshan/claude-code-best-practice"
+    },
+    "Type": 0,
+    "Title": "shanraisshan/claude-code-best-practice",
+    "Url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "Description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "Metadata": {
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "language": "HTML",
+      "stars": "753",
+      "topics": "agentic-ai, agentic-coding, agentic-engineering, agentic-workflow, ai, ai-agents, anthropic, best-practices, boris, claude, claude-ai, claude-code, claude-code-agents, claude-code-best-practices, claude-code-commands, claude-code-skills, context-engineering, pakistan, pakistani-developer, vibe-coding"
+    },
+    "FetchedAt": "2026-12-17T04:04:37.9111739+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:BitterSecurity/Decepticon"
+    },
+    "Type": 0,
+    "Title": "BitterSecurity/Decepticon",
+    "Url": "https://github.com/BitterSecurity/Decepticon",
+    "Description": "Autonomous Hacking Agent for Red Team",
+    "Metadata": {
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "language": "Python",
+      "stars": "2,614",
+      "topics": "agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting"
+    },
+    "FetchedAt": "2026-12-17T04:04:38.1087687+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:Zaneris/passenger"
+    },
+    "Type": 0,
+    "Title": "Zaneris/passenger",
+    "Url": "https://github.com/Zaneris/passenger",
+    "Description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "Metadata": {
+      "owner": "Zaneris",
+      "repo": "passenger",
+      "language": "C#",
+      "stars": "523",
+      "topics": "avalonia, csharp, debugger, dotnet, ide, mcp, profiler, roslyn"
+    },
+    "FetchedAt": "2026-12-17T04:04:38.2942125+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:horizon-rust/horizon"
+    },
+    "Type": 0,
+    "Title": "horizon-rust/horizon",
+    "Url": "https://github.com/horizon-rust/horizon",
+    "Description": "Minecraft 26.3 rewritten in Rust.",
+    "Metadata": {
+      "owner": "horizon-rust",
+      "repo": "horizon",
+      "language": "Rust",
+      "stars": "1,040",
+      "topics": "game-engine, gamedev, linux, minecraft, minecraft-java, reimplementation, rust, voxel, vulkan, wgpu"
+    },
+    "FetchedAt": "2026-12-17T04:04:38.4940866+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:jamwithai/production-agentic-rag-course"
+    },
+    "Type": 0,
+    "Title": "jamwithai/production-agentic-rag-course",
+    "Url": "https://github.com/jamwithai/production-agentic-rag-course",
+    "Description": "",
+    "Metadata": {
+      "owner": "jamwithai",
+      "repo": "production-agentic-rag-course",
+      "language": "Python",
+      "stars": "173"
+    },
+    "FetchedAt": "2026-12-17T04:04:38.6864438+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:aquasecurity/trivy"
+    },
+    "Type": 0,
+    "Title": "aquasecurity/trivy",
+    "Url": "https://github.com/aquasecurity/trivy",
+    "Description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "Metadata": {
+      "owner": "aquasecurity",
+      "repo": "trivy",
+      "language": "Go",
+      "stars": "48",
+      "topics": "containers, devsecops, docker, go, golang, hacktoberfest, iac, infrastructure-as-code, kubernetes, misconfiguration, security, security-tools, vulnerability, vulnerability-detection, vulnerability-scanners"
+    },
+    "FetchedAt": "2026-12-17T04:04:38.8734871+00:00"
+  }
+]
