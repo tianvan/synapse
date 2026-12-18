@@ -1,0 +1,120 @@
+[
+  {
+    "ExternalId": {
+      "Value": "github:openai/plugins"
+    },
+    "Type": 0,
+    "Title": "openai/plugins",
+    "Url": "https://github.com/openai/plugins",
+    "Description": "OpenAI Plugins",
+    "Metadata": {
+      "owner": "openai",
+      "repo": "plugins",
+      "language": "JavaScript",
+      "stars": "1,248"
+    },
+    "FetchedAt": "2026-12-18T03:27:08.9715005+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:shanraisshan/claude-code-best-practice"
+    },
+    "Type": 0,
+    "Title": "shanraisshan/claude-code-best-practice",
+    "Url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "Description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "Metadata": {
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "language": "HTML",
+      "stars": "1,265",
+      "topics": "agentic-ai, agentic-coding, agentic-engineering, agentic-workflow, ai, ai-agents, anthropic, best-practices, boris, claude, claude-ai, claude-code, claude-code-agents, claude-code-best-practices, claude-code-commands, claude-code-skills, context-engineering, pakistan, pakistani-developer, vibe-coding"
+    },
+    "FetchedAt": "2026-12-18T03:27:09.2195731+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google-gemini/gemini-skills"
+    },
+    "Type": 0,
+    "Title": "google-gemini/gemini-skills",
+    "Url": "https://github.com/google-gemini/gemini-skills",
+    "Description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "Metadata": {
+      "owner": "google-gemini",
+      "repo": "gemini-skills",
+      "language": "Python",
+      "stars": "265",
+      "topics": "gemini, gemini-api, skills"
+    },
+    "FetchedAt": "2026-12-18T03:27:09.4203939+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:commaai/openpilot"
+    },
+    "Type": 0,
+    "Title": "commaai/openpilot",
+    "Url": "https://github.com/commaai/openpilot",
+    "Description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300\u002B supported cars.",
+    "Metadata": {
+      "owner": "commaai",
+      "repo": "openpilot",
+      "language": "Python",
+      "stars": "218",
+      "topics": "advanced-driver-assistance-systems, driver-assistance-systems, robotics"
+    },
+    "FetchedAt": "2026-12-18T03:27:09.6368965+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:aquasecurity/trivy"
+    },
+    "Type": 0,
+    "Title": "aquasecurity/trivy",
+    "Url": "https://github.com/aquasecurity/trivy",
+    "Description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "Metadata": {
+      "owner": "aquasecurity",
+      "repo": "trivy",
+      "language": "Go",
+      "stars": "369",
+      "topics": "containers, devsecops, docker, go, golang, hacktoberfest, iac, infrastructure-as-code, kubernetes, misconfiguration, security, security-tools, vulnerability, vulnerability-detection, vulnerability-scanners"
+    },
+    "FetchedAt": "2026-12-18T03:27:09.851176+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:Zaneris/passenger"
+    },
+    "Type": 0,
+    "Title": "Zaneris/passenger",
+    "Url": "https://github.com/Zaneris/passenger",
+    "Description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+    "Metadata": {
+      "owner": "Zaneris",
+      "repo": "passenger",
+      "language": "C#",
+      "stars": "386",
+      "topics": "avalonia, csharp, debugger, dotnet, ide, mcp, profiler, roslyn"
+    },
+    "FetchedAt": "2026-12-18T03:27:10.0697404+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:BitterSecurity/Decepticon"
+    },
+    "Type": 0,
+    "Title": "BitterSecurity/Decepticon",
+    "Url": "https://github.com/BitterSecurity/Decepticon",
+    "Description": "Autonomous Hacking Agent for Red Team",
+    "Metadata": {
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "language": "Python",
+      "stars": "1,419",
+      "topics": "agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting"
+    },
+    "FetchedAt": "2026-12-18T03:27:10.2800352+00:00"
+  }
+]
