@@ -1,23 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "github:google/GNM"
-    },
-    "Type": 0,
-    "Title": "google/GNM",
-    "Url": "https://github.com/google/GNM",
-    "Description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "Metadata": {
-      "owner": "google",
-      "repo": "GNM",
-      "language": "Python",
-      "stars": "1,241",
-      "topics": "3dmm, digital-human, gnm, parametric-model"
-    },
-    "FetchedAt": "2026-12-20T11:26:47.9192427+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:commaai/openpilot"
     },
     "Type": 0,
@@ -49,22 +32,6 @@
       "topics": "cfd, deep-learning, machine-learning, nvidia-gpu, nvidia-warp, pde, physics, physics-ai, pytorch, scientific-machine-learning, sciml, structural-engineering, weather"
     },
     "FetchedAt": "2026-12-20T11:26:48.4716968+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:antirez/ds4"
-    },
-    "Type": 0,
-    "Title": "antirez/ds4",
-    "Url": "https://github.com/antirez/ds4",
-    "Description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-    "Metadata": {
-      "owner": "antirez",
-      "repo": "ds4",
-      "language": "C",
-      "stars": "202"
-    },
-    "FetchedAt": "2026-12-20T11:26:48.670534+00:00"
   },
   {
     "ExternalId": {
@@ -102,23 +69,6 @@
   },
   {
     "ExternalId": {
-      "Value": "github:immich-app/immich"
-    },
-    "Type": 0,
-    "Title": "immich-app/immich",
-    "Url": "https://github.com/immich-app/immich",
-    "Description": "High performance self-hosted photo and video management solution.",
-    "Metadata": {
-      "owner": "immich-app",
-      "repo": "immich",
-      "language": "TypeScript",
-      "stars": "684",
-      "topics": "backup-tool, flutter, google-photos, google-photos-alternative, javascript, mobile-app, nestjs, nodejs, photo-gallery, photos, photos-management, self-hosted, svelte, sveltekit, typescript, videos"
-    },
-    "FetchedAt": "2026-12-20T11:26:49.2411409+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:google-gemini/gemini-skills"
     },
     "Type": 0,
@@ -150,5 +100,139 @@
       "topics": "ai-agent, algorithmic-trading, backtesting, fintech, llm, mcp, multi-agent, python, quantitative-finance, trading"
     },
     "FetchedAt": "2026-12-20T11:26:49.6186209+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google/GNM"
+    },
+    "Type": 0,
+    "Title": "google/GNM",
+    "Url": "https://github.com/google/GNM",
+    "Description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "Metadata": {
+      "owner": "google",
+      "repo": "GNM",
+      "language": "Python",
+      "stars": "1,241",
+      "topics": "3dmm, digital-human, gnm, parametric-model"
+    },
+    "FetchedAt": "2026-12-20T16:35:35.4675018+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:ag-ui-protocol/ag-ui"
+    },
+    "Type": 0,
+    "Title": "ag-ui-protocol/ag-ui",
+    "Url": "https://github.com/ag-ui-protocol/ag-ui",
+    "Description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "Metadata": {
+      "owner": "ag-ui-protocol",
+      "repo": "ag-ui",
+      "language": "TypeScript",
+      "stars": "91",
+      "topics": "ag-ui-protocol, agent-frontend, agent-ui, agentic-workflow, ai-agents"
+    },
+    "FetchedAt": "2026-12-20T16:35:35.811539+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:antirez/ds4"
+    },
+    "Type": 0,
+    "Title": "antirez/ds4",
+    "Url": "https://github.com/antirez/ds4",
+    "Description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "Metadata": {
+      "owner": "antirez",
+      "repo": "ds4",
+      "language": "C",
+      "stars": "202"
+    },
+    "FetchedAt": "2026-12-20T16:35:36.0200832+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google-research/harness2"
+    },
+    "Type": 0,
+    "Title": "google-research/harness2",
+    "Url": "https://github.com/google-research/harness2",
+    "Description": "",
+    "Metadata": {
+      "owner": "google-research",
+      "repo": "harness2",
+      "language": "Python",
+      "stars": "357"
+    },
+    "FetchedAt": "2026-12-20T16:35:36.2262532+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:SnailSploit/Claude-Red"
+    },
+    "Type": 0,
+    "Title": "SnailSploit/Claude-Red",
+    "Url": "https://github.com/SnailSploit/Claude-Red",
+    "Description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface \u2014 from SQLi to shellcode, EDR evasion to exploit development.",
+    "Metadata": {
+      "owner": "SnailSploit",
+      "repo": "Claude-Red",
+      "language": "Python",
+      "stars": "191",
+      "topics": "claude-ai, claude-pt, claude-skills, redteam, redteam-tools, skills"
+    },
+    "FetchedAt": "2026-12-20T16:35:36.4286029+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:immich-app/immich"
+    },
+    "Type": 0,
+    "Title": "immich-app/immich",
+    "Url": "https://github.com/immich-app/immich",
+    "Description": "High performance self-hosted photo and video management solution.",
+    "Metadata": {
+      "owner": "immich-app",
+      "repo": "immich",
+      "language": "TypeScript",
+      "stars": "684",
+      "topics": "backup-tool, flutter, google-photos, google-photos-alternative, javascript, mobile-app, nestjs, nodejs, photo-gallery, photos, photos-management, self-hosted, svelte, sveltekit, typescript, videos"
+    },
+    "FetchedAt": "2026-12-20T16:35:36.6376044+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:openhackai/OpenHack"
+    },
+    "Type": 0,
+    "Title": "openhackai/OpenHack",
+    "Url": "https://github.com/openhackai/OpenHack",
+    "Description": "The #1 Open Source Pentest Harness",
+    "Metadata": {
+      "owner": "openhackai",
+      "repo": "OpenHack",
+      "language": "TypeScript",
+      "stars": "512",
+      "topics": "agents, ai, cybersecurity, hacking, llm, pentest, sast, security"
+    },
+    "FetchedAt": "2026-12-20T16:35:36.8467574+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:ZigZagBoi1/V14.00-v14.23-Research"
+    },
+    "Type": 0,
+    "Title": "ZigZagBoi1/V14.00-v14.23-Research",
+    "Url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+    "Description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+    "Metadata": {
+      "owner": "ZigZagBoi1",
+      "repo": "V14.00-v14.23-Research",
+      "language": "Assembly",
+      "stars": "42",
+      "topics": "ps5, ps5-homebrew, ps5-jailbreak, ps5-tools"
+    },
+    "FetchedAt": "2026-12-20T16:35:37.0465499+00:00"
   }
 ]

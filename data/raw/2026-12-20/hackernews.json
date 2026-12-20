@@ -211,96 +211,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:50974454"
-    },
-    "Type": 1,
-    "Title": "TypeScript\u0027s new Content Mapper API is a big deal",
-    "Url": "https://colinhacks.com/essays/typescript-content-mappers",
-    "Description": "TypeScript\u0027s new Content Mapper API is a big deal",
-    "Metadata": {
-      "score": "189",
-      "author": "colinmcd",
-      "commentCount": "39"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.1793369+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50975131"
-    },
-    "Type": 1,
-    "Title": "Show HN: A web browser for going down rabbit holes",
-    "Url": "https://news.ycombinator.com/item?id=50975131",
-    "Description": "Hey HN! I\u0026#x27;m John, the solo dev behind Canvas Browser.\u003Cp\u003EI\u0026#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?\u003Cp\u003EAfter a few months of working on this, I\u0026#x27;m sharing my little experiment: \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;canvasbrowser.io\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;canvasbrowser.io\u003C/a\u003E\u003Cp\u003EInstead of opening tabs, you open webpages on an infinite canvas. Option\u002Bclick a link and a new page opens next to its source. You",
-    "Metadata": {
-      "score": "46",
-      "author": "johndamaia",
-      "commentCount": "21"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.21182+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50929628"
-    },
-    "Type": 1,
-    "Title": "The reconstructed Simula 1986 standard is now available",
-    "Url": "https://news.ycombinator.com/item?id=50929628",
-    "Description": "This year I gained access to the minutes of the Simula Standards Group. I\u0026#x27;m doing a study on the evolution of the language.\u003Cp\u003EAs a side effect and to my surprise, the document assumed to be the 1986 standard so far turned out to actually be an incomplete draft. The 1986 SSG minutes not only contain the decision for the 1986 standard to become official, but also all corrections and additions to the 1985 draft. Only a fraction of those show up in the so far \u0026quot;official\u0026quot; document, thus",
-    "Metadata": {
-      "score": "81",
-      "author": "Rochus",
-      "commentCount": "4"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.2460343+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50945257"
-    },
-    "Type": 1,
-    "Title": "We Still Need to Memorise",
-    "Url": "https://www.dcaulfield.com/memorisation-chatgpt",
-    "Description": "We Still Need to Memorise",
-    "Metadata": {
-      "score": "25",
-      "author": "cauliflower99",
-      "commentCount": "8"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.2784948+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50968353"
-    },
-    "Type": 1,
-    "Title": "Tell HN: Opus 5.5 refuses to work on any \u201Cbiology-adjacent\u201D code",
-    "Url": "https://news.ycombinator.com/item?id=50968353",
-    "Description": "I\u0026#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.\u003Cp\u003EI\u0026#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It\u0026#x27;s a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.\u003Cp",
-    "Metadata": {
-      "score": "1510",
-      "author": "f6v",
-      "commentCount": "471"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.3117028+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50950997"
-    },
-    "Type": 1,
-    "Title": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
-    "Url": "https://github.com/jordanful/supergif",
-    "Description": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
-    "Metadata": {
-      "score": "38",
-      "author": "jordanf",
-      "commentCount": "12"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.345+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50972876"
     },
     "Type": 1,
@@ -313,81 +223,6 @@
       "commentCount": "198"
     },
     "FetchedAt": "2026-12-20T11:26:50.3782779+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50972208"
-    },
-    "Type": 1,
-    "Title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "Url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;openai\u0026#x2F;math\u0026#x2F;tree\u0026#x2F;82134501e62799757b9ca899d24403885c3dd1bf\u0026#x2F;preprints\u0026#x2F;The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;openai\u0026#x2F;math\u0026#x2F;tree\u0026#x2F;82134501e62799757b9ca899...\u003C/a\u003E",
-    "Metadata": {
-      "score": "275",
-      "author": "aghuang",
-      "commentCount": "224"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.410878+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50971112"
-    },
-    "Type": 1,
-    "Title": "Don\u0027t pay Claude API rates",
-    "Url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "Description": "Don\u0027t pay Claude API rates",
-    "Metadata": {
-      "score": "800",
-      "author": "lukasschwab",
-      "commentCount": "368"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.4441214+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50961166"
-    },
-    "Type": 1,
-    "Title": "Woman experienced \u0027hibernation-like\u0027 state in winter for more than 30 years",
-    "Url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-    "Description": "Woman experienced \u0027hibernation-like\u0027 state in winter for more than 30 years",
-    "Metadata": {
-      "score": "356",
-      "author": "thunderbong",
-      "commentCount": "180"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.4775314+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50965110"
-    },
-    "Type": 1,
-    "Title": "What code looks like when you\u0027re blind",
-    "Url": "https://quin.fyi/posts/what-code-looks-like.html",
-    "Description": "What code looks like when you\u0027re blind",
-    "Metadata": {
-      "score": "388",
-      "author": "mwcampbell",
-      "commentCount": "44"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.5564793+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50955613"
-    },
-    "Type": 1,
-    "Title": "City Wikis could make the internet kinda fun again",
-    "Url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-    "Description": "City Wikis could make the internet kinda fun again",
-    "Metadata": {
-      "score": "291",
-      "author": "cookmeplox",
-      "commentCount": "104"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.6126106+00:00"
   },
   {
     "ExternalId": {
@@ -406,21 +241,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:50965083"
-    },
-    "Type": 1,
-    "Title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "Url": "https://twitter.com/mark_k/status/2134189805395120497",
-    "Description": "See also \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;twitter.com\u0026#x2F;ylecun\u0026#x2F;status\u0026#x2F;2134295429923676256\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;twitter.com\u0026#x2F;ylecun\u0026#x2F;status\u0026#x2F;2134295429923676256\u003C/a\u003E",
-    "Metadata": {
-      "score": "2495",
-      "author": "fauigerzigerk",
-      "commentCount": "845"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.6786176+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50972864"
     },
     "Type": 1,
@@ -433,36 +253,6 @@
       "commentCount": "30"
     },
     "FetchedAt": "2026-12-20T11:26:50.7110061+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50965782"
-    },
-    "Type": 1,
-    "Title": "1Password to stop using Linux devices after fake job interview led to breach",
-    "Url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-    "Description": "1Password to stop using Linux devices after fake job interview led to breach",
-    "Metadata": {
-      "score": "383",
-      "author": "taubek",
-      "commentCount": "349"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.7446427+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50939404"
-    },
-    "Type": 1,
-    "Title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-    "Url": "https://mightycamera.com/pro",
-    "Description": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-    "Metadata": {
-      "score": "7",
-      "author": "asadm",
-      "commentCount": "3"
-    },
-    "FetchedAt": "2026-12-20T11:26:50.7814627+00:00"
   },
   {
     "ExternalId": {
@@ -658,5 +448,455 @@
       "commentCount": "0"
     },
     "FetchedAt": "2026-12-20T11:26:51.2354444+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50976255"
+    },
+    "Type": 1,
+    "Title": "Block Anthropic traffic from your websites",
+    "Url": "https://github.com/LEXUGE/robotic",
+    "Description": "Block Anthropic traffic from your websites",
+    "Metadata": {
+      "score": "843",
+      "author": "ashbreaker",
+      "commentCount": "370"
+    },
+    "FetchedAt": "2026-12-20T16:35:37.511066+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50975131"
+    },
+    "Type": 1,
+    "Title": "Show HN: A web browser for going down rabbit holes",
+    "Url": "https://news.ycombinator.com/item?id=50975131",
+    "Description": "Hey HN! I\u0026#x27;m John, the solo dev behind Canvas Browser.\u003Cp\u003EI\u0026#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?\u003Cp\u003EAfter a few months of working on this, I\u0026#x27;m sharing my little experiment: \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;canvasbrowser.io\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;canvasbrowser.io\u003C/a\u003E\u003Cp\u003EInstead of opening tabs, you open webpages on an infinite canvas. Option\u002Bclick a link and a new page opens next to its source. You",
+    "Metadata": {
+      "score": "232",
+      "author": "johndamaia",
+      "commentCount": "119"
+    },
+    "FetchedAt": "2026-12-20T16:35:37.5642861+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50974454"
+    },
+    "Type": 1,
+    "Title": "TypeScript\u0027s new Content Mapper API is a big deal",
+    "Url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "Description": "TypeScript\u0027s new Content Mapper API is a big deal",
+    "Metadata": {
+      "score": "378",
+      "author": "colinmcd",
+      "commentCount": "97"
+    },
+    "FetchedAt": "2026-12-20T16:35:37.6103148+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50937697"
+    },
+    "Type": 1,
+    "Title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
+    "Url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+    "Description": "Rome: Rise and Fall \u2013 A new C64 strategy game",
+    "Metadata": {
+      "score": "86",
+      "author": "ibobev",
+      "commentCount": "9"
+    },
+    "FetchedAt": "2026-12-20T16:35:37.6549393+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50965179"
+    },
+    "Type": 1,
+    "Title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+    "Url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+    "Description": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+    "Metadata": {
+      "score": "53",
+      "author": "moyer",
+      "commentCount": "6"
+    },
+    "FetchedAt": "2026-12-20T16:35:37.7027793+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50945257"
+    },
+    "Type": 1,
+    "Title": "We Still Need to Memorise",
+    "Url": "https://www.dcaulfield.com/memorisation-chatgpt",
+    "Description": "We Still Need to Memorise",
+    "Metadata": {
+      "score": "172",
+      "author": "cauliflower99",
+      "commentCount": "71"
+    },
+    "FetchedAt": "2026-12-20T16:35:37.7516965+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50975293"
+    },
+    "Type": 1,
+    "Title": "40C3 \u2013 Schedule Calendar",
+    "Url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+    "Description": "40C3 \u2013 Schedule Calendar",
+    "Metadata": {
+      "score": "116",
+      "author": "qwertox",
+      "commentCount": "8"
+    },
+    "FetchedAt": "2026-12-20T16:35:37.7962917+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50939404"
+    },
+    "Type": 1,
+    "Title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+    "Url": "https://mightycamera.com/pro",
+    "Description": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+    "Metadata": {
+      "score": "118",
+      "author": "asadm",
+      "commentCount": "22"
+    },
+    "FetchedAt": "2026-12-20T16:35:37.8408292+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50977830"
+    },
+    "Type": 1,
+    "Title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+    "Url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+    "Description": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+    "Metadata": {
+      "score": "7",
+      "author": "wallflower",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-20T16:35:37.8846031+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50950128"
+    },
+    "Type": 1,
+    "Title": "Great Stalacpipe Organ",
+    "Url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+    "Description": "Great Stalacpipe Organ",
+    "Metadata": {
+      "score": "64",
+      "author": "maxweylandt",
+      "commentCount": "14"
+    },
+    "FetchedAt": "2026-12-20T16:35:37.9289307+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50975635"
+    },
+    "Type": 1,
+    "Title": "Cloudflare blocks users who try to avoid being fingerprinted",
+    "Url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+    "Description": "Cloudflare blocks users who try to avoid being fingerprinted",
+    "Metadata": {
+      "score": "371",
+      "author": "ferfumarma",
+      "commentCount": "199"
+    },
+    "FetchedAt": "2026-12-20T16:35:37.973935+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50945998"
+    },
+    "Type": 1,
+    "Title": "Was It Picasso\u0027s Work? Is It Yours?",
+    "Url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+    "Description": "Was It Picasso\u0027s Work? Is It Yours?",
+    "Metadata": {
+      "score": "20",
+      "author": "shagie",
+      "commentCount": "3"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.0205127+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50929628"
+    },
+    "Type": 1,
+    "Title": "The reconstructed Simula 1986 standard is now available",
+    "Url": "https://news.ycombinator.com/item?id=50929628",
+    "Description": "This year I gained access to the minutes of the Simula Standards Group. I\u0026#x27;m doing a study on the evolution of the language.\u003Cp\u003EAs a side effect and to my surprise, the document assumed to be the 1986 standard so far turned out to actually be an incomplete draft. The 1986 SSG minutes not only contain the decision for the 1986 standard to become official, but also all corrections and additions to the 1985 draft. Only a fraction of those show up in the so far \u0026quot;official\u0026quot; document, thus",
+    "Metadata": {
+      "score": "124",
+      "author": "Rochus",
+      "commentCount": "15"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.0649907+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50968353"
+    },
+    "Type": 1,
+    "Title": "Tell HN: Opus 5.5 refuses to work on any \u201Cbiology-adjacent\u201D code",
+    "Url": "https://news.ycombinator.com/item?id=50968353",
+    "Description": "I\u0026#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.\u003Cp\u003EI\u0026#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It\u0026#x27;s a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.\u003Cp",
+    "Metadata": {
+      "score": "1691",
+      "author": "f6v",
+      "commentCount": "506"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.1158458+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50977377"
+    },
+    "Type": 1,
+    "Title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+    "Url": "https://github.com/hitxueliang/cancel-without-pain",
+    "Description": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+    "Metadata": {
+      "score": "38",
+      "author": "JiachengMiao25",
+      "commentCount": "3"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.1596+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50965336"
+    },
+    "Type": 1,
+    "Title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+    "Url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+    "Description": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+    "Metadata": {
+      "score": "18",
+      "author": "bookofjoe",
+      "commentCount": "5"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.2250107+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50950997"
+    },
+    "Type": 1,
+    "Title": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
+    "Url": "https://github.com/jordanful/supergif",
+    "Description": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
+    "Metadata": {
+      "score": "129",
+      "author": "jordanf",
+      "commentCount": "32"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.2779215+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50975457"
+    },
+    "Type": 1,
+    "Title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+    "Url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+    "Description": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+    "Metadata": {
+      "score": "224",
+      "author": "vrganj",
+      "commentCount": "132"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.3258446+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50972208"
+    },
+    "Type": 1,
+    "Title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "Url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;openai\u0026#x2F;math\u0026#x2F;tree\u0026#x2F;82134501e62799757b9ca899d24403885c3dd1bf\u0026#x2F;preprints\u0026#x2F;The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;openai\u0026#x2F;math\u0026#x2F;tree\u0026#x2F;82134501e62799757b9ca899...\u003C/a\u003E",
+    "Metadata": {
+      "score": "337",
+      "author": "aghuang",
+      "commentCount": "259"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.3704539+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50954783"
+    },
+    "Type": 1,
+    "Title": "Announcing: Login with Bridgy",
+    "Url": "https://blog.anew.social/announcing-login-with-bridgy/",
+    "Description": "Announcing: Login with Bridgy",
+    "Metadata": {
+      "score": "17",
+      "author": "charlieok",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.4148672+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50940676"
+    },
+    "Type": 1,
+    "Title": "What if the genie helped us experience beauty in code?",
+    "Url": "https://newsletter.kentbeck.com/p/human-need-beauty",
+    "Description": "What if the genie helped us experience beauty in code?",
+    "Metadata": {
+      "score": "4",
+      "author": "KentBeck",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.459099+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50961166"
+    },
+    "Type": 1,
+    "Title": "Woman experienced \u0027hibernation-like\u0027 state in winter for more than 30 years",
+    "Url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "Description": "Woman experienced \u0027hibernation-like\u0027 state in winter for more than 30 years",
+    "Metadata": {
+      "score": "405",
+      "author": "thunderbong",
+      "commentCount": "215"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.5034672+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50976694"
+    },
+    "Type": 1,
+    "Title": "What RLHF and human in the loop mean",
+    "Url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+    "Description": "What RLHF and human in the loop mean",
+    "Metadata": {
+      "score": "24",
+      "author": "unknownboard",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.5483893+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50965110"
+    },
+    "Type": 1,
+    "Title": "What code looks like when you\u0027re blind",
+    "Url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "Description": "What code looks like when you\u0027re blind",
+    "Metadata": {
+      "score": "464",
+      "author": "mwcampbell",
+      "commentCount": "59"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.6042492+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50955613"
+    },
+    "Type": 1,
+    "Title": "City Wikis could make the internet kinda fun again",
+    "Url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "Description": "City Wikis could make the internet kinda fun again",
+    "Metadata": {
+      "score": "342",
+      "author": "cookmeplox",
+      "commentCount": "112"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.6514947+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50971112"
+    },
+    "Type": 1,
+    "Title": "Don\u0027t pay Claude API rates",
+    "Url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "Description": "Don\u0027t pay Claude API rates",
+    "Metadata": {
+      "score": "912",
+      "author": "lukasschwab",
+      "commentCount": "408"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.6973441+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50965083"
+    },
+    "Type": 1,
+    "Title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "Url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "Description": "See also \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;twitter.com\u0026#x2F;ylecun\u0026#x2F;status\u0026#x2F;2134295429923676256\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;twitter.com\u0026#x2F;ylecun\u0026#x2F;status\u0026#x2F;2134295429923676256\u003C/a\u003E",
+    "Metadata": {
+      "score": "2733",
+      "author": "fauigerzigerk",
+      "commentCount": "892"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.741211+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50974465"
+    },
+    "Type": 1,
+    "Title": "Can Archives Remain Open in the Age of AI?",
+    "Url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+    "Description": "Can Archives Remain Open in the Age of AI?",
+    "Metadata": {
+      "score": "43",
+      "author": "iamank",
+      "commentCount": "15"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.7860833+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50965782"
+    },
+    "Type": 1,
+    "Title": "1Password to stop using Linux devices after fake job interview led to breach",
+    "Url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "Description": "1Password to stop using Linux devices after fake job interview led to breach",
+    "Metadata": {
+      "score": "436",
+      "author": "taubek",
+      "commentCount": "393"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.8298932+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50977627"
+    },
+    "Type": 1,
+    "Title": "Ask HN: What are your predictions for 2027?",
+    "Url": "https://news.ycombinator.com/item?id=50977627",
+    "Description": "- Use lists instead of long paragraphs. - One prediction per list item.\nHistorical:\u003Cp\u003E2026: https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=46297348\u003Cp\u003E2025: https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=42490343\u003Cp\u003E2024: https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=38777115\u003Cp\u003E2023: https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=34125628\u003Cp\u003E2022: https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=29746236\u003Cp\u003E2021: https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=25594068\u003Cp\u003E",
+    "Metadata": {
+      "score": "7",
+      "author": "csomar",
+      "commentCount": "18"
+    },
+    "FetchedAt": "2026-12-20T16:35:38.876141+00:00"
   }
 ]
