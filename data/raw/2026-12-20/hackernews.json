@@ -1,216 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "hn:50971112"
-    },
-    "Type": 1,
-    "Title": "Don\u0027t pay Claude API rates",
-    "Url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "Description": "Don\u0027t pay Claude API rates",
-    "Metadata": {
-      "score": "484",
-      "author": "lukasschwab",
-      "commentCount": "224"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.0778589+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50972693"
-    },
-    "Type": 1,
-    "Title": "Claudnt: A chatbot that refuses every request",
-    "Url": "https://www.daniellitt.com/research-preview/",
-    "Description": "Claudnt: A chatbot that refuses every request",
-    "Metadata": {
-      "score": "72",
-      "author": "brian-bfz",
-      "commentCount": "12"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.1252861+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50968353"
-    },
-    "Type": 1,
-    "Title": "Tell HN: Opus 5.5 refuses to work on any \u201Cbiology-adjacent\u201D code",
-    "Url": "https://news.ycombinator.com/item?id=50968353",
-    "Description": "I\u0026#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.\u003Cp\u003EI\u0026#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It\u0026#x27;s a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.\u003Cp",
-    "Metadata": {
-      "score": "1157",
-      "author": "f6v",
-      "commentCount": "380"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.1721842+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50972208"
-    },
-    "Type": 1,
-    "Title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "Url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "Description": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "Metadata": {
-      "score": "79",
-      "author": "aghuang",
-      "commentCount": "32"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.2184441+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50965110"
-    },
-    "Type": 1,
-    "Title": "What code looks like when you\u0027re blind",
-    "Url": "https://quin.fyi/posts/what-code-looks-like.html",
-    "Description": "What code looks like when you\u0027re blind",
-    "Metadata": {
-      "score": "240",
-      "author": "mwcampbell",
-      "commentCount": "38"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.2658618+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50955613"
-    },
-    "Type": 1,
-    "Title": "City Wikis could make the internet kinda fun again",
-    "Url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-    "Description": "City Wikis could make the internet kinda fun again",
-    "Metadata": {
-      "score": "189",
-      "author": "cookmeplox",
-      "commentCount": "60"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.3131117+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50961166"
-    },
-    "Type": 1,
-    "Title": "Woman experienced \u0027hibernation-like\u0027 state in winter for more than 30 years",
-    "Url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-    "Description": "Woman experienced \u0027hibernation-like\u0027 state in winter for more than 30 years",
-    "Metadata": {
-      "score": "211",
-      "author": "thunderbong",
-      "commentCount": "113"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.360617+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50951469"
-    },
-    "Type": 1,
-    "Title": "Notes from atop the A.I. summit",
-    "Url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-    "Description": "Notes from atop the A.I. summit",
-    "Metadata": {
-      "score": "165",
-      "author": "jashkenas",
-      "commentCount": "94"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.4083656+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50945868"
-    },
-    "Type": 1,
-    "Title": "FLAME: Modified LAME MP3 encoder",
-    "Url": "https://github.com/marcoarment/flame",
-    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;mastodon.social\u0026#x2F;@marcoarment\u0026#x2F;117804529493248057\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;mastodon.social\u0026#x2F;@marcoarment\u0026#x2F;117804529493248057\u003C/a\u003E",
-    "Metadata": {
-      "score": "136",
-      "author": "josephduffy",
-      "commentCount": "51"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.4563713+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50958100"
-    },
-    "Type": 1,
-    "Title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
-    "Url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
-    "Description": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
-    "Metadata": {
-      "score": "19",
-      "author": "bookofjoe",
-      "commentCount": "6"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.5038897+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50969462"
-    },
-    "Type": 1,
-    "Title": "Mateo Fl\u00F3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-    "Url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-    "Description": "Mateo Fl\u00F3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-    "Metadata": {
-      "score": "74",
-      "author": "embedding-shape",
-      "commentCount": "5"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.5531696+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50965083"
-    },
-    "Type": 1,
-    "Title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "Url": "https://twitter.com/mark_k/status/2134189805395120497",
-    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;twitter.com\u0026#x2F;ylecun\u0026#x2F;status\u0026#x2F;2134295429923676256\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;twitter.com\u0026#x2F;ylecun\u0026#x2F;status\u0026#x2F;2134295429923676256\u003C/a\u003E",
-    "Metadata": {
-      "score": "2097",
-      "author": "fauigerzigerk",
-      "commentCount": "732"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.6107844+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50967977"
-    },
-    "Type": 1,
-    "Title": "Brilliant computer chip Din\u00E9 weaving",
-    "Url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-    "Description": "Brilliant computer chip Din\u00E9 weaving",
-    "Metadata": {
-      "score": "142",
-      "author": "todsacerdoti",
-      "commentCount": "19"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.6640289+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50965782"
-    },
-    "Type": 1,
-    "Title": "1Password to stop using Linux devices after fake job interview led to breach",
-    "Url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-    "Description": "1Password to stop using Linux devices after fake job interview led to breach",
-    "Metadata": {
-      "score": "290",
-      "author": "taubek",
-      "commentCount": "265"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.7181016+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50972351"
     },
     "Type": 1,
@@ -226,21 +16,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:50966598"
-    },
-    "Type": 1,
-    "Title": "MIT \u002B NO CLAUDE License (MITNC-1.0)",
-    "Url": "https://github.com/the-shop/mitnc",
-    "Description": "MIT \u002B NO CLAUDE License (MITNC-1.0)",
-    "Metadata": {
-      "score": "1720",
-      "author": "grej",
-      "commentCount": "413"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.8145631+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:50932803"
     },
     "Type": 1,
@@ -253,21 +28,6 @@
       "commentCount": "4"
     },
     "FetchedAt": "2026-12-20T03:01:31.8609596+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50935372"
-    },
-    "Type": 1,
-    "Title": "The idea was so cool I just had to try it",
-    "Url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-    "Description": "The idea was so cool I just had to try it",
-    "Metadata": {
-      "score": "4",
-      "author": "surprisetalk",
-      "commentCount": "0"
-    },
-    "FetchedAt": "2026-12-20T03:01:31.9082899+00:00"
   },
   {
     "ExternalId": {
@@ -448,5 +208,455 @@
       "commentCount": "22"
     },
     "FetchedAt": "2026-12-20T03:01:32.4861905+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50974454"
+    },
+    "Type": 1,
+    "Title": "TypeScript\u0027s new Content Mapper API is a big deal",
+    "Url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "Description": "TypeScript\u0027s new Content Mapper API is a big deal",
+    "Metadata": {
+      "score": "189",
+      "author": "colinmcd",
+      "commentCount": "39"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.1793369+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50975131"
+    },
+    "Type": 1,
+    "Title": "Show HN: A web browser for going down rabbit holes",
+    "Url": "https://news.ycombinator.com/item?id=50975131",
+    "Description": "Hey HN! I\u0026#x27;m John, the solo dev behind Canvas Browser.\u003Cp\u003EI\u0026#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?\u003Cp\u003EAfter a few months of working on this, I\u0026#x27;m sharing my little experiment: \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;canvasbrowser.io\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;canvasbrowser.io\u003C/a\u003E\u003Cp\u003EInstead of opening tabs, you open webpages on an infinite canvas. Option\u002Bclick a link and a new page opens next to its source. You",
+    "Metadata": {
+      "score": "46",
+      "author": "johndamaia",
+      "commentCount": "21"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.21182+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50929628"
+    },
+    "Type": 1,
+    "Title": "The reconstructed Simula 1986 standard is now available",
+    "Url": "https://news.ycombinator.com/item?id=50929628",
+    "Description": "This year I gained access to the minutes of the Simula Standards Group. I\u0026#x27;m doing a study on the evolution of the language.\u003Cp\u003EAs a side effect and to my surprise, the document assumed to be the 1986 standard so far turned out to actually be an incomplete draft. The 1986 SSG minutes not only contain the decision for the 1986 standard to become official, but also all corrections and additions to the 1985 draft. Only a fraction of those show up in the so far \u0026quot;official\u0026quot; document, thus",
+    "Metadata": {
+      "score": "81",
+      "author": "Rochus",
+      "commentCount": "4"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.2460343+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50945257"
+    },
+    "Type": 1,
+    "Title": "We Still Need to Memorise",
+    "Url": "https://www.dcaulfield.com/memorisation-chatgpt",
+    "Description": "We Still Need to Memorise",
+    "Metadata": {
+      "score": "25",
+      "author": "cauliflower99",
+      "commentCount": "8"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.2784948+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50968353"
+    },
+    "Type": 1,
+    "Title": "Tell HN: Opus 5.5 refuses to work on any \u201Cbiology-adjacent\u201D code",
+    "Url": "https://news.ycombinator.com/item?id=50968353",
+    "Description": "I\u0026#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.\u003Cp\u003EI\u0026#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It\u0026#x27;s a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.\u003Cp",
+    "Metadata": {
+      "score": "1510",
+      "author": "f6v",
+      "commentCount": "471"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.3117028+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50950997"
+    },
+    "Type": 1,
+    "Title": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
+    "Url": "https://github.com/jordanful/supergif",
+    "Description": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
+    "Metadata": {
+      "score": "38",
+      "author": "jordanf",
+      "commentCount": "12"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.345+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50972876"
+    },
+    "Type": 1,
+    "Title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+    "Url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "Description": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+    "Metadata": {
+      "score": "439",
+      "author": "ethicsNotFound",
+      "commentCount": "198"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.3782779+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50972208"
+    },
+    "Type": 1,
+    "Title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "Url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;openai\u0026#x2F;math\u0026#x2F;tree\u0026#x2F;82134501e62799757b9ca899d24403885c3dd1bf\u0026#x2F;preprints\u0026#x2F;The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;openai\u0026#x2F;math\u0026#x2F;tree\u0026#x2F;82134501e62799757b9ca899...\u003C/a\u003E",
+    "Metadata": {
+      "score": "275",
+      "author": "aghuang",
+      "commentCount": "224"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.410878+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50971112"
+    },
+    "Type": 1,
+    "Title": "Don\u0027t pay Claude API rates",
+    "Url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "Description": "Don\u0027t pay Claude API rates",
+    "Metadata": {
+      "score": "800",
+      "author": "lukasschwab",
+      "commentCount": "368"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.4441214+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50961166"
+    },
+    "Type": 1,
+    "Title": "Woman experienced \u0027hibernation-like\u0027 state in winter for more than 30 years",
+    "Url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "Description": "Woman experienced \u0027hibernation-like\u0027 state in winter for more than 30 years",
+    "Metadata": {
+      "score": "356",
+      "author": "thunderbong",
+      "commentCount": "180"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.4775314+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50965110"
+    },
+    "Type": 1,
+    "Title": "What code looks like when you\u0027re blind",
+    "Url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "Description": "What code looks like when you\u0027re blind",
+    "Metadata": {
+      "score": "388",
+      "author": "mwcampbell",
+      "commentCount": "44"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.5564793+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50955613"
+    },
+    "Type": 1,
+    "Title": "City Wikis could make the internet kinda fun again",
+    "Url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "Description": "City Wikis could make the internet kinda fun again",
+    "Metadata": {
+      "score": "291",
+      "author": "cookmeplox",
+      "commentCount": "104"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.6126106+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50973175"
+    },
+    "Type": 1,
+    "Title": "AMD\u0027s Venice SoC: Navigating the Data Canals",
+    "Url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+    "Description": "AMD\u0027s Venice SoC: Navigating the Data Canals",
+    "Metadata": {
+      "score": "70",
+      "author": "zdw",
+      "commentCount": "12"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.6457547+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50965083"
+    },
+    "Type": 1,
+    "Title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "Url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "Description": "See also \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;twitter.com\u0026#x2F;ylecun\u0026#x2F;status\u0026#x2F;2134295429923676256\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;twitter.com\u0026#x2F;ylecun\u0026#x2F;status\u0026#x2F;2134295429923676256\u003C/a\u003E",
+    "Metadata": {
+      "score": "2495",
+      "author": "fauigerzigerk",
+      "commentCount": "845"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.6786176+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50972864"
+    },
+    "Type": 1,
+    "Title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+    "Url": "https://github.com/gianklug/esp-dect",
+    "Description": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+    "Metadata": {
+      "score": "98",
+      "author": "coderion",
+      "commentCount": "30"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.7110061+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50965782"
+    },
+    "Type": 1,
+    "Title": "1Password to stop using Linux devices after fake job interview led to breach",
+    "Url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "Description": "1Password to stop using Linux devices after fake job interview led to breach",
+    "Metadata": {
+      "score": "383",
+      "author": "taubek",
+      "commentCount": "349"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.7446427+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50939404"
+    },
+    "Type": 1,
+    "Title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+    "Url": "https://mightycamera.com/pro",
+    "Description": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+    "Metadata": {
+      "score": "7",
+      "author": "asadm",
+      "commentCount": "3"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.7814627+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50945868"
+    },
+    "Type": 1,
+    "Title": "FLAME: Modified LAME MP3 encoder",
+    "Url": "https://github.com/marcoarment/flame",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;mastodon.social\u0026#x2F;@marcoarment\u0026#x2F;117804529493248057\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;mastodon.social\u0026#x2F;@marcoarment\u0026#x2F;117804529493248057\u003C/a\u003E",
+    "Metadata": {
+      "score": "199",
+      "author": "josephduffy",
+      "commentCount": "83"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.8149315+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50951469"
+    },
+    "Type": 1,
+    "Title": "Notes from atop the A.I. summit",
+    "Url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+    "Description": "Notes from atop the A.I. summit",
+    "Metadata": {
+      "score": "287",
+      "author": "jashkenas",
+      "commentCount": "180"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.8482189+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50955262"
+    },
+    "Type": 1,
+    "Title": "Replicas halved p99 for my vector search; shards didn\u0027t",
+    "Url": "https://philipychen.com/writing/replicate-vs-shard/",
+    "Description": "Replicas halved p99 for my vector search; shards didn\u0027t",
+    "Metadata": {
+      "score": "25",
+      "author": "philipchen32",
+      "commentCount": "3"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.881591+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50918742"
+    },
+    "Type": 1,
+    "Title": "Evan Czaplicki: Dragging SQL into the \u002790s [video]",
+    "Url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+    "Description": "Evan Czaplicki: Dragging SQL into the \u002790s [video]",
+    "Metadata": {
+      "score": "44",
+      "author": "surprisetalk",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.9151618+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50934922"
+    },
+    "Type": 1,
+    "Title": "5k chariots: the largest chariot battle ever fought",
+    "Url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+    "Description": "5k chariots: the largest chariot battle ever fought",
+    "Metadata": {
+      "score": "40",
+      "author": "redwood",
+      "commentCount": "22"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.9492445+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50972693"
+    },
+    "Type": 1,
+    "Title": "Claudnt: A chatbot that refuses every request",
+    "Url": "https://www.daniellitt.com/research-preview/",
+    "Description": "Claudnt: A chatbot that refuses every request",
+    "Metadata": {
+      "score": "317",
+      "author": "brian-bfz",
+      "commentCount": "57"
+    },
+    "FetchedAt": "2026-12-20T11:26:50.9816331+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50967977"
+    },
+    "Type": 1,
+    "Title": "Brilliant computer chip Din\u00E9 weaving",
+    "Url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "Description": "Brilliant computer chip Din\u00E9 weaving",
+    "Metadata": {
+      "score": "168",
+      "author": "todsacerdoti",
+      "commentCount": "19"
+    },
+    "FetchedAt": "2026-12-20T11:26:51.0229923+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50966598"
+    },
+    "Type": 1,
+    "Title": "MIT \u002B NO CLAUDE License (MITNC-1.0)",
+    "Url": "https://github.com/the-shop/mitnc",
+    "Description": "MIT \u002B NO CLAUDE License (MITNC-1.0)",
+    "Metadata": {
+      "score": "1942",
+      "author": "grej",
+      "commentCount": "450"
+    },
+    "FetchedAt": "2026-12-20T11:26:51.0619781+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50969462"
+    },
+    "Type": 1,
+    "Title": "Mateo Fl\u00F3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "Url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "Description": "Mateo Fl\u00F3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "Metadata": {
+      "score": "109",
+      "author": "embedding-shape",
+      "commentCount": "8"
+    },
+    "FetchedAt": "2026-12-20T11:26:51.0991229+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50975289"
+    },
+    "Type": 1,
+    "Title": "Google confirms sign-in requirement for extensive search results",
+    "Url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+    "Description": "Google confirms sign-in requirement for extensive search results",
+    "Metadata": {
+      "score": "24",
+      "author": "emerongi",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-12-20T11:26:51.1322833+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50958100"
+    },
+    "Type": 1,
+    "Title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+    "Url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+    "Description": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+    "Metadata": {
+      "score": "54",
+      "author": "bookofjoe",
+      "commentCount": "25"
+    },
+    "FetchedAt": "2026-12-20T11:26:51.1660463+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50935372"
+    },
+    "Type": 1,
+    "Title": "The idea was so cool I just had to try it",
+    "Url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+    "Description": "The idea was so cool I just had to try it",
+    "Metadata": {
+      "score": "107",
+      "author": "surprisetalk",
+      "commentCount": "18"
+    },
+    "FetchedAt": "2026-12-20T11:26:51.2021311+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50938455"
+    },
+    "Type": 1,
+    "Title": "The Icing Problem",
+    "Url": "https://icinganalysis.github.io/the-icing-problem.html",
+    "Description": "The Icing Problem",
+    "Metadata": {
+      "score": "16",
+      "author": "pombo",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-20T11:26:51.2354444+00:00"
   }
 ]
