@@ -1,0 +1,119 @@
+[
+  {
+    "ExternalId": {
+      "Value": "github:google/GNM"
+    },
+    "Type": 0,
+    "Title": "google/GNM",
+    "Url": "https://github.com/google/GNM",
+    "Description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "Metadata": {
+      "owner": "google",
+      "repo": "GNM",
+      "language": "Python",
+      "stars": "1,240",
+      "topics": "3dmm, digital-human, gnm, parametric-model"
+    },
+    "FetchedAt": "2026-12-21T03:23:17.2609805+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:ag-ui-protocol/ag-ui"
+    },
+    "Type": 0,
+    "Title": "ag-ui-protocol/ag-ui",
+    "Url": "https://github.com/ag-ui-protocol/ag-ui",
+    "Description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "Metadata": {
+      "owner": "ag-ui-protocol",
+      "repo": "ag-ui",
+      "language": "TypeScript",
+      "stars": "57",
+      "topics": "ag-ui-protocol, agent-frontend, agent-ui, agentic-workflow, ai-agents"
+    },
+    "FetchedAt": "2026-12-21T03:23:17.4941733+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:antirez/ds4"
+    },
+    "Type": 0,
+    "Title": "antirez/ds4",
+    "Url": "https://github.com/antirez/ds4",
+    "Description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "Metadata": {
+      "owner": "antirez",
+      "repo": "ds4",
+      "language": "C",
+      "stars": "202"
+    },
+    "FetchedAt": "2026-12-21T03:23:17.6683302+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google-research/harness2"
+    },
+    "Type": 0,
+    "Title": "google-research/harness2",
+    "Url": "https://github.com/google-research/harness2",
+    "Description": "",
+    "Metadata": {
+      "owner": "google-research",
+      "repo": "harness2",
+      "language": "Python",
+      "stars": "352"
+    },
+    "FetchedAt": "2026-12-21T03:23:17.8143034+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:SnailSploit/Claude-Red"
+    },
+    "Type": 0,
+    "Title": "SnailSploit/Claude-Red",
+    "Url": "https://github.com/SnailSploit/Claude-Red",
+    "Description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface \u2014 from SQLi to shellcode, EDR evasion to exploit development.",
+    "Metadata": {
+      "owner": "SnailSploit",
+      "repo": "Claude-Red",
+      "language": "Python",
+      "stars": "188",
+      "topics": "claude-ai, claude-pt, claude-skills, redteam, redteam-tools, skills"
+    },
+    "FetchedAt": "2026-12-21T03:23:17.9802386+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:immich-app/immich"
+    },
+    "Type": 0,
+    "Title": "immich-app/immich",
+    "Url": "https://github.com/immich-app/immich",
+    "Description": "High performance self-hosted photo and video management solution.",
+    "Metadata": {
+      "owner": "immich-app",
+      "repo": "immich",
+      "language": "TypeScript",
+      "stars": "682",
+      "topics": "backup-tool, flutter, google-photos, google-photos-alternative, javascript, mobile-app, nestjs, nodejs, photo-gallery, photos, photos-management, self-hosted, svelte, sveltekit, typescript, videos"
+    },
+    "FetchedAt": "2026-12-21T03:23:18.1424301+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:openhackai/OpenHack"
+    },
+    "Type": 0,
+    "Title": "openhackai/OpenHack",
+    "Url": "https://github.com/openhackai/OpenHack",
+    "Description": "The #1 Open Source Pentest Harness",
+    "Metadata": {
+      "owner": "openhackai",
+      "repo": "OpenHack",
+      "language": "TypeScript",
+      "stars": "511",
+      "topics": "agents, ai, cybersecurity, hacking, llm, pentest, sast, security"
+    },
+    "FetchedAt": "2026-12-21T03:23:18.3179877+00:00"
+  }
+]
