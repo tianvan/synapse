@@ -1,23 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "github:google/GNM"
-    },
-    "Type": 0,
-    "Title": "google/GNM",
-    "Url": "https://github.com/google/GNM",
-    "Description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "Metadata": {
-      "owner": "google",
-      "repo": "GNM",
-      "language": "Python",
-      "stars": "1,240",
-      "topics": "3dmm, digital-human, gnm, parametric-model"
-    },
-    "FetchedAt": "2026-12-21T03:23:17.2609805+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:ag-ui-protocol/ag-ui"
     },
     "Type": 0,
@@ -101,6 +84,23 @@
   },
   {
     "ExternalId": {
+      "Value": "github:google/GNM"
+    },
+    "Type": 0,
+    "Title": "google/GNM",
+    "Url": "https://github.com/google/GNM",
+    "Description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "Metadata": {
+      "owner": "google",
+      "repo": "GNM",
+      "language": "Python",
+      "stars": "1,826",
+      "topics": "3dmm, digital-human, gnm, parametric-model"
+    },
+    "FetchedAt": "2026-12-21T13:55:14.5822769+00:00"
+  },
+  {
+    "ExternalId": {
       "Value": "github:openhackai/OpenHack"
     },
     "Type": 0,
@@ -111,9 +111,110 @@
       "owner": "openhackai",
       "repo": "OpenHack",
       "language": "TypeScript",
-      "stars": "511",
+      "stars": "1,189",
       "topics": "agents, ai, cybersecurity, hacking, llm, pentest, sast, security"
     },
-    "FetchedAt": "2026-12-21T03:23:18.3179877+00:00"
+    "FetchedAt": "2026-12-21T13:55:14.9310444+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:HKUDS/Vibe-Trading"
+    },
+    "Type": 0,
+    "Title": "HKUDS/Vibe-Trading",
+    "Url": "https://github.com/HKUDS/Vibe-Trading",
+    "Description": "\u0022Vibe-Trading: Your Personal Trading Agent\u0022",
+    "Metadata": {
+      "owner": "HKUDS",
+      "repo": "Vibe-Trading",
+      "language": "Python",
+      "stars": "302",
+      "topics": "ai-agent, algorithmic-trading, backtesting, fintech, llm, mcp, multi-agent, python, quantitative-finance, trading"
+    },
+    "FetchedAt": "2026-12-21T13:55:15.1385817+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:NVIDIA/garak"
+    },
+    "Type": 0,
+    "Title": "NVIDIA/garak",
+    "Url": "https://github.com/NVIDIA/garak",
+    "Description": "the LLM vulnerability scanner",
+    "Metadata": {
+      "owner": "NVIDIA",
+      "repo": "garak",
+      "language": "Python",
+      "stars": "647",
+      "topics": "ai, llm-evaluation, llm-security, security-scanners, vulnerability-assessment"
+    },
+    "FetchedAt": "2026-12-21T13:55:15.336909+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:scenario-labs/skills"
+    },
+    "Type": 0,
+    "Title": "scenario-labs/skills",
+    "Url": "https://github.com/scenario-labs/skills",
+    "Description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+    "Metadata": {
+      "owner": "scenario-labs",
+      "repo": "skills",
+      "language": "Python",
+      "stars": "102",
+      "topics": "3d-models, agent-skills, ai-agents, ai-art, blender, claude-code, claude-skills, codex, game-assets, game-development, generative-ai, image-generation, maya, mcp, model-context-protocol, skills-sh, unity, unreal-engine, video-generation, zbrush"
+    },
+    "FetchedAt": "2026-12-21T13:55:15.540842+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:HuskerMinion/techo5"
+    },
+    "Type": 0,
+    "Title": "HuskerMinion/techo5",
+    "Url": "https://github.com/HuskerMinion/techo5",
+    "Description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+    "Metadata": {
+      "owner": "HuskerMinion",
+      "repo": "techo5",
+      "language": "Go",
+      "stars": "158",
+      "topics": "alexa-alternative, alpine-linux, checkers, cronos, echo-show, echo-show-5, esphome, firmware, home-assistant, linux, local-first, microwakeword, mt8163, ota-updates, privacy, voice-assistant, wake-word"
+    },
+    "FetchedAt": "2026-12-21T13:55:15.7568714+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:deepseek-ai/3FS"
+    },
+    "Type": 0,
+    "Title": "deepseek-ai/3FS",
+    "Url": "https://github.com/deepseek-ai/3FS",
+    "Description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+    "Metadata": {
+      "owner": "deepseek-ai",
+      "repo": "3FS",
+      "language": "C\u002B\u002B",
+      "stars": "86",
+      "topics": "ai-infra, distributed-file-system, erasure-coding, kvcache, rdma"
+    },
+    "FetchedAt": "2026-12-21T13:55:15.9688087+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:MengTo/Skills"
+    },
+    "Type": 0,
+    "Title": "MengTo/Skills",
+    "Url": "https://github.com/MengTo/Skills",
+    "Description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "Metadata": {
+      "owner": "MengTo",
+      "repo": "Skills",
+      "language": "HTML",
+      "stars": "462"
+    },
+    "FetchedAt": "2026-12-21T13:55:16.1704478+00:00"
   }
 ]
