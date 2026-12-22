@@ -45,9 +45,9 @@
       "owner": "NVIDIA",
       "repo": "NOCA",
       "language": "Python",
-      "stars": "3,282"
+      "stars": "2,494"
     },
-    "FetchedAt": "2026-12-22T13:15:57.2331143+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.4039775+00:00"
   },
   {
     "ExternalId": {
@@ -61,10 +61,9 @@
       "owner": "google",
       "repo": "GNM",
       "language": "Python",
-      "stars": "2,300",
-      "topics": "3dmm, digital-human, gnm, parametric-model"
+      "stars": "2,300"
     },
-    "FetchedAt": "2026-12-22T13:15:57.5686137+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.4645406+00:00"
   },
   {
     "ExternalId": {
@@ -73,15 +72,14 @@
     "Type": 0,
     "Title": "deepseek-ai/3FS",
     "Url": "https://github.com/deepseek-ai/3FS",
-    "Description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+    "Description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
     "Metadata": {
       "owner": "deepseek-ai",
       "repo": "3FS",
       "language": "C\u002B\u002B",
-      "stars": "568",
-      "topics": "ai-infra, distributed-file-system, erasure-coding, kvcache, rdma"
+      "stars": "568"
     },
-    "FetchedAt": "2026-12-22T13:15:57.7591437+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.4863922+00:00"
   },
   {
     "ExternalId": {
@@ -95,9 +93,9 @@
       "owner": "kalil0321",
       "repo": "reverse-api-engineer",
       "language": "Python",
-      "stars": "341"
+      "stars": "457"
     },
-    "FetchedAt": "2026-12-22T13:15:57.9904427+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.5037026+00:00"
   },
   {
     "ExternalId": {
@@ -111,10 +109,9 @@
       "owner": "google",
       "repo": "skills",
       "language": "Python",
-      "stars": "109",
-      "topics": "google, googlecloud, skills"
+      "stars": "109"
     },
-    "FetchedAt": "2026-12-22T13:15:58.1645413+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.5209885+00:00"
   },
   {
     "ExternalId": {
@@ -128,10 +125,9 @@
       "owner": "HKUDS",
       "repo": "Vibe-Trading",
       "language": "Python",
-      "stars": "829",
-      "topics": "ai-agent, algorithmic-trading, backtesting, fintech, llm, mcp, multi-agent, python, quantitative-finance, trading"
+      "stars": "829"
     },
-    "FetchedAt": "2026-12-22T13:15:58.3662415+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.5408845+00:00"
   },
   {
     "ExternalId": {
@@ -145,10 +141,9 @@
       "owner": "NVIDIA",
       "repo": "garak",
       "language": "Python",
-      "stars": "1,024",
-      "topics": "ai, llm-evaluation, llm-security, security-scanners, vulnerability-assessment"
+      "stars": "1,024"
     },
-    "FetchedAt": "2026-12-22T13:15:58.5589489+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.5570001+00:00"
   },
   {
     "ExternalId": {
@@ -162,9 +157,9 @@
       "owner": "google-research",
       "repo": "harness2",
       "language": "Python",
-      "stars": "941"
+      "stars": "516"
     },
-    "FetchedAt": "2026-12-22T13:15:58.7431105+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.5729217+00:00"
   },
   {
     "ExternalId": {
@@ -173,15 +168,14 @@
     "Type": 0,
     "Title": "alibaba/open-code-review",
     "Url": "https://github.com/alibaba/open-code-review",
-    "Description": "Secure, fast, efficient, battle-tested at Alibaba\u0027s scale. Hybrid architecture code review tool: deterministic pipelines \u002B LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI \u0026 Anthropic compatible.",
+    "Description": "Secure, fast, efficient, battle-tested at Alibaba\u0027s scale. Hybrid architecture code review tool: deterministic pipelines \u002B LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI \u0026amp; Anthropic compatible.",
     "Metadata": {
       "owner": "alibaba",
       "repo": "open-code-review",
       "language": "Go",
-      "stars": "55",
-      "topics": "agent, agent-skills, code-review, code-review-assistant, harness, repository-level-context"
+      "stars": "55"
     },
-    "FetchedAt": "2026-12-22T13:15:58.9479574+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.5899087+00:00"
   },
   {
     "ExternalId": {
@@ -195,10 +189,9 @@
       "owner": "openhackai",
       "repo": "OpenHack",
       "language": "TypeScript",
-      "stars": "1,088",
-      "topics": "agents, ai, cybersecurity, hacking, llm, pentest, sast, security"
+      "stars": "1,088"
     },
-    "FetchedAt": "2026-12-22T13:15:59.1272928+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.6068624+00:00"
   },
   {
     "ExternalId": {
@@ -214,7 +207,7 @@
       "language": "HTML",
       "stars": "918"
     },
-    "FetchedAt": "2026-12-22T13:15:59.3070747+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.6245597+00:00"
   },
   {
     "ExternalId": {
@@ -228,10 +221,9 @@
       "owner": "nextlevelbuilder",
       "repo": "ui-ux-pro-max-skill",
       "language": "Python",
-      "stars": "415",
-      "topics": "ai-skills, antigravity, claude, claude-code, codex, command-line, copilot, cursor-ai, html5, kiro, landing-page, mobile-ui, qoder, react, tailwindcss, trae, ui-design, uikit, windsurf-ai"
+      "stars": "415"
     },
-    "FetchedAt": "2026-12-22T13:15:59.4691464+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.6415307+00:00"
   },
   {
     "ExternalId": {
@@ -247,7 +239,7 @@
       "language": "TypeScript",
       "stars": "310"
     },
-    "FetchedAt": "2026-12-22T13:15:59.6478457+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.6583865+00:00"
   },
   {
     "ExternalId": {
@@ -261,9 +253,8 @@
       "owner": "Jakubantalik",
       "repo": "transitions.dev",
       "language": "HTML",
-      "stars": "110",
-      "topics": "design, motion, motionskill, product, skill, ui-design, ux, ux-design"
+      "stars": "110"
     },
-    "FetchedAt": "2026-12-22T13:15:59.8280959+00:00"
+    "FetchedAt": "2026-12-22T22:40:20.6821111+00:00"
   }
 ]
