@@ -1,0 +1,226 @@
+[
+  {
+    "ExternalId": {
+      "Value": "github:NVIDIA/NOCA"
+    },
+    "Type": 0,
+    "Title": "NVIDIA/NOCA",
+    "Url": "https://github.com/NVIDIA/NOCA",
+    "Description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "Metadata": {
+      "owner": "NVIDIA",
+      "repo": "NOCA",
+      "language": "Python",
+      "stars": "2,518"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.3529374+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google/GNM"
+    },
+    "Type": 0,
+    "Title": "google/GNM",
+    "Url": "https://github.com/google/GNM",
+    "Description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "Metadata": {
+      "owner": "google",
+      "repo": "GNM",
+      "language": "Python",
+      "stars": "2,312"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.4063007+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:deepseek-ai/3FS"
+    },
+    "Type": 0,
+    "Title": "deepseek-ai/3FS",
+    "Url": "https://github.com/deepseek-ai/3FS",
+    "Description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "Metadata": {
+      "owner": "deepseek-ai",
+      "repo": "3FS",
+      "language": "C\u002B\u002B",
+      "stars": "568"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.4227995+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:kalil0321/reverse-api-engineer"
+    },
+    "Type": 0,
+    "Title": "kalil0321/reverse-api-engineer",
+    "Url": "https://github.com/kalil0321/reverse-api-engineer",
+    "Description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "Metadata": {
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "language": "Python",
+      "stars": "324"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.4395369+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google/skills"
+    },
+    "Type": 0,
+    "Title": "google/skills",
+    "Url": "https://github.com/google/skills",
+    "Description": "Agent Skills for Google products and technologies",
+    "Metadata": {
+      "owner": "google",
+      "repo": "skills",
+      "language": "Python",
+      "stars": "117"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.4554028+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:HKUDS/Vibe-Trading"
+    },
+    "Type": 0,
+    "Title": "HKUDS/Vibe-Trading",
+    "Url": "https://github.com/HKUDS/Vibe-Trading",
+    "Description": "\u0022Vibe-Trading: Your Personal Trading Agent\u0022",
+    "Metadata": {
+      "owner": "HKUDS",
+      "repo": "Vibe-Trading",
+      "language": "Python",
+      "stars": "838"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.4716096+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:NVIDIA/garak"
+    },
+    "Type": 0,
+    "Title": "NVIDIA/garak",
+    "Url": "https://github.com/NVIDIA/garak",
+    "Description": "the LLM vulnerability scanner",
+    "Metadata": {
+      "owner": "NVIDIA",
+      "repo": "garak",
+      "language": "Python",
+      "stars": "1,025"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.4875779+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google-research/harness2"
+    },
+    "Type": 0,
+    "Title": "google-research/harness2",
+    "Url": "https://github.com/google-research/harness2",
+    "Description": "",
+    "Metadata": {
+      "owner": "google-research",
+      "repo": "harness2",
+      "language": "Python",
+      "stars": "510"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.5031301+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:alibaba/open-code-review"
+    },
+    "Type": 0,
+    "Title": "alibaba/open-code-review",
+    "Url": "https://github.com/alibaba/open-code-review",
+    "Description": "Secure, fast, efficient, battle-tested at Alibaba\u0027s scale. Hybrid architecture code review tool: deterministic pipelines \u002B LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI \u0026amp; Anthropic compatible.",
+    "Metadata": {
+      "owner": "alibaba",
+      "repo": "open-code-review",
+      "language": "Go",
+      "stars": "63"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.5195225+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:openhackai/OpenHack"
+    },
+    "Type": 0,
+    "Title": "openhackai/OpenHack",
+    "Url": "https://github.com/openhackai/OpenHack",
+    "Description": "The #1 Open Source Pentest Harness",
+    "Metadata": {
+      "owner": "openhackai",
+      "repo": "OpenHack",
+      "language": "TypeScript",
+      "stars": "1,089"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.5354257+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:MengTo/Skills"
+    },
+    "Type": 0,
+    "Title": "MengTo/Skills",
+    "Url": "https://github.com/MengTo/Skills",
+    "Description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "Metadata": {
+      "owner": "MengTo",
+      "repo": "Skills",
+      "language": "HTML",
+      "stars": "920"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.5510672+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    "Type": 0,
+    "Title": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "Url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "Description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "Metadata": {
+      "owner": "nextlevelbuilder",
+      "repo": "ui-ux-pro-max-skill",
+      "language": "Python",
+      "stars": "432"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.5678362+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:earendil-works/pi"
+    },
+    "Type": 0,
+    "Title": "earendil-works/pi",
+    "Url": "https://github.com/earendil-works/pi",
+    "Description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "Metadata": {
+      "owner": "earendil-works",
+      "repo": "pi",
+      "language": "TypeScript",
+      "stars": "321"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.584047+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:Jakubantalik/transitions.dev"
+    },
+    "Type": 0,
+    "Title": "Jakubantalik/transitions.dev",
+    "Url": "https://github.com/Jakubantalik/transitions.dev",
+    "Description": "UI motion agent, a library of 43\u002B crafted transitions, a skill that fits your workflow.",
+    "Metadata": {
+      "owner": "Jakubantalik",
+      "repo": "transitions.dev",
+      "language": "HTML",
+      "stars": "127"
+    },
+    "FetchedAt": "2026-12-23T04:15:45.5998498+00:00"
+  }
+]
