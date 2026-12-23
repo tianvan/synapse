@@ -1,54 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "github:NVIDIA/NOCA"
-    },
-    "Type": 0,
-    "Title": "NVIDIA/NOCA",
-    "Url": "https://github.com/NVIDIA/NOCA",
-    "Description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-    "Metadata": {
-      "owner": "NVIDIA",
-      "repo": "NOCA",
-      "language": "Python",
-      "stars": "2,518"
-    },
-    "FetchedAt": "2026-12-23T04:15:45.3529374+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:google/GNM"
-    },
-    "Type": 0,
-    "Title": "google/GNM",
-    "Url": "https://github.com/google/GNM",
-    "Description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "Metadata": {
-      "owner": "google",
-      "repo": "GNM",
-      "language": "Python",
-      "stars": "2,312"
-    },
-    "FetchedAt": "2026-12-23T04:15:45.4063007+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:deepseek-ai/3FS"
-    },
-    "Type": 0,
-    "Title": "deepseek-ai/3FS",
-    "Url": "https://github.com/deepseek-ai/3FS",
-    "Description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "Metadata": {
-      "owner": "deepseek-ai",
-      "repo": "3FS",
-      "language": "C\u002B\u002B",
-      "stars": "568"
-    },
-    "FetchedAt": "2026-12-23T04:15:45.4227995+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:kalil0321/reverse-api-engineer"
     },
     "Type": 0,
@@ -65,6 +17,56 @@
   },
   {
     "ExternalId": {
+      "Value": "github:NVIDIA/NOCA"
+    },
+    "Type": 0,
+    "Title": "NVIDIA/NOCA",
+    "Url": "https://github.com/NVIDIA/NOCA",
+    "Description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "Metadata": {
+      "owner": "NVIDIA",
+      "repo": "NOCA",
+      "language": "Python",
+      "stars": "2,976"
+    },
+    "FetchedAt": "2026-12-23T12:56:03.6650018+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google/GNM"
+    },
+    "Type": 0,
+    "Title": "google/GNM",
+    "Url": "https://github.com/google/GNM",
+    "Description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "Metadata": {
+      "owner": "google",
+      "repo": "GNM",
+      "language": "Python",
+      "stars": "1,059",
+      "topics": "3dmm, digital-human, gnm, parametric-model"
+    },
+    "FetchedAt": "2026-12-23T12:56:04.0140631+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:deepseek-ai/3FS"
+    },
+    "Type": 0,
+    "Title": "deepseek-ai/3FS",
+    "Url": "https://github.com/deepseek-ai/3FS",
+    "Description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+    "Metadata": {
+      "owner": "deepseek-ai",
+      "repo": "3FS",
+      "language": "C\u002B\u002B",
+      "stars": "494",
+      "topics": "ai-infra, distributed-file-system, erasure-coding, kvcache, rdma"
+    },
+    "FetchedAt": "2026-12-23T12:56:04.2255147+00:00"
+  },
+  {
+    "ExternalId": {
       "Value": "github:google/skills"
     },
     "Type": 0,
@@ -75,9 +77,10 @@
       "owner": "google",
       "repo": "skills",
       "language": "Python",
-      "stars": "117"
+      "stars": "430",
+      "topics": "google, googlecloud, skills"
     },
-    "FetchedAt": "2026-12-23T04:15:45.4554028+00:00"
+    "FetchedAt": "2026-12-23T12:56:04.428134+00:00"
   },
   {
     "ExternalId": {
@@ -91,9 +94,10 @@
       "owner": "HKUDS",
       "repo": "Vibe-Trading",
       "language": "Python",
-      "stars": "838"
+      "stars": "744",
+      "topics": "ai-agent, algorithmic-trading, backtesting, fintech, llm, mcp, multi-agent, python, quantitative-finance, trading"
     },
-    "FetchedAt": "2026-12-23T04:15:45.4716096+00:00"
+    "FetchedAt": "2026-12-23T12:56:04.6370842+00:00"
   },
   {
     "ExternalId": {
@@ -107,9 +111,10 @@
       "owner": "NVIDIA",
       "repo": "garak",
       "language": "Python",
-      "stars": "1,025"
+      "stars": "508",
+      "topics": "ai, llm-evaluation, llm-security, security-scanners, vulnerability-assessment"
     },
-    "FetchedAt": "2026-12-23T04:15:45.4875779+00:00"
+    "FetchedAt": "2026-12-23T12:56:04.8321658+00:00"
   },
   {
     "ExternalId": {
@@ -123,9 +128,9 @@
       "owner": "google-research",
       "repo": "harness2",
       "language": "Python",
-      "stars": "510"
+      "stars": "839"
     },
-    "FetchedAt": "2026-12-23T04:15:45.5031301+00:00"
+    "FetchedAt": "2026-12-23T12:56:05.0738936+00:00"
   },
   {
     "ExternalId": {
@@ -134,14 +139,15 @@
     "Type": 0,
     "Title": "alibaba/open-code-review",
     "Url": "https://github.com/alibaba/open-code-review",
-    "Description": "Secure, fast, efficient, battle-tested at Alibaba\u0027s scale. Hybrid architecture code review tool: deterministic pipelines \u002B LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI \u0026amp; Anthropic compatible.",
+    "Description": "Secure, fast, efficient, battle-tested at Alibaba\u0027s scale. Hybrid architecture code review tool: deterministic pipelines \u002B LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI \u0026 Anthropic compatible.",
     "Metadata": {
       "owner": "alibaba",
       "repo": "open-code-review",
       "language": "Go",
-      "stars": "63"
+      "stars": "419",
+      "topics": "agent, agent-skills, code-review, code-review-assistant, harness, repository-level-context"
     },
-    "FetchedAt": "2026-12-23T04:15:45.5195225+00:00"
+    "FetchedAt": "2026-12-23T12:56:05.2790853+00:00"
   },
   {
     "ExternalId": {
@@ -155,9 +161,10 @@
       "owner": "openhackai",
       "repo": "OpenHack",
       "language": "TypeScript",
-      "stars": "1,089"
+      "stars": "821",
+      "topics": "agents, ai, cybersecurity, hacking, llm, pentest, sast, security"
     },
-    "FetchedAt": "2026-12-23T04:15:45.5354257+00:00"
+    "FetchedAt": "2026-12-23T12:56:05.485988+00:00"
   },
   {
     "ExternalId": {
@@ -171,9 +178,9 @@
       "owner": "MengTo",
       "repo": "Skills",
       "language": "HTML",
-      "stars": "920"
+      "stars": "571"
     },
-    "FetchedAt": "2026-12-23T04:15:45.5510672+00:00"
+    "FetchedAt": "2026-12-23T12:56:05.688008+00:00"
   },
   {
     "ExternalId": {
@@ -187,9 +194,10 @@
       "owner": "nextlevelbuilder",
       "repo": "ui-ux-pro-max-skill",
       "language": "Python",
-      "stars": "432"
+      "stars": "1,255",
+      "topics": "ai-skills, antigravity, claude, claude-code, codex, command-line, copilot, cursor-ai, html5, kiro, landing-page, mobile-ui, qoder, react, tailwindcss, trae, ui-design, uikit, windsurf-ai"
     },
-    "FetchedAt": "2026-12-23T04:15:45.5678362+00:00"
+    "FetchedAt": "2026-12-23T12:56:05.8781051+00:00"
   },
   {
     "ExternalId": {
@@ -203,9 +211,9 @@
       "owner": "earendil-works",
       "repo": "pi",
       "language": "TypeScript",
-      "stars": "321"
+      "stars": "534"
     },
-    "FetchedAt": "2026-12-23T04:15:45.584047+00:00"
+    "FetchedAt": "2026-12-23T12:56:06.0816335+00:00"
   },
   {
     "ExternalId": {
@@ -219,8 +227,9 @@
       "owner": "Jakubantalik",
       "repo": "transitions.dev",
       "language": "HTML",
-      "stars": "127"
+      "stars": "495",
+      "topics": "design, motion, motionskill, product, skill, ui-design, ux, ux-design"
     },
-    "FetchedAt": "2026-12-23T04:15:45.5998498+00:00"
+    "FetchedAt": "2026-12-23T12:56:06.3286342+00:00"
   }
 ]
