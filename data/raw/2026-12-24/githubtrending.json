@@ -1,0 +1,287 @@
+[
+  {
+    "ExternalId": {
+      "Value": "github:mlflow/mlflow"
+    },
+    "Type": 0,
+    "Title": "mlflow/mlflow",
+    "Url": "https://github.com/mlflow/mlflow",
+    "Description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "Metadata": {
+      "owner": "mlflow",
+      "repo": "mlflow",
+      "language": "Python",
+      "stars": "14",
+      "topics": "agentops, agents, ai, ai-governance, apache-spark, evaluation, langchain, llm-evaluation, llm-observability, llmops, machine-learning, mlflow, mlops, model-management, observability, open-source, openai, prompt-engineering, self-hosted, tracing"
+    },
+    "FetchedAt": "2026-12-24T04:21:59.9141552+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:apache/kafka"
+    },
+    "Type": 0,
+    "Title": "apache/kafka",
+    "Url": "https://github.com/apache/kafka",
+    "Description": "Apache Kafka - A distributed event streaming platform",
+    "Metadata": {
+      "owner": "apache",
+      "repo": "kafka",
+      "language": "Java",
+      "stars": "17",
+      "topics": "java, kafka, scala, streaming"
+    },
+    "FetchedAt": "2026-12-24T04:22:00.1459473+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:solidjs/solid"
+    },
+    "Type": 0,
+    "Title": "solidjs/solid",
+    "Url": "https://github.com/solidjs/solid",
+    "Description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+    "Metadata": {
+      "owner": "solidjs",
+      "repo": "solid",
+      "language": "TypeScript",
+      "topics": "declarative, fine-grained, javascript, jsx, performance, proxies, reactive, solid"
+    },
+    "FetchedAt": "2026-12-24T04:22:00.2901624+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:golang/go"
+    },
+    "Type": 0,
+    "Title": "golang/go",
+    "Url": "https://github.com/golang/go",
+    "Description": "The Go programming language",
+    "Metadata": {
+      "owner": "golang",
+      "repo": "go",
+      "language": "Go",
+      "stars": "45",
+      "topics": "go, golang, language, programming-language"
+    },
+    "FetchedAt": "2026-12-24T04:22:00.4425084+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:dmlc/xgboost"
+    },
+    "Type": 0,
+    "Title": "dmlc/xgboost",
+    "Url": "https://github.com/dmlc/xgboost",
+    "Description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+    "Metadata": {
+      "owner": "dmlc",
+      "repo": "xgboost",
+      "language": "C\u002B\u002B",
+      "stars": "5",
+      "topics": "distributed-systems, gbdt, gbm, gbrt, machine-learning, xgboost"
+    },
+    "FetchedAt": "2026-12-24T04:22:00.611935+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:n8n-io/n8n"
+    },
+    "Type": 0,
+    "Title": "n8n-io/n8n",
+    "Url": "https://github.com/n8n-io/n8n",
+    "Description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400\u002B integrations.",
+    "Metadata": {
+      "owner": "n8n-io",
+      "repo": "n8n",
+      "language": "TypeScript",
+      "stars": "139",
+      "topics": "ai, apis, automation, cli, data-flow, development, integration-framework, integrations, ipaas, low-code, low-code-platform, mcp, mcp-client, mcp-server, n8n, no-code, self-hosted, typescript, workflow, workflow-automation"
+    },
+    "FetchedAt": "2026-12-24T04:22:00.7693127+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:electron/electron"
+    },
+    "Type": 0,
+    "Title": "electron/electron",
+    "Url": "https://github.com/electron/electron",
+    "Description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+    "Metadata": {
+      "owner": "electron",
+      "repo": "electron",
+      "language": "C\u002B\u002B",
+      "stars": "17",
+      "topics": "c-plus-plus, chrome, css, electron, html, javascript, nodejs, v8, works-with-codespaces"
+    },
+    "FetchedAt": "2026-12-24T04:22:00.9671711+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:ruvnet/RuView"
+    },
+    "Type": 0,
+    "Title": "ruvnet/RuView",
+    "Url": "https://github.com/ruvnet/RuView",
+    "Description": "\u03C0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection \u2014 all without a single pixel of video.",
+    "Metadata": {
+      "owner": "ruvnet",
+      "repo": "RuView",
+      "language": "Rust",
+      "stars": "649",
+      "topics": "claude, claude-code, esp32, firmware, home-assistant, home-automation, iot, mcp, monitoring, networking, pose-estimation, react, rf, self-learning, spatial-intelligence, typescript, webassembly, wifi, wifi-security"
+    },
+    "FetchedAt": "2026-12-24T04:22:01.126911+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:gohugoio/hugo"
+    },
+    "Type": 0,
+    "Title": "gohugoio/hugo",
+    "Url": "https://github.com/gohugoio/hugo",
+    "Description": "The world\u2019s fastest framework for building websites.",
+    "Metadata": {
+      "owner": "gohugoio",
+      "repo": "hugo",
+      "language": "Go",
+      "stars": "14",
+      "topics": "blog-engine, cms, content-management-system, documentation-tool, go, hugo, static-site-generator"
+    },
+    "FetchedAt": "2026-12-24T04:22:01.2801844+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    "Type": 0,
+    "Title": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "Url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "Description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "Metadata": {
+      "owner": "nextlevelbuilder",
+      "repo": "ui-ux-pro-max-skill",
+      "language": "Python",
+      "stars": "1,249",
+      "topics": "ai-skills, antigravity, claude, claude-code, codex, command-line, copilot, cursor-ai, html5, kiro, landing-page, mobile-ui, qoder, react, tailwindcss, trae, ui-design, uikit, windsurf-ai"
+    },
+    "FetchedAt": "2026-12-24T04:22:01.4197951+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:mongodb/mongo"
+    },
+    "Type": 0,
+    "Title": "mongodb/mongo",
+    "Url": "https://github.com/mongodb/mongo",
+    "Description": "The MongoDB Database",
+    "Metadata": {
+      "owner": "mongodb",
+      "repo": "mongo",
+      "language": "C\u002B\u002B",
+      "stars": "7",
+      "topics": "c-plus-plus, database, mongodb, nosql"
+    },
+    "FetchedAt": "2026-12-24T04:22:01.57934+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:kalil0321/reverse-api-engineer"
+    },
+    "Type": 0,
+    "Title": "kalil0321/reverse-api-engineer",
+    "Url": "https://github.com/kalil0321/reverse-api-engineer",
+    "Description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "Metadata": {
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "language": "Python",
+      "stars": "851"
+    },
+    "FetchedAt": "2026-12-24T04:22:01.7286919+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:NVIDIA/NOCA"
+    },
+    "Type": 0,
+    "Title": "NVIDIA/NOCA",
+    "Url": "https://github.com/NVIDIA/NOCA",
+    "Description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "Metadata": {
+      "owner": "NVIDIA",
+      "repo": "NOCA",
+      "language": "Python",
+      "stars": "2,957"
+    },
+    "FetchedAt": "2026-12-24T04:22:01.8787418+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:earendil-works/pi"
+    },
+    "Type": 0,
+    "Title": "earendil-works/pi",
+    "Url": "https://github.com/earendil-works/pi",
+    "Description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "Metadata": {
+      "owner": "earendil-works",
+      "repo": "pi",
+      "language": "TypeScript",
+      "stars": "526"
+    },
+    "FetchedAt": "2026-12-24T04:22:02.02545+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:appwrite/appwrite"
+    },
+    "Type": 0,
+    "Title": "appwrite/appwrite",
+    "Url": "https://github.com/appwrite/appwrite",
+    "Description": "The open-source cloud for agents \u0026 devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+    "Metadata": {
+      "owner": "appwrite",
+      "repo": "appwrite",
+      "language": "TypeScript",
+      "stars": "34",
+      "topics": "android, appwrite, backend, backend-as-a-service, docker, firebase, firewall, flutter, hosting, ios, javascript, nextjs, react, react-native, reactnative, self-hosted, selfhosted, supabase, swift, web"
+    },
+    "FetchedAt": "2026-12-24T04:22:02.1903372+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:alibaba/open-code-review"
+    },
+    "Type": 0,
+    "Title": "alibaba/open-code-review",
+    "Url": "https://github.com/alibaba/open-code-review",
+    "Description": "Secure, fast, efficient, battle-tested at Alibaba\u0027s scale. Hybrid architecture code review tool: deterministic pipelines \u002B LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI \u0026 Anthropic compatible.",
+    "Metadata": {
+      "owner": "alibaba",
+      "repo": "open-code-review",
+      "language": "Go",
+      "stars": "414",
+      "topics": "agent, agent-skills, code-review, code-review-assistant, harness, repository-level-context"
+    },
+    "FetchedAt": "2026-12-24T04:22:02.3338896+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:evanw/esbuild"
+    },
+    "Type": 0,
+    "Title": "evanw/esbuild",
+    "Url": "https://github.com/evanw/esbuild",
+    "Description": "An extremely fast bundler for the web",
+    "Metadata": {
+      "owner": "evanw",
+      "repo": "esbuild",
+      "language": "Go",
+      "stars": "4",
+      "topics": "bundler, commonjs, compiler, css, esm, javascript, jsx, minifier, react, tsx, typescript"
+    },
+    "FetchedAt": "2026-12-24T04:22:02.4743847+00:00"
+  }
+]
