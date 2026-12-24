@@ -1,96 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "hn:51032133"
-    },
-    "Type": 1,
-    "Title": "A sonnet for another machine",
-    "Url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-    "Description": "A sonnet for another machine",
-    "Metadata": {
-      "score": "148",
-      "author": "frabjoused",
-      "commentCount": "135"
-    },
-    "FetchedAt": "2026-12-24T04:22:03.0466729+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50999769"
-    },
-    "Type": 1,
-    "Title": "We are entering the software singularity",
-    "Url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-    "Description": "We are entering the software singularity",
-    "Metadata": {
-      "score": "503",
-      "author": "carnevalem",
-      "commentCount": "775"
-    },
-    "FetchedAt": "2026-12-24T04:22:03.0806101+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51025885"
-    },
-    "Type": 1,
-    "Title": "Shellvetica",
-    "Url": "https://eieio.games/shellvetica/",
-    "Description": "Shellvetica",
-    "Metadata": {
-      "score": "980",
-      "author": "samwho",
-      "commentCount": "138"
-    },
-    "FetchedAt": "2026-12-24T04:22:03.1137756+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51010247"
-    },
-    "Type": 1,
-    "Title": "The PalmPilot was a software wonderland\u2013no app store required",
-    "Url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-    "Description": "The PalmPilot was a software wonderland\u2013no app store required",
-    "Metadata": {
-      "score": "42",
-      "author": "rbanffy",
-      "commentCount": "25"
-    },
-    "FetchedAt": "2026-12-24T04:22:03.1470754+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51030873"
-    },
-    "Type": 1,
-    "Title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-    "Url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-    "Description": "Opus 5.6 passes Opus 5.5 as most condescending model",
-    "Metadata": {
-      "score": "310",
-      "author": "seizethecheese",
-      "commentCount": "179"
-    },
-    "FetchedAt": "2026-12-24T04:22:03.1802095+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51030851"
-    },
-    "Type": 1,
-    "Title": "Neon vs. Opus: we measured what benchmarks can\u0027t tell you",
-    "Url": "https://devin.ai/blog/neon-vs-opus",
-    "Description": "Neon vs. Opus: we measured what benchmarks can\u0027t tell you",
-    "Metadata": {
-      "score": "165",
-      "author": "gmays",
-      "commentCount": "57"
-    },
-    "FetchedAt": "2026-12-24T04:22:03.2133925+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:51030446"
     },
     "Type": 1,
@@ -103,111 +13,6 @@
       "commentCount": "88"
     },
     "FetchedAt": "2026-12-24T04:22:03.2471993+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51026332"
-    },
-    "Type": 1,
-    "Title": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "Url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-    "Description": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "Metadata": {
-      "score": "374",
-      "author": "hubraumhugo",
-      "commentCount": "176"
-    },
-    "FetchedAt": "2026-12-24T04:22:03.2808982+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51029028"
-    },
-    "Type": 1,
-    "Title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-    "Url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-    "Description": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-    "Metadata": {
-      "score": "151",
-      "author": "pavel_lishin",
-      "commentCount": "86"
-    },
-    "FetchedAt": "2026-12-24T04:22:03.3148291+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51028780"
-    },
-    "Type": 1,
-    "Title": "Paged Out Issue #10 [pdf]",
-    "Url": "https://pagedout.institute/download/PagedOut_010.pdf",
-    "Description": "Paged Out Issue #10 [pdf]",
-    "Metadata": {
-      "score": "171",
-      "author": "todsacerdoti",
-      "commentCount": "13"
-    },
-    "FetchedAt": "2026-12-24T04:22:03.3487164+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51031812"
-    },
-    "Type": 1,
-    "Title": "Warn HN: Vultr server down for 3 days, support unreachable",
-    "Url": "https://news.ycombinator.com/item?id=51031812",
-    "Description": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.\u003Cp\u003EWe\u0026#x27;ve opened numerous support tickets and received zero response or explanation. The instance is still being billed.\u003Cp\u003EThe error is entirely on the Vultr side, we haven\u0026#x27;t changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can\u0026#x27;t be accessed.\u003Cp\u003EI suspect it\u0026#x27;s related to Singapore region maintenance they did a f",
-    "Metadata": {
-      "score": "55",
-      "author": "nojs",
-      "commentCount": "18"
-    },
-    "FetchedAt": "2026-12-24T04:22:03.3827293+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51028154"
-    },
-    "Type": 1,
-    "Title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-    "Url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-    "Description": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-    "Metadata": {
-      "score": "150",
-      "author": "hasheddan",
-      "commentCount": "38"
-    },
-    "FetchedAt": "2026-12-24T04:22:03.4157109+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51025260"
-    },
-    "Type": 1,
-    "Title": "Beating optimized CUDA with ordinary Rust",
-    "Url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-    "Description": "Beating optimized CUDA with ordinary Rust",
-    "Metadata": {
-      "score": "321",
-      "author": "solaarphunk",
-      "commentCount": "130"
-    },
-    "FetchedAt": "2026-12-24T04:22:03.4495212+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51028871"
-    },
-    "Type": 1,
-    "Title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-    "Url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-    "Description": "Exercise does not cause atrial fibrillation in men, new research suggests",
-    "Metadata": {
-      "score": "89",
-      "author": "PaulHoule",
-      "commentCount": "35"
-    },
-    "FetchedAt": "2026-12-24T04:22:03.4829535+00:00"
   },
   {
     "ExternalId": {
@@ -448,5 +253,455 @@
       "commentCount": "172"
     },
     "FetchedAt": "2026-12-24T04:22:04.0201613+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51036197"
+    },
+    "Type": 1,
+    "Title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+    "Url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+    "Description": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+    "Metadata": {
+      "score": "222",
+      "author": "Vinnl",
+      "commentCount": "60"
+    },
+    "FetchedAt": "2026-12-24T13:00:43.0604201+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51036267"
+    },
+    "Type": 1,
+    "Title": "Meta Glasses Banned in the Netherlands",
+    "Url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+    "Description": "Meta Glasses Banned in the Netherlands",
+    "Metadata": {
+      "score": "156",
+      "author": "dkams",
+      "commentCount": "19"
+    },
+    "FetchedAt": "2026-12-24T13:00:43.2030865+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51036170"
+    },
+    "Type": 1,
+    "Title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "Url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "Description": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "Metadata": {
+      "score": "207",
+      "author": "theanonymousone",
+      "commentCount": "143"
+    },
+    "FetchedAt": "2026-12-24T13:00:43.3198584+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51033885"
+    },
+    "Type": 1,
+    "Title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "Url": "https://www.fermionresearch.com/research/neutrino-2/",
+    "Description": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "Metadata": {
+      "score": "453",
+      "author": "thrtythreeforty",
+      "commentCount": "208"
+    },
+    "FetchedAt": "2026-12-24T13:00:43.3938419+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51035998"
+    },
+    "Type": 1,
+    "Title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+    "Url": "https://mackgrenfell.com/berlin-wall",
+    "Description": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+    "Metadata": {
+      "score": "44",
+      "author": "mektrik",
+      "commentCount": "27"
+    },
+    "FetchedAt": "2026-12-24T13:00:43.4533333+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51034783"
+    },
+    "Type": 1,
+    "Title": "Samsung moves SmartThings API access behind paywall",
+    "Url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+    "Description": "Samsung moves SmartThings API access behind paywall",
+    "Metadata": {
+      "score": "110",
+      "author": "mnkypete",
+      "commentCount": "34"
+    },
+    "FetchedAt": "2026-12-24T13:00:43.5096186+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51035653"
+    },
+    "Type": 1,
+    "Title": "New technology can diagnose four deadly diseases in an hour with little blood",
+    "Url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+    "Description": "New technology can diagnose four deadly diseases in an hour with little blood",
+    "Metadata": {
+      "score": "54",
+      "author": "giuliomagnifico",
+      "commentCount": "33"
+    },
+    "FetchedAt": "2026-12-24T13:00:43.5803502+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51025885"
+    },
+    "Type": 1,
+    "Title": "Shellvetica",
+    "Url": "https://eieio.games/shellvetica/",
+    "Description": "Shellvetica",
+    "Metadata": {
+      "score": "1184",
+      "author": "samwho",
+      "commentCount": "156"
+    },
+    "FetchedAt": "2026-12-24T13:00:43.6848967+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51036098"
+    },
+    "Type": 1,
+    "Title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "Url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "Description": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "Metadata": {
+      "score": "108",
+      "author": "jacquesm",
+      "commentCount": "61"
+    },
+    "FetchedAt": "2026-12-24T13:00:43.7321742+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50999769"
+    },
+    "Type": 1,
+    "Title": "We are entering the software singularity",
+    "Url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "Description": "We are entering the software singularity",
+    "Metadata": {
+      "score": "769",
+      "author": "carnevalem",
+      "commentCount": "1111"
+    },
+    "FetchedAt": "2026-12-24T13:00:43.7988968+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51010247"
+    },
+    "Type": 1,
+    "Title": "The PalmPilot was a software wonderland\u2013no app store required",
+    "Url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+    "Description": "The PalmPilot was a software wonderland\u2013no app store required",
+    "Metadata": {
+      "score": "192",
+      "author": "rbanffy",
+      "commentCount": "135"
+    },
+    "FetchedAt": "2026-12-24T13:00:43.8571821+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51030851"
+    },
+    "Type": 1,
+    "Title": "Neon vs. Opus: we measured what benchmarks can\u0027t tell you",
+    "Url": "https://devin.ai/blog/neon-vs-opus",
+    "Description": "Neon vs. Opus: we measured what benchmarks can\u0027t tell you",
+    "Metadata": {
+      "score": "401",
+      "author": "gmays",
+      "commentCount": "141"
+    },
+    "FetchedAt": "2026-12-24T13:00:43.9127082+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51011477"
+    },
+    "Type": 1,
+    "Title": "New Inkling Interaction Model",
+    "Url": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "Description": "New Inkling Interaction Model",
+    "Metadata": {
+      "score": "115",
+      "author": "maxall4",
+      "commentCount": "20"
+    },
+    "FetchedAt": "2026-12-24T13:00:43.9601413+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51014394"
+    },
+    "Type": 1,
+    "Title": "Ugly (But Fast) Dot Product",
+    "Url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+    "Description": "Ugly (But Fast) Dot Product",
+    "Metadata": {
+      "score": "76",
+      "author": "goshtasb",
+      "commentCount": "18"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.0069528+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51034426"
+    },
+    "Type": 1,
+    "Title": "Derek Lowe: A Clinical Trial Nightmare",
+    "Url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+    "Description": "Derek Lowe: A Clinical Trial Nightmare",
+    "Metadata": {
+      "score": "66",
+      "author": "400thecat",
+      "commentCount": "15"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.0567934+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51026332"
+    },
+    "Type": 1,
+    "Title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "Url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "Description": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "Metadata": {
+      "score": "456",
+      "author": "hubraumhugo",
+      "commentCount": "212"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.1038981+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51030873"
+    },
+    "Type": 1,
+    "Title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "Url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "Description": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "Metadata": {
+      "score": "533",
+      "author": "seizethecheese",
+      "commentCount": "257"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.151387+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51034329"
+    },
+    "Type": 1,
+    "Title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+    "Url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+    "Description": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+    "Metadata": {
+      "score": "1",
+      "author": "bluepnume",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.1991391+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51022204"
+    },
+    "Type": 1,
+    "Title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+    "Url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "Description": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+    "Metadata": {
+      "score": "61",
+      "author": "ColinWright",
+      "commentCount": "37"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.2450557+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51036136"
+    },
+    "Type": 1,
+    "Title": "Sale of Meta glasses banned in the Netherlands",
+    "Url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+    "Description": "Sale of Meta glasses banned in the Netherlands",
+    "Metadata": {
+      "score": "14",
+      "author": "jeroenhd",
+      "commentCount": "6"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.2931138+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51016384"
+    },
+    "Type": 1,
+    "Title": "ChromaType: Syntax Highlighting Baked into the Font",
+    "Url": "https://paulirish.github.io/chromatype/",
+    "Description": "ChromaType: Syntax Highlighting Baked into the Font",
+    "Metadata": {
+      "score": "80",
+      "author": "paulirish",
+      "commentCount": "7"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.3415342+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51025260"
+    },
+    "Type": 1,
+    "Title": "Beating optimized CUDA with ordinary Rust",
+    "Url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "Description": "Beating optimized CUDA with ordinary Rust",
+    "Metadata": {
+      "score": "381",
+      "author": "solaarphunk",
+      "commentCount": "144"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.3885533+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51029028"
+    },
+    "Type": 1,
+    "Title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+    "Url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+    "Description": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+    "Metadata": {
+      "score": "232",
+      "author": "pavel_lishin",
+      "commentCount": "125"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.4507522+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51031812"
+    },
+    "Type": 1,
+    "Title": "Warn HN: Vultr server down for 3 days, support unreachable",
+    "Url": "https://news.ycombinator.com/item?id=51031812",
+    "Description": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.\u003Cp\u003EWe\u0026#x27;ve opened numerous support tickets and received zero response or explanation. The instance is still being billed.\u003Cp\u003EThe error is entirely on the Vultr side, we haven\u0026#x27;t changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can\u0026#x27;t be accessed.\u003Cp\u003EI suspect it\u0026#x27;s related to Singapore region maintenance they did a f",
+    "Metadata": {
+      "score": "186",
+      "author": "nojs",
+      "commentCount": "85"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.4972555+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51028780"
+    },
+    "Type": 1,
+    "Title": "Paged Out Issue #10 [pdf]",
+    "Url": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "Description": "Paged Out Issue #10 [pdf]",
+    "Metadata": {
+      "score": "265",
+      "author": "todsacerdoti",
+      "commentCount": "27"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.543664+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51032133"
+    },
+    "Type": 1,
+    "Title": "A sonnet for another machine",
+    "Url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "Description": "A sonnet for another machine",
+    "Metadata": {
+      "score": "405",
+      "author": "frabjoused",
+      "commentCount": "399"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.5910287+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51028154"
+    },
+    "Type": 1,
+    "Title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "Url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+    "Description": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "Metadata": {
+      "score": "199",
+      "author": "hasheddan",
+      "commentCount": "49"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.6385049+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51009467"
+    },
+    "Type": 1,
+    "Title": "Beyond the camera bump \u2013 An interview with MetaOptics",
+    "Url": "https://www.metaoptics.sg/news/beyond-the-camera-bump-an-interview-with-metaoptics",
+    "Description": "Beyond the camera bump \u2013 An interview with MetaOptics",
+    "Metadata": {
+      "score": "14",
+      "author": "ksec",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.6928507+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51028871"
+    },
+    "Type": 1,
+    "Title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+    "Url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+    "Description": "Exercise does not cause atrial fibrillation in men, new research suggests",
+    "Metadata": {
+      "score": "143",
+      "author": "PaulHoule",
+      "commentCount": "51"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.7395132+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51018338"
+    },
+    "Type": 1,
+    "Title": "Phantom of Heilbronn",
+    "Url": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
+    "Description": "Phantom of Heilbronn",
+    "Metadata": {
+      "score": "33",
+      "author": "gradus_ad",
+      "commentCount": "7"
+    },
+    "FetchedAt": "2026-12-24T13:00:44.7872991+00:00"
   }
 ]
