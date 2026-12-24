@@ -217,7 +217,7 @@
       "stars": "1,267",
       "topics": "ai-skills, antigravity, claude, claude-code, codex, command-line, copilot, cursor-ai, html5, kiro, landing-page, mobile-ui, qoder, react, tailwindcss, trae, ui-design, uikit, windsurf-ai"
     },
-    "FetchedAt": "2026-12-24T13:00:40.1769046+00:00"
+    "FetchedAt": "2026-12-24T22:23:14.6969397+00:00"
   },
   {
     "ExternalId": {
@@ -233,7 +233,7 @@
       "language": "JavaScript",
       "stars": "550"
     },
-    "FetchedAt": "2026-12-24T13:00:40.413777+00:00"
+    "FetchedAt": "2026-12-24T22:23:14.8969793+00:00"
   },
   {
     "ExternalId": {
@@ -250,7 +250,7 @@
       "stars": "265",
       "topics": "google, googlecloud, skills"
     },
-    "FetchedAt": "2026-12-24T13:00:40.6568347+00:00"
+    "FetchedAt": "2026-12-24T22:23:15.0408238+00:00"
   },
   {
     "ExternalId": {
@@ -266,7 +266,7 @@
       "language": "Python",
       "stars": "1,654"
     },
-    "FetchedAt": "2026-12-24T13:00:40.8646301+00:00"
+    "FetchedAt": "2026-12-24T22:23:15.2089267+00:00"
   },
   {
     "ExternalId": {
@@ -282,7 +282,7 @@
       "language": "TypeScript",
       "stars": "424"
     },
-    "FetchedAt": "2026-12-24T13:00:41.0740416+00:00"
+    "FetchedAt": "2026-12-24T22:23:15.3679344+00:00"
   },
   {
     "ExternalId": {
@@ -296,10 +296,10 @@
       "owner": "stablyai",
       "repo": "orca",
       "language": "TypeScript",
-      "stars": "3,007",
+      "stars": "3,015",
       "topics": "ade, agent-ide, ai-agents, automation, bot, claude-code, codex, ghostty, grok-bot, hermes-agent, mobile-app, openclaw, opencode, orchestration, pi, runtime, swarm, terminal, worktrees, yc-backed"
     },
-    "FetchedAt": "2026-12-24T13:00:41.2763657+00:00"
+    "FetchedAt": "2026-12-24T22:23:15.526124+00:00"
   },
   {
     "ExternalId": {
@@ -313,9 +313,9 @@
       "owner": "kalil0321",
       "repo": "reverse-api-engineer",
       "language": "Python",
-      "stars": "851"
+      "stars": "1,391"
     },
-    "FetchedAt": "2026-12-24T13:00:41.4969263+00:00"
+    "FetchedAt": "2026-12-24T22:23:15.6733488+00:00"
   },
   {
     "ExternalId": {
@@ -332,7 +332,7 @@
       "stars": "440",
       "topics": "agent, agent-skills, code-review, code-review-assistant, harness, repository-level-context"
     },
-    "FetchedAt": "2026-12-24T13:00:41.6912955+00:00"
+    "FetchedAt": "2026-12-24T22:23:15.807931+00:00"
   },
   {
     "ExternalId": {
@@ -349,7 +349,7 @@
       "stars": "417",
       "topics": "agent-skills"
     },
-    "FetchedAt": "2026-12-24T13:00:41.9036702+00:00"
+    "FetchedAt": "2026-12-24T22:23:15.9506709+00:00"
   },
   {
     "ExternalId": {
@@ -366,7 +366,7 @@
       "stars": "1,050",
       "topics": "agent-orchestration, agents, ai, chatgpt, claude, claude-code, code, vibe-coding"
     },
-    "FetchedAt": "2026-12-24T13:00:42.1202524+00:00"
+    "FetchedAt": "2026-12-24T22:23:16.1308893+00:00"
   },
   {
     "ExternalId": {
@@ -382,7 +382,24 @@
       "language": "TypeScript",
       "stars": "429"
     },
-    "FetchedAt": "2026-12-24T13:00:42.3266877+00:00"
+    "FetchedAt": "2026-12-24T22:23:16.2782448+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:Thysrael/Horizon"
+    },
+    "Type": 0,
+    "Title": "Thysrael/Horizon",
+    "Url": "https://github.com/Thysrael/Horizon",
+    "Description": "\uD83D\uDCE1 Your own AI-powered news radar. Generates daily briefings in English \u0026 Chinese. | \u7528 AI \u6784\u5EFA\u4F60\u4E13\u5C5E\u7684\u65B0\u95FB\u96F7\u8FBE",
+    "Metadata": {
+      "owner": "Thysrael",
+      "repo": "Horizon",
+      "language": "Python",
+      "stars": "360",
+      "topics": "aggregator, feishu-bot, llm, mcp, news, openclaw, personal-assistant, python, webhook"
+    },
+    "FetchedAt": "2026-12-24T22:23:16.4303544+00:00"
   },
   {
     "ExternalId": {
@@ -398,6 +415,6 @@
       "language": "Python",
       "stars": "37"
     },
-    "FetchedAt": "2026-12-24T13:00:42.5298974+00:00"
+    "FetchedAt": "2026-12-24T22:23:16.6049958+00:00"
   }
 ]
