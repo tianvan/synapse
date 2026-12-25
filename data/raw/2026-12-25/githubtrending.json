@@ -1,0 +1,217 @@
+[
+  {
+    "ExternalId": {
+      "Value": "github:nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    "Type": 0,
+    "Title": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "Url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "Description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "Metadata": {
+      "owner": "nextlevelbuilder",
+      "repo": "ui-ux-pro-max-skill",
+      "language": "Python",
+      "stars": "1,251",
+      "topics": "ai-skills, antigravity, claude, claude-code, codex, command-line, copilot, cursor-ai, html5, kiro, landing-page, mobile-ui, qoder, react, tailwindcss, trae, ui-design, uikit, windsurf-ai"
+    },
+    "FetchedAt": "2026-12-25T04:01:05.7958661+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google-gemini/demolab"
+    },
+    "Type": 0,
+    "Title": "google-gemini/demolab",
+    "Url": "https://github.com/google-gemini/demolab",
+    "Description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "Metadata": {
+      "owner": "google-gemini",
+      "repo": "demolab",
+      "language": "JavaScript",
+      "stars": "560"
+    },
+    "FetchedAt": "2026-12-25T04:01:06.1805492+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google/skills"
+    },
+    "Type": 0,
+    "Title": "google/skills",
+    "Url": "https://github.com/google/skills",
+    "Description": "Agent Skills for Google products and technologies",
+    "Metadata": {
+      "owner": "google",
+      "repo": "skills",
+      "language": "Python",
+      "stars": "267",
+      "topics": "google, googlecloud, skills"
+    },
+    "FetchedAt": "2026-12-25T04:01:06.3863322+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:NVIDIA/NOCA"
+    },
+    "Type": 0,
+    "Title": "NVIDIA/NOCA",
+    "Url": "https://github.com/NVIDIA/NOCA",
+    "Description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "Metadata": {
+      "owner": "NVIDIA",
+      "repo": "NOCA",
+      "language": "Python",
+      "stars": "1,669"
+    },
+    "FetchedAt": "2026-12-25T04:01:06.6265843+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:earendil-works/pi"
+    },
+    "Type": 0,
+    "Title": "earendil-works/pi",
+    "Url": "https://github.com/earendil-works/pi",
+    "Description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "Metadata": {
+      "owner": "earendil-works",
+      "repo": "pi",
+      "language": "TypeScript",
+      "stars": "422"
+    },
+    "FetchedAt": "2026-12-25T04:01:06.8678958+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:stablyai/orca"
+    },
+    "Type": 0,
+    "Title": "stablyai/orca",
+    "Url": "https://github.com/stablyai/orca",
+    "Description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "Metadata": {
+      "owner": "stablyai",
+      "repo": "orca",
+      "language": "TypeScript",
+      "stars": "3,035",
+      "topics": "ade, agent-ide, ai-agents, automation, bot, claude-code, codex, ghostty, grok-bot, hermes-agent, mobile-app, openclaw, opencode, orchestration, pi, runtime, swarm, terminal, worktrees, yc-backed"
+    },
+    "FetchedAt": "2026-12-25T04:01:07.0988803+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:kalil0321/reverse-api-engineer"
+    },
+    "Type": 0,
+    "Title": "kalil0321/reverse-api-engineer",
+    "Url": "https://github.com/kalil0321/reverse-api-engineer",
+    "Description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "Metadata": {
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "language": "Python",
+      "stars": "986"
+    },
+    "FetchedAt": "2026-12-25T04:01:07.3229832+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:alibaba/open-code-review"
+    },
+    "Type": 0,
+    "Title": "alibaba/open-code-review",
+    "Url": "https://github.com/alibaba/open-code-review",
+    "Description": "Secure, fast, efficient, battle-tested at Alibaba\u0027s scale. Hybrid architecture code review tool: deterministic pipelines \u002B LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI \u0026 Anthropic compatible.",
+    "Metadata": {
+      "owner": "alibaba",
+      "repo": "open-code-review",
+      "language": "Go",
+      "stars": "444",
+      "topics": "agent, agent-skills, code-review, code-review-assistant, harness, repository-level-context"
+    },
+    "FetchedAt": "2026-12-25T04:01:07.5212122+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:anthropics/skills"
+    },
+    "Type": 0,
+    "Title": "anthropics/skills",
+    "Url": "https://github.com/anthropics/skills",
+    "Description": "Public repository for Agent Skills",
+    "Metadata": {
+      "owner": "anthropics",
+      "repo": "skills",
+      "language": "Python",
+      "stars": "414",
+      "topics": "agent-skills"
+    },
+    "FetchedAt": "2026-12-25T04:01:07.7495278+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:pingdotgg/t3code"
+    },
+    "Type": 0,
+    "Title": "pingdotgg/t3code",
+    "Url": "https://github.com/pingdotgg/t3code",
+    "Description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "Metadata": {
+      "owner": "pingdotgg",
+      "repo": "t3code",
+      "language": "TypeScript",
+      "stars": "1,051",
+      "topics": "agent-orchestration, agents, ai, chatgpt, claude, claude-code, code, vibe-coding"
+    },
+    "FetchedAt": "2026-12-25T04:01:07.9476957+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:anthropics/sandbox-runtime"
+    },
+    "Type": 0,
+    "Title": "anthropics/sandbox-runtime",
+    "Url": "https://github.com/anthropics/sandbox-runtime",
+    "Description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+    "Metadata": {
+      "owner": "anthropics",
+      "repo": "sandbox-runtime",
+      "language": "TypeScript",
+      "stars": "435"
+    },
+    "FetchedAt": "2026-12-25T04:01:08.1526198+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:Thysrael/Horizon"
+    },
+    "Type": 0,
+    "Title": "Thysrael/Horizon",
+    "Url": "https://github.com/Thysrael/Horizon",
+    "Description": "\uD83D\uDCE1 Your own AI-powered news radar. Generates daily briefings in English \u0026 Chinese. | \u7528 AI \u6784\u5EFA\u4F60\u4E13\u5C5E\u7684\u65B0\u95FB\u96F7\u8FBE",
+    "Metadata": {
+      "owner": "Thysrael",
+      "repo": "Horizon",
+      "language": "Python",
+      "stars": "361",
+      "topics": "aggregator, feishu-bot, llm, mcp, news, openclaw, personal-assistant, python, webhook"
+    },
+    "FetchedAt": "2026-12-25T04:01:08.3565381+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:x119/OpenIHU"
+    },
+    "Type": 0,
+    "Title": "x119/OpenIHU",
+    "Url": "https://github.com/x119/OpenIHU",
+    "Description": "Take control of your Volvo. ",
+    "Metadata": {
+      "owner": "x119",
+      "repo": "OpenIHU",
+      "language": "Python",
+      "stars": "37"
+    },
+    "FetchedAt": "2026-12-25T04:01:08.5605655+00:00"
+  }
+]
