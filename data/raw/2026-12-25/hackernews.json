@@ -1,306 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "hn:51027595"
-    },
-    "Type": 1,
-    "Title": "Open-source AI backers are organizing for a Washington fight",
-    "Url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-    "Description": "Open-source AI backers are organizing for a Washington fight",
-    "Metadata": {
-      "score": "1193",
-      "author": "jorispeeters",
-      "commentCount": "412"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.1015227+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51045612"
-    },
-    "Type": 1,
-    "Title": "What\u0027s New in Ruby 4.1",
-    "Url": "https://nithinbekal.com/posts/ruby-4-1/",
-    "Description": "What\u0027s New in Ruby 4.1",
-    "Metadata": {
-      "score": "36",
-      "author": "nithinbekal",
-      "commentCount": "0"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.1499157+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:50991550"
-    },
-    "Type": 1,
-    "Title": "Getting Started with Open Models",
-    "Url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-    "Description": "Author here. This is a tidied-up GiST of a comment thread on another article: \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=50990354\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=50990354\u003C/a\u003E\u003Cp\u003EI apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one\u0026#x27;s \u0026quot;brand\u0026quot;. I\u0026#x27;m just trying to get the word out for folks who have heard of open models but haven\u0026#x27;t",
-    "Metadata": {
-      "score": "814",
-      "author": "abalashov",
-      "commentCount": "114"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.1976939+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51041924"
-    },
-    "Type": 1,
-    "Title": "Backdoor in upstream anacron since Dec 2025",
-    "Url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-    "Description": "Backdoor in upstream anacron since Dec 2025",
-    "Metadata": {
-      "score": "387",
-      "author": "amlweems",
-      "commentCount": "102"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.2451804+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51043148"
-    },
-    "Type": 1,
-    "Title": "A full 0-click AirDrop chain from a TLS bug",
-    "Url": "https://calif.io/research/airdrop",
-    "Description": "A full 0-click AirDrop chain from a TLS bug",
-    "Metadata": {
-      "score": "187",
-      "author": "tech234a",
-      "commentCount": "58"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.2940748+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51045551"
-    },
-    "Type": 1,
-    "Title": "Zerotier Data Security Incident",
-    "Url": "https://status.zerotier.com/posts/details/PEAUZTB",
-    "Description": "Zerotier Data Security Incident",
-    "Metadata": {
-      "score": "22",
-      "author": "deepspace",
-      "commentCount": "8"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.3417927+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51039008"
-    },
-    "Type": 1,
-    "Title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "Url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-    "Description": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "Metadata": {
-      "score": "446",
-      "author": "trollied",
-      "commentCount": "211"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.3892142+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51039205"
-    },
-    "Type": 1,
-    "Title": "Tell HN: Merry Christmas",
-    "Url": "https://news.ycombinator.com/item?id=51039205",
-    "Description": "\u003Cp\u003E\u003Cpre\u003E\u003Ccode\u003E  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, \u0026#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes\u0026#x27;\n  Word = 6 bits: 4-bit pitch code \u002B 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START\u0026#x2F;loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100 ",
-    "Metadata": {
-      "score": "1010",
-      "author": "Bluestein",
-      "commentCount": "326"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.4386519+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51036098"
-    },
-    "Type": 1,
-    "Title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-    "Url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;www.thefirewall.eu\u0026#x2F;en\u0026#x2F;articles\u0026#x2F;offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;www.thefirewall.eu\u0026#x2F;en\u0026#x2F;articles\u0026#x2F;offlimits-en-the-fire...\u003C/a\u003E",
-    "Metadata": {
-      "score": "714",
-      "author": "jacquesm",
-      "commentCount": "1034"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.4872824+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51030842"
-    },
-    "Type": 1,
-    "Title": "The hard problem of consciousness doesn\u0027t correlate with anything",
-    "Url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-    "Description": "The hard problem of consciousness doesn\u0027t correlate with anything",
-    "Metadata": {
-      "score": "201",
-      "author": "paulpauper",
-      "commentCount": "368"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.5351986+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51040075"
-    },
-    "Type": 1,
-    "Title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-    "Url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-    "Description": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-    "Metadata": {
-      "score": "212",
-      "author": "Jimmc414",
-      "commentCount": "97"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.5833332+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51042528"
-    },
-    "Type": 1,
-    "Title": "Roc is sans-io",
-    "Url": "https://arjunbajaj.com/roc-is-sans-io/",
-    "Description": "Roc is sans-io",
-    "Metadata": {
-      "score": "108",
-      "author": "arjunbajaj",
-      "commentCount": "15"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.6383574+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51028723"
-    },
-    "Type": 1,
-    "Title": "For decades, he unclogged Mexico City\u0027s sewers. No one wants to replace him",
-    "Url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;oKuMH\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;oKuMH\u003C/a\u003E",
-    "Metadata": {
-      "score": "143",
-      "author": "toomuchtodo",
-      "commentCount": "76"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.6868451+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51025885"
-    },
-    "Type": 1,
-    "Title": "Shellvetica",
-    "Url": "https://eieio.games/shellvetica/",
-    "Description": "Shellvetica",
-    "Metadata": {
-      "score": "1352",
-      "author": "samwho",
-      "commentCount": "165"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.7389196+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51028540"
-    },
-    "Type": 1,
-    "Title": "Show HN: Say Sans \u2013 see how English sounds",
-    "Url": "https://adam.am/saysans/",
-    "Description": "Show HN: Say Sans \u2013 see how English sounds",
-    "Metadata": {
-      "score": "186",
-      "author": "adammiribyan",
-      "commentCount": "96"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.7870718+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51023662"
-    },
-    "Type": 1,
-    "Title": "I spent three months investigating Pangram\u0027s false positives",
-    "Url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-    "Description": "I spent three months investigating Pangram\u0027s false positives",
-    "Metadata": {
-      "score": "113",
-      "author": "ravenical",
-      "commentCount": "61"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.8362994+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51041097"
-    },
-    "Type": 1,
-    "Title": "An Ode to Header Files (2025)",
-    "Url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-    "Description": "An Ode to Header Files (2025)",
-    "Metadata": {
-      "score": "115",
-      "author": "faresahmed",
-      "commentCount": "85"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.8844824+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51032936"
-    },
-    "Type": 1,
-    "Title": "The IBM mainframe: How it runs and why it survives (2023)",
-    "Url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-    "Description": "The IBM mainframe: How it runs and why it survives (2023)",
-    "Metadata": {
-      "score": "134",
-      "author": "abixb",
-      "commentCount": "61"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.9333031+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51035762"
-    },
-    "Type": 1,
-    "Title": "I built a live commentator for my kids\u0027 table hockey game",
-    "Url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-    "Description": "I built a live commentator for my kids\u0027 table hockey game",
-    "Metadata": {
-      "score": "113",
-      "author": "Brajeshwar",
-      "commentCount": "19"
-    },
-    "FetchedAt": "2026-12-25T04:01:09.9989353+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51021064"
-    },
-    "Type": 1,
-    "Title": "Cutting files is a broken abstraction",
-    "Url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-    "Description": "Cutting files is a broken abstraction",
-    "Metadata": {
-      "score": "52",
-      "author": "ankitg12",
-      "commentCount": "23"
-    },
-    "FetchedAt": "2026-12-25T04:01:10.0610886+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:51044928"
     },
     "Type": 1,
@@ -313,21 +13,6 @@
       "commentCount": "4"
     },
     "FetchedAt": "2026-12-25T04:01:10.109751+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51036170"
-    },
-    "Type": 1,
-    "Title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "Url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "Description": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "Metadata": {
-      "score": "1121",
-      "author": "theanonymousone",
-      "commentCount": "688"
-    },
-    "FetchedAt": "2026-12-25T04:01:10.1583881+00:00"
   },
   {
     "ExternalId": {
@@ -421,21 +106,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:51035998"
-    },
-    "Type": 1,
-    "Title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-    "Url": "https://mackgrenfell.com/berlin-wall",
-    "Description": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-    "Metadata": {
-      "score": "223",
-      "author": "mektrik",
-      "commentCount": "88"
-    },
-    "FetchedAt": "2026-12-25T04:01:10.5541992+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:51020661"
     },
     "Type": 1,
@@ -448,5 +118,455 @@
       "commentCount": "84"
     },
     "FetchedAt": "2026-12-25T04:01:10.6036122+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51048515"
+    },
+    "Type": 1,
+    "Title": "Object shot down by Finland \u0022highly likely\u0022 a Russian cruise missile",
+    "Url": "https://yle.fi/a/74-20264001",
+    "Description": "Object shot down by Finland \u0022highly likely\u0022 a Russian cruise missile",
+    "Metadata": {
+      "score": "159",
+      "author": "Sami_Lehtinen",
+      "commentCount": "107"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.4291728+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51027595"
+    },
+    "Type": 1,
+    "Title": "Open-source AI backers are organizing for a Washington fight",
+    "Url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "Description": "Open-source AI backers are organizing for a Washington fight",
+    "Metadata": {
+      "score": "1682",
+      "author": "jorispeeters",
+      "commentCount": "600"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.4574822+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51046440"
+    },
+    "Type": 1,
+    "Title": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "Url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "Description": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "Metadata": {
+      "score": "877",
+      "author": "pr337h4m",
+      "commentCount": "286"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.5125412+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:50991550"
+    },
+    "Type": 1,
+    "Title": "Getting Started with Open Models",
+    "Url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "Description": "Author here. This is a tidied-up GiST of a comment thread on another article: \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=50990354\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=50990354\u003C/a\u003E\u003Cp\u003EI apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one\u0026#x27;s \u0026quot;brand\u0026quot;. I\u0026#x27;m just trying to get the word out for folks who have heard of open models but haven\u0026#x27;t",
+    "Metadata": {
+      "score": "1195",
+      "author": "abalashov",
+      "commentCount": "161"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.5426058+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51048456"
+    },
+    "Type": 1,
+    "Title": "Show HN: Open-source Pixel Art games harness",
+    "Url": "https://pixelart.studio/",
+    "Description": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.\u003Cp\u003EThe AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.",
+    "Metadata": {
+      "score": "16",
+      "author": "legocoder",
+      "commentCount": "9"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.572006+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51045612"
+    },
+    "Type": 1,
+    "Title": "What\u0027s New in Ruby 4.1",
+    "Url": "https://nithinbekal.com/posts/ruby-4-1/",
+    "Description": "What\u0027s New in Ruby 4.1",
+    "Metadata": {
+      "score": "202",
+      "author": "nithinbekal",
+      "commentCount": "74"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.602185+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51041924"
+    },
+    "Type": 1,
+    "Title": "Backdoor in upstream anacron since Dec 2025",
+    "Url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "Description": "Backdoor in upstream anacron since Dec 2025",
+    "Metadata": {
+      "score": "601",
+      "author": "amlweems",
+      "commentCount": "218"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.6332503+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51043148"
+    },
+    "Type": 1,
+    "Title": "A full 0-click AirDrop chain from a TLS bug",
+    "Url": "https://calif.io/research/airdrop",
+    "Description": "A full 0-click AirDrop chain from a TLS bug",
+    "Metadata": {
+      "score": "360",
+      "author": "tech234a",
+      "commentCount": "106"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.6631785+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51039205"
+    },
+    "Type": 1,
+    "Title": "Tell HN: Merry Christmas",
+    "Url": "https://news.ycombinator.com/item?id=51039205",
+    "Description": "\u003Cp\u003E\u003Cpre\u003E\u003Ccode\u003E  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, \u0026#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes\u0026#x27;\n  Word = 6 bits: 4-bit pitch code \u002B 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START\u0026#x2F;loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100 ",
+    "Metadata": {
+      "score": "1439",
+      "author": "Bluestein",
+      "commentCount": "422"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.6931767+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51036098"
+    },
+    "Type": 1,
+    "Title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "Url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;www.thefirewall.eu\u0026#x2F;en\u0026#x2F;articles\u0026#x2F;offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;www.thefirewall.eu\u0026#x2F;en\u0026#x2F;articles\u0026#x2F;offlimits-en-the-fire...\u003C/a\u003E",
+    "Metadata": {
+      "score": "893",
+      "author": "jacquesm",
+      "commentCount": "1095"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.723479+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51045551"
+    },
+    "Type": 1,
+    "Title": "Zerotier Data Security Incident",
+    "Url": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "Description": "Zerotier Data Security Incident",
+    "Metadata": {
+      "score": "140",
+      "author": "deepspace",
+      "commentCount": "55"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.7531922+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51039008"
+    },
+    "Type": 1,
+    "Title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "Url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "Description": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "Metadata": {
+      "score": "510",
+      "author": "trollied",
+      "commentCount": "233"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.7840626+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51046821"
+    },
+    "Type": 1,
+    "Title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+    "Url": "https://regolith-desktop.com/",
+    "Description": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+    "Metadata": {
+      "score": "54",
+      "author": "kermatt",
+      "commentCount": "28"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.8142537+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51045657"
+    },
+    "Type": 1,
+    "Title": "Anacron was backdoored, what now",
+    "Url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+    "Description": "Anacron was backdoored, what now",
+    "Metadata": {
+      "score": "116",
+      "author": "todsacerdoti",
+      "commentCount": "82"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.8422619+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51025885"
+    },
+    "Type": 1,
+    "Title": "Shellvetica",
+    "Url": "https://eieio.games/shellvetica/",
+    "Description": "Shellvetica",
+    "Metadata": {
+      "score": "1405",
+      "author": "samwho",
+      "commentCount": "166"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.869765+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51030842"
+    },
+    "Type": 1,
+    "Title": "The hard problem of consciousness doesn\u0027t correlate with anything",
+    "Url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "Description": "The hard problem of consciousness doesn\u0027t correlate with anything",
+    "Metadata": {
+      "score": "284",
+      "author": "paulpauper",
+      "commentCount": "496"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.8973973+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51046929"
+    },
+    "Type": 1,
+    "Title": "CollectWise (YC F24) Is Hiring",
+    "Url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+    "Description": "CollectWise (YC F24) Is Hiring",
+    "Metadata": {
+      "score": "1",
+      "author": "OBrien_1107",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.9255812+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51046539"
+    },
+    "Type": 1,
+    "Title": "Evenlab, a new color space",
+    "Url": "https://meetevenlab.vercel.app/",
+    "Description": "Evenlab, a new color space",
+    "Metadata": {
+      "score": "68",
+      "author": "hn-aarvin",
+      "commentCount": "21"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.9531654+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51040075"
+    },
+    "Type": 1,
+    "Title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "Url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "Description": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "Metadata": {
+      "score": "269",
+      "author": "Jimmc414",
+      "commentCount": "129"
+    },
+    "FetchedAt": "2026-12-25T12:53:33.9810388+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51028723"
+    },
+    "Type": 1,
+    "Title": "For decades, he unclogged Mexico City\u0027s sewers. No one wants to replace him",
+    "Url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;oKuMH\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;oKuMH\u003C/a\u003E",
+    "Metadata": {
+      "score": "189",
+      "author": "toomuchtodo",
+      "commentCount": "100"
+    },
+    "FetchedAt": "2026-12-25T12:53:34.0088443+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51032936"
+    },
+    "Type": 1,
+    "Title": "The IBM mainframe: How it runs and why it survives (2023)",
+    "Url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+    "Description": "The IBM mainframe: How it runs and why it survives (2023)",
+    "Metadata": {
+      "score": "199",
+      "author": "abixb",
+      "commentCount": "91"
+    },
+    "FetchedAt": "2026-12-25T12:53:34.0364793+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51028540"
+    },
+    "Type": 1,
+    "Title": "Show HN: Say Sans \u2013 see how English sounds",
+    "Url": "https://adam.am/saysans/",
+    "Description": "Show HN: Say Sans \u2013 see how English sounds",
+    "Metadata": {
+      "score": "244",
+      "author": "adammiribyan",
+      "commentCount": "128"
+    },
+    "FetchedAt": "2026-12-25T12:53:34.0645557+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51042528"
+    },
+    "Type": 1,
+    "Title": "Roc is sans-io",
+    "Url": "https://arjunbajaj.com/roc-is-sans-io/",
+    "Description": "Roc is sans-io",
+    "Metadata": {
+      "score": "152",
+      "author": "arjunbajaj",
+      "commentCount": "36"
+    },
+    "FetchedAt": "2026-12-25T12:53:34.0953888+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51035762"
+    },
+    "Type": 1,
+    "Title": "I built a live commentator for my kids\u0027 table hockey game",
+    "Url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+    "Description": "I built a live commentator for my kids\u0027 table hockey game",
+    "Metadata": {
+      "score": "178",
+      "author": "Brajeshwar",
+      "commentCount": "26"
+    },
+    "FetchedAt": "2026-12-25T12:53:34.1270336+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51046210"
+    },
+    "Type": 1,
+    "Title": "Windows 3.1 source code from OS/2 leaked",
+    "Url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+    "Description": "Windows 3.1 source code from OS/2 leaked",
+    "Metadata": {
+      "score": "118",
+      "author": "khangaroo",
+      "commentCount": "29"
+    },
+    "FetchedAt": "2026-12-25T12:53:34.1577844+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51041097"
+    },
+    "Type": 1,
+    "Title": "An Ode to Header Files (2025)",
+    "Url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+    "Description": "An Ode to Header Files (2025)",
+    "Metadata": {
+      "score": "134",
+      "author": "faresahmed",
+      "commentCount": "103"
+    },
+    "FetchedAt": "2026-12-25T12:53:34.1884429+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51023662"
+    },
+    "Type": 1,
+    "Title": "I spent three months investigating Pangram\u0027s false positives",
+    "Url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+    "Description": "I spent three months investigating Pangram\u0027s false positives",
+    "Metadata": {
+      "score": "173",
+      "author": "ravenical",
+      "commentCount": "97"
+    },
+    "FetchedAt": "2026-12-25T12:53:34.2188276+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51021064"
+    },
+    "Type": 1,
+    "Title": "Cutting files is a broken abstraction",
+    "Url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+    "Description": "Cutting files is a broken abstraction",
+    "Metadata": {
+      "score": "100",
+      "author": "ankitg12",
+      "commentCount": "41"
+    },
+    "FetchedAt": "2026-12-25T12:53:34.2483727+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51036170"
+    },
+    "Type": 1,
+    "Title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "Url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "Description": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "Metadata": {
+      "score": "1231",
+      "author": "theanonymousone",
+      "commentCount": "735"
+    },
+    "FetchedAt": "2026-12-25T12:53:34.2778757+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51035998"
+    },
+    "Type": 1,
+    "Title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+    "Url": "https://mackgrenfell.com/berlin-wall",
+    "Description": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+    "Metadata": {
+      "score": "284",
+      "author": "mektrik",
+      "commentCount": "98"
+    },
+    "FetchedAt": "2026-12-25T12:53:34.305201+00:00"
   }
 ]
