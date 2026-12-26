@@ -151,21 +151,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:51059526"
-    },
-    "Type": 1,
-    "Title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-    "Url": "https://github.com/MaxGramser/homeassistant_espscreen",
-    "Description": "Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!\u003Cp\u003EWould anyone recommend another solution?",
-    "Metadata": {
-      "score": "33",
-      "author": "tuct",
-      "commentCount": "4"
-    },
-    "FetchedAt": "2026-12-26T12:12:07.5462595+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:51052051"
     },
     "Type": 1,
@@ -223,51 +208,6 @@
       "commentCount": "453"
     },
     "FetchedAt": "2026-12-26T12:12:07.8010692+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51060154"
-    },
-    "Type": 1,
-    "Title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-    "Url": "https://9mothers.com/careers",
-    "Description": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-    "Metadata": {
-      "score": "1",
-      "author": "ukd1",
-      "commentCount": "0"
-    },
-    "FetchedAt": "2026-12-26T12:12:07.852079+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51059804"
-    },
-    "Type": 1,
-    "Title": "London\u0027s facial recognition cameras blur the lines between security and privacy",
-    "Url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-    "Description": "London\u0027s facial recognition cameras blur the lines between security and privacy",
-    "Metadata": {
-      "score": "30",
-      "author": "cisc",
-      "commentCount": "5"
-    },
-    "FetchedAt": "2026-12-26T12:12:07.8898484+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51058031"
-    },
-    "Type": 1,
-    "Title": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "Url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-    "Description": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "Metadata": {
-      "score": "84",
-      "author": "surprisetalk",
-      "commentCount": "86"
-    },
-    "FetchedAt": "2026-12-26T12:12:07.9266461+00:00"
   },
   {
     "ExternalId": {
@@ -598,5 +538,455 @@
       "commentCount": "18"
     },
     "FetchedAt": "2026-12-26T12:12:08.7435134+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51062875"
+    },
+    "Type": 1,
+    "Title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "Url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "Description": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "Metadata": {
+      "score": "542",
+      "author": "ksec",
+      "commentCount": "220"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.0749823+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51066416"
+    },
+    "Type": 1,
+    "Title": "UK Pirate Radio \u2013 the archive of British pirate radio stations",
+    "Url": "https://ukpirateradio.co.uk/",
+    "Description": "UK Pirate Radio \u2013 the archive of British pirate radio stations",
+    "Metadata": {
+      "score": "24",
+      "author": "rdmuser",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.1075427+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51055663"
+    },
+    "Type": 1,
+    "Title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+    "Url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+    "Description": "Pill designed to remove radioactive metals well tolerated in first human trial",
+    "Metadata": {
+      "score": "170",
+      "author": "geox",
+      "commentCount": "28"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.1414965+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51061881"
+    },
+    "Type": 1,
+    "Title": "Tell HN: Everyone is building something and no one is using anything",
+    "Url": "https://news.ycombinator.com/item?id=51061881",
+    "Description": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \u0026quot;fire and forget slop\u0026quot; projects being released every single day but no one is actually installing and using any of it.\u003Cp\u003EEvery person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things.\u003Cp\u003EAll this code needs direction we are drown",
+    "Metadata": {
+      "score": "942",
+      "author": "thelamer",
+      "commentCount": "694"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.1736232+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51063954"
+    },
+    "Type": 1,
+    "Title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "Url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "Description": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "Metadata": {
+      "score": "95",
+      "author": "acossta",
+      "commentCount": "27"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.2063919+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51057952"
+    },
+    "Type": 1,
+    "Title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "Url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+    "Description": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "Metadata": {
+      "score": "108",
+      "author": "geox",
+      "commentCount": "16"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.2378843+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51032454"
+    },
+    "Type": 1,
+    "Title": "We Built the Saturn V",
+    "Url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+    "Description": "We Built the Saturn V",
+    "Metadata": {
+      "score": "51",
+      "author": "johnnyballgame",
+      "commentCount": "18"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.2699909+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51061657"
+    },
+    "Type": 1,
+    "Title": "The bitter lesson of biology: Compute doesn\u2019t always win",
+    "Url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+    "Description": "The bitter lesson of biology: Compute doesn\u2019t always win",
+    "Metadata": {
+      "score": "159",
+      "author": "JohnHammersley",
+      "commentCount": "193"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.3018534+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51053815"
+    },
+    "Type": 1,
+    "Title": "Roughly Here: Finds where you are from network delay alone",
+    "Url": "https://roughlyhere.com/",
+    "Description": "Roughly Here: Finds where you are from network delay alone",
+    "Metadata": {
+      "score": "121",
+      "author": "theanonymousone",
+      "commentCount": "55"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.334176+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51060641"
+    },
+    "Type": 1,
+    "Title": "Simpler, Faster, Alternative to Nix",
+    "Url": "https://namios.dev/#",
+    "Description": "Simpler, Faster, Alternative to Nix",
+    "Metadata": {
+      "score": "281",
+      "author": "kunnbb",
+      "commentCount": "139"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.3660284+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51054650"
+    },
+    "Type": 1,
+    "Title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+    "Url": "https://arxiv.org/abs/1507.05724",
+    "Description": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+    "Metadata": {
+      "score": "44",
+      "author": "Bluestein",
+      "commentCount": "5"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.3978003+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51052680"
+    },
+    "Type": 1,
+    "Title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+    "Url": "https://github.com/bazelbuild/bazel/issues/32824",
+    "Description": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+    "Metadata": {
+      "score": "64",
+      "author": "ejboy",
+      "commentCount": "12"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.4302651+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51058779"
+    },
+    "Type": 1,
+    "Title": "Moonotype: A font that runs Lua",
+    "Url": "https://moonotype.jross.dev/",
+    "Description": "Moonotype: A font that runs Lua",
+    "Metadata": {
+      "score": "52",
+      "author": "namjh",
+      "commentCount": "8"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.4645154+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51061402"
+    },
+    "Type": 1,
+    "Title": "We are investigating a security incident affecting the Gem platform",
+    "Url": "https://status.gem.com",
+    "Description": "We are investigating a security incident affecting the Gem platform",
+    "Metadata": {
+      "score": "96",
+      "author": "jequals5",
+      "commentCount": "63"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.4970526+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51059688"
+    },
+    "Type": 1,
+    "Title": "Logic Theorist",
+    "Url": "https://en.wikipedia.org/wiki/Logic_Theorist",
+    "Description": "Logic Theorist",
+    "Metadata": {
+      "score": "56",
+      "author": "nill0",
+      "commentCount": "3"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.5287314+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51052870"
+    },
+    "Type": 1,
+    "Title": "CosyAI: Cooperative Self-Hosting",
+    "Url": "https://cosyai.org/cooperative-self-hosting/",
+    "Description": "CosyAI: Cooperative Self-Hosting",
+    "Metadata": {
+      "score": "61",
+      "author": "layer8",
+      "commentCount": "18"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.5610002+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51058031"
+    },
+    "Type": 1,
+    "Title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "Url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "Description": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "Metadata": {
+      "score": "150",
+      "author": "surprisetalk",
+      "commentCount": "172"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.5939589+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51059526"
+    },
+    "Type": 1,
+    "Title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
+    "Url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "Description": "Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!\u003Cp\u003EWould anyone recommend another solution?",
+    "Metadata": {
+      "score": "205",
+      "author": "tuct",
+      "commentCount": "62"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.6254728+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51062162"
+    },
+    "Type": 1,
+    "Title": "If using Opus 5.6, check your projects and skills with a different provider",
+    "Url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "Description": "If using Opus 5.6, check your projects and skills with a different provider",
+    "Metadata": {
+      "score": "406",
+      "author": "Betelbuddy",
+      "commentCount": "190"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.6579103+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51063338"
+    },
+    "Type": 1,
+    "Title": "My blog does not have DNSSEC any more",
+    "Url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+    "Description": "My blog does not have DNSSEC any more",
+    "Metadata": {
+      "score": "46",
+      "author": "ndr",
+      "commentCount": "20"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.6900659+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51059804"
+    },
+    "Type": 1,
+    "Title": "London\u0027s facial recognition cameras blur the lines between security and privacy",
+    "Url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+    "Description": "London\u0027s facial recognition cameras blur the lines between security and privacy",
+    "Metadata": {
+      "score": "87",
+      "author": "cisc",
+      "commentCount": "121"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.7221221+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51028505"
+    },
+    "Type": 1,
+    "Title": "Lost in the Labyrinth: A Collector\u0027s Guide to Ergodic Literature",
+    "Url": "https://beautifulbooks.info/ergodic-literature-guide/",
+    "Description": "Lost in the Labyrinth: A Collector\u0027s Guide to Ergodic Literature",
+    "Metadata": {
+      "score": "10",
+      "author": "rdmuser",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.7546237+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51024835"
+    },
+    "Type": 1,
+    "Title": "Midnight in Hanoi",
+    "Url": "https://vincecoppola.substack.com/p/midnight-in-hanoi",
+    "Description": "Midnight in Hanoi",
+    "Metadata": {
+      "score": "4",
+      "author": "NaOH",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.7872296+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51060154"
+    },
+    "Type": 1,
+    "Title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+    "Url": "https://9mothers.com/careers",
+    "Description": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+    "Metadata": {
+      "score": "1",
+      "author": "ukd1",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.8197524+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51062716"
+    },
+    "Type": 1,
+    "Title": "Global Blackboard service outage due to security incident",
+    "Url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+    "Description": "Global Blackboard service outage due to security incident",
+    "Metadata": {
+      "score": "102",
+      "author": "dwm",
+      "commentCount": "38"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.8585624+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51063812"
+    },
+    "Type": 1,
+    "Title": "Ask HN: How are you hoping to build a business in the AI era?",
+    "Url": "https://news.ycombinator.com/item?id=51063812",
+    "Description": "Just scanning the front-page this morning, and it\u0026#x27;s a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...\u003Cp\u003EWhat is the solution for the solo hacker out there?",
+    "Metadata": {
+      "score": "117",
+      "author": "shakermaker83",
+      "commentCount": "129"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.891303+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51066178"
+    },
+    "Type": 1,
+    "Title": "C/C\u002B\u002B: Faster Than Light Compiler",
+    "Url": "https://rysana.com/ftlc",
+    "Description": "C/C\u002B\u002B: Faster Than Light Compiler",
+    "Metadata": {
+      "score": "7",
+      "author": "magoghm",
+      "commentCount": "5"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.9230733+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51063238"
+    },
+    "Type": 1,
+    "Title": "Ask HN: What is with the whole stop reading code posts?",
+    "Url": "https://news.ycombinator.com/item?id=51063238",
+    "Description": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don\u2019t write code, reading code produces the best mental model of what is going on.\u003Cp\u003EThe past 6 months has been full of \u201Cprogramming is dead\u201D, \u201Cdon\u2019t read code\u201D, \u201Cjust prompt the LLM\u201D, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons:\u003Cp\u003E1 - Reading code vs documentation takes roughly about t",
+    "Metadata": {
+      "score": "195",
+      "author": "pacarvalho",
+      "commentCount": "192"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.9553828+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51062125"
+    },
+    "Type": 1,
+    "Title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "Url": "https://github.com/CyberTofue/Superintelligence-1",
+    "Description": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "Metadata": {
+      "score": "192",
+      "author": "Bluestein",
+      "commentCount": "118"
+    },
+    "FetchedAt": "2026-12-26T21:15:26.9873883+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51061126"
+    },
+    "Type": 1,
+    "Title": "Ask HN: Why are phone networks not compromised yet?",
+    "Url": "https://news.ycombinator.com/item?id=51061126",
+    "Description": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe \u0026#x2F; how haven\u0026#x27;t we heard of any major incidents yet?",
+    "Metadata": {
+      "score": "143",
+      "author": "ilumanty",
+      "commentCount": "133"
+    },
+    "FetchedAt": "2026-12-26T21:15:27.0187028+00:00"
   }
 ]
