@@ -147,7 +147,7 @@
       "stars": "1,578",
       "topics": "aggregator, feishu-bot, llm, mcp, news, openclaw, personal-assistant, python, webhook"
     },
-    "FetchedAt": "2026-12-27T12:25:56.1028551+00:00"
+    "FetchedAt": "2026-12-27T21:44:57.8718412+00:00"
   },
   {
     "ExternalId": {
@@ -164,7 +164,7 @@
       "stars": "770",
       "topics": "agent-skills, antigravity, claude-code, codex, gemini, grok, grok-build, pixel-art, sprite-generator"
     },
-    "FetchedAt": "2026-12-27T12:25:56.3522887+00:00"
+    "FetchedAt": "2026-12-27T21:44:58.3747821+00:00"
   },
   {
     "ExternalId": {
@@ -181,7 +181,7 @@
       "stars": "1,925",
       "topics": "agent-infrastructure, ai-agent, ai-search, automation, bilibili, claude-code, cli, cursor, free-api, llm-tools, mcp, python, reddit-scraper, twitter-scraper, web-scraper, xiaohongshu, youtube-transcript"
     },
-    "FetchedAt": "2026-12-27T12:25:56.5077517+00:00"
+    "FetchedAt": "2026-12-27T21:44:58.5712922+00:00"
   },
   {
     "ExternalId": {
@@ -198,7 +198,7 @@
       "stars": "679",
       "topics": "agent-skill, agent-skills, ai-agents, ai-content, ai-marketing, anthropic, awesome-claude, claude-code, claude-skills, content-creation, content-engineering, linkedin, linkedin-automation, linkedin-engineering, llm-tools, openclaw-skill, personal-branding, prompt-engineering, skill-md, social-media-automation"
     },
-    "FetchedAt": "2026-12-27T12:25:56.6735332+00:00"
+    "FetchedAt": "2026-12-27T21:44:58.7777609+00:00"
   },
   {
     "ExternalId": {
@@ -215,7 +215,7 @@
       "stars": "645",
       "topics": "combinatorial-optimization, linear-programming, operations-research, optimization, or-tools"
     },
-    "FetchedAt": "2026-12-27T12:25:56.8222581+00:00"
+    "FetchedAt": "2026-12-27T21:44:59.2063467+00:00"
   },
   {
     "ExternalId": {
@@ -232,7 +232,7 @@
       "stars": "962",
       "topics": "ai4science, document-analysis, docx, extract-data, layout-analysis, ocr, parser, pdf, pdf-converter, pdf-extractor-llm, pdf-extractor-pretrain, pdf-extractor-rag, pdf-parser, pptx, python, xlsx"
     },
-    "FetchedAt": "2026-12-27T12:25:57.0114964+00:00"
+    "FetchedAt": "2026-12-27T21:44:59.5126697+00:00"
   },
   {
     "ExternalId": {
@@ -248,7 +248,7 @@
       "language": "JavaScript",
       "stars": "505"
     },
-    "FetchedAt": "2026-12-27T12:25:57.2218983+00:00"
+    "FetchedAt": "2026-12-27T21:44:59.7964374+00:00"
   },
   {
     "ExternalId": {
@@ -262,9 +262,26 @@
       "owner": "openai",
       "repo": "whisper",
       "language": "Python",
-      "stars": "148"
+      "stars": "249"
     },
-    "FetchedAt": "2026-12-27T12:25:57.4594569+00:00"
+    "FetchedAt": "2026-12-27T21:45:00.2825541+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:yushui2022/Moltskin-Browser"
+    },
+    "Type": 0,
+    "Title": "yushui2022/Moltskin-Browser",
+    "Url": "https://github.com/yushui2022/Moltskin-Browser",
+    "Description": "Open-source anti-detect fingerprint browser built on patched Chromium \u2014 isolated profiles, proxies \u0026 local runtime for AI agents (Claude, GPT/Codex, Antigravity \u0026 MCP).",
+    "Metadata": {
+      "owner": "yushui2022",
+      "repo": "Moltskin-Browser",
+      "language": "Python",
+      "stars": "227",
+      "topics": "ai-agent, anti-detect-browser, browser-automation, claude-code, fingerprint-browser, mcp, mcp-server, multi-profile"
+    },
+    "FetchedAt": "2026-12-27T21:45:00.8602503+00:00"
   },
   {
     "ExternalId": {
@@ -281,7 +298,7 @@
       "stars": "1,465",
       "topics": "adobe, cad, microsoft, office, photoshop, saas, spreadsheet"
     },
-    "FetchedAt": "2026-12-27T12:25:57.6233746+00:00"
+    "FetchedAt": "2026-12-27T21:45:01.1043153+00:00"
   },
   {
     "ExternalId": {
@@ -297,7 +314,7 @@
       "language": "TypeScript",
       "stars": "196"
     },
-    "FetchedAt": "2026-12-27T12:25:57.7901305+00:00"
+    "FetchedAt": "2026-12-27T21:45:01.3705145+00:00"
   },
   {
     "ExternalId": {
@@ -314,7 +331,7 @@
       "stars": "46",
       "topics": "android, android-automation, blood, herdr-layout, herdr-mod, ios-automation, iphone, mobile-automation, phone-agent, phone-use"
     },
-    "FetchedAt": "2026-12-27T12:25:57.9576891+00:00"
+    "FetchedAt": "2026-12-27T21:45:01.5472408+00:00"
   },
   {
     "ExternalId": {
@@ -331,6 +348,6 @@
       "stars": "208",
       "topics": "cuda, differentiable-programming, gpu, gpu-acceleration, nvidia, nvidia-warp, python"
     },
-    "FetchedAt": "2026-12-27T12:25:58.1356757+00:00"
+    "FetchedAt": "2026-12-27T21:45:02.0059347+00:00"
   }
 ]
