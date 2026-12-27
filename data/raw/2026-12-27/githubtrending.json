@@ -1,0 +1,252 @@
+[
+  {
+    "ExternalId": {
+      "Value": "github:Thysrael/Horizon"
+    },
+    "Type": 0,
+    "Title": "Thysrael/Horizon",
+    "Url": "https://github.com/Thysrael/Horizon",
+    "Description": "\uD83D\uDCE1 Your own AI-powered news radar. Generates daily briefings in English \u0026 Chinese. | \u7528 AI \u6784\u5EFA\u4F60\u4E13\u5C5E\u7684\u65B0\u95FB\u96F7\u8FBE",
+    "Metadata": {
+      "owner": "Thysrael",
+      "repo": "Horizon",
+      "language": "Python",
+      "stars": "1,276",
+      "topics": "aggregator, feishu-bot, llm, mcp, news, openclaw, personal-assistant, python, webhook"
+    },
+    "FetchedAt": "2026-12-27T03:42:20.9742626+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:0x0funky/agent-sprite-forge"
+    },
+    "Type": 0,
+    "Title": "0x0funky/agent-sprite-forge",
+    "Url": "https://github.com/0x0funky/agent-sprite-forge",
+    "Description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "Metadata": {
+      "owner": "0x0funky",
+      "repo": "agent-sprite-forge",
+      "language": "Python",
+      "stars": "512",
+      "topics": "agent-skills, antigravity, claude-code, codex, gemini, grok, grok-build, pixel-art, sprite-generator"
+    },
+    "FetchedAt": "2026-12-27T03:42:21.4023109+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    "Type": 0,
+    "Title": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "Url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "Description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "Metadata": {
+      "owner": "nextlevelbuilder",
+      "repo": "ui-ux-pro-max-skill",
+      "language": "Python",
+      "stars": "1,299",
+      "topics": "ai-skills, antigravity, claude, claude-code, codex, command-line, copilot, cursor-ai, html5, kiro, landing-page, mobile-ui, qoder, react, tailwindcss, trae, ui-design, uikit, windsurf-ai"
+    },
+    "FetchedAt": "2026-12-27T03:42:21.6056519+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google/or-tools"
+    },
+    "Type": 0,
+    "Title": "google/or-tools",
+    "Url": "https://github.com/google/or-tools",
+    "Description": "Google\u0027s Operations Research tools:",
+    "Metadata": {
+      "owner": "google",
+      "repo": "or-tools",
+      "language": "C\u002B\u002B",
+      "stars": "207",
+      "topics": "combinatorial-optimization, linear-programming, operations-research, optimization, or-tools"
+    },
+    "FetchedAt": "2026-12-27T03:42:21.7976147+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:kalil0321/reverse-api-engineer"
+    },
+    "Type": 0,
+    "Title": "kalil0321/reverse-api-engineer",
+    "Url": "https://github.com/kalil0321/reverse-api-engineer",
+    "Description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "Metadata": {
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "language": "Python",
+      "stars": "1,380"
+    },
+    "FetchedAt": "2026-12-27T03:42:22.0155357+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:anthropics/claude-code-action"
+    },
+    "Type": 0,
+    "Title": "anthropics/claude-code-action",
+    "Url": "https://github.com/anthropics/claude-code-action",
+    "Description": "",
+    "Metadata": {
+      "owner": "anthropics",
+      "repo": "claude-code-action",
+      "language": "TypeScript",
+      "stars": "253"
+    },
+    "FetchedAt": "2026-12-27T03:42:22.227392+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:thesysdev/openui"
+    },
+    "Type": 0,
+    "Title": "thesysdev/openui",
+    "Url": "https://github.com/thesysdev/openui",
+    "Description": "The Open Standard for Generative UI",
+    "Metadata": {
+      "owner": "thesysdev",
+      "repo": "openui",
+      "language": "TypeScript",
+      "stars": "938",
+      "topics": "ag-ui, agent, agents, ai, generative-ui, javascript, langchain, llm, mastra, react"
+    },
+    "FetchedAt": "2026-12-27T03:42:22.4331668+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:alibaba/open-code-review"
+    },
+    "Type": 0,
+    "Title": "alibaba/open-code-review",
+    "Url": "https://github.com/alibaba/open-code-review",
+    "Description": "Secure, fast, efficient, battle-tested at Alibaba\u0027s scale. Hybrid architecture code review tool: deterministic pipelines \u002B LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI \u0026 Anthropic compatible.",
+    "Metadata": {
+      "owner": "alibaba",
+      "repo": "open-code-review",
+      "language": "Go",
+      "stars": "433",
+      "topics": "agent, agent-skills, code-review, code-review-assistant, harness, repository-level-context"
+    },
+    "FetchedAt": "2026-12-27T03:42:22.6542986+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google-gemini/demolab"
+    },
+    "Type": 0,
+    "Title": "google-gemini/demolab",
+    "Url": "https://github.com/google-gemini/demolab",
+    "Description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "Metadata": {
+      "owner": "google-gemini",
+      "repo": "demolab",
+      "language": "JavaScript",
+      "stars": "740"
+    },
+    "FetchedAt": "2026-12-27T03:42:22.8565205+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:future-agi/future-agi"
+    },
+    "Type": 0,
+    "Title": "future-agi/future-agi",
+    "Url": "https://github.com/future-agi/future-agi",
+    "Description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing \u00B7 Evals \u00B7 Simulations \u00B7 Datasets \u00B7 Gateway \u00B7 Guardrails. Self-hostable. Apache 2.0.",
+    "Metadata": {
+      "owner": "future-agi",
+      "repo": "future-agi",
+      "language": "Python",
+      "stars": "906",
+      "topics": "agent-evaluation, ai-agents, ai-evals, ai-gateway, ai-observability, evals, evaluation-framework, guardrails, hallucination-detection, llm-evaluation, llm-observability, llm-tracing, llmops, model-evaluation, observability, opentelemetry, rag-evaluation, simulation, telemetry, tracing"
+    },
+    "FetchedAt": "2026-12-27T03:42:23.0855828+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:sergebulaev/linkedin-skills"
+    },
+    "Type": 0,
+    "Title": "sergebulaev/linkedin-skills",
+    "Url": "https://github.com/sergebulaev/linkedin-skills",
+    "Description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "Metadata": {
+      "owner": "sergebulaev",
+      "repo": "linkedin-skills",
+      "language": "Python",
+      "stars": "71",
+      "topics": "agent-skill, agent-skills, ai-agents, ai-content, ai-marketing, anthropic, awesome-claude, claude-code, claude-skills, content-creation, content-engineering, linkedin, linkedin-automation, linkedin-engineering, llm-tools, openclaw-skill, personal-branding, prompt-engineering, skill-md, social-media-automation"
+    },
+    "FetchedAt": "2026-12-27T03:42:23.3015821+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:meta/astryx"
+    },
+    "Type": 0,
+    "Title": "meta/astryx",
+    "Url": "https://github.com/meta/astryx",
+    "Description": "An open source design system that\u0027s fully customizable and agent ready",
+    "Metadata": {
+      "owner": "meta",
+      "repo": "astryx",
+      "language": "TypeScript",
+      "stars": "183"
+    },
+    "FetchedAt": "2026-12-27T03:42:23.5164676+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:RxinnotRstar/Rxinns-video-museum"
+    },
+    "Type": 0,
+    "Title": "RxinnotRstar/Rxinns-video-museum",
+    "Url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+    "Description": "\u6536\u5F55\u67D0\u4E9B\u5947\u602A\u7684\u89C6\u9891\u3002",
+    "Metadata": {
+      "owner": "RxinnotRstar",
+      "repo": "Rxinns-video-museum",
+      "language": "JavaScript",
+      "stars": "930",
+      "topics": "bilibili, collection, video"
+    },
+    "FetchedAt": "2026-12-27T03:42:23.7619805+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:opendatalab/MinerU"
+    },
+    "Type": 0,
+    "Title": "opendatalab/MinerU",
+    "Url": "https://github.com/opendatalab/MinerU",
+    "Description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "Metadata": {
+      "owner": "opendatalab",
+      "repo": "MinerU",
+      "language": "Python",
+      "stars": "71",
+      "topics": "ai4science, document-analysis, docx, extract-data, layout-analysis, ocr, parser, pdf, pdf-converter, pdf-extractor-llm, pdf-extractor-pretrain, pdf-extractor-rag, pdf-parser, pptx, python, xlsx"
+    },
+    "FetchedAt": "2026-12-27T03:42:23.9846499+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:agegr/pi-web"
+    },
+    "Type": 0,
+    "Title": "agegr/pi-web",
+    "Url": "https://github.com/agegr/pi-web",
+    "Description": "Web UI for the pi coding agent",
+    "Metadata": {
+      "owner": "agegr",
+      "repo": "pi-web",
+      "language": "TypeScript",
+      "stars": "157"
+    },
+    "FetchedAt": "2026-12-27T03:42:24.2204926+00:00"
+  }
+]
