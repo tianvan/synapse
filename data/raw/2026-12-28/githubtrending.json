@@ -1,102 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "github:Thysrael/Horizon"
-    },
-    "Type": 0,
-    "Title": "Thysrael/Horizon",
-    "Url": "https://github.com/Thysrael/Horizon",
-    "Description": "\uD83D\uDCE1 Your own AI-powered news radar. Generates daily briefings in English \u0026amp; Chinese. | \u7528 AI \u6784\u5EFA\u4F60\u4E13\u5C5E\u7684\u65B0\u95FB\u96F7\u8FBE",
-    "Metadata": {
-      "owner": "Thysrael",
-      "repo": "Horizon",
-      "language": "Python",
-      "stars": "1,579"
-    },
-    "FetchedAt": "2026-12-28T04:05:18.2060098+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:0x0funky/agent-sprite-forge"
-    },
-    "Type": 0,
-    "Title": "0x0funky/agent-sprite-forge",
-    "Url": "https://github.com/0x0funky/agent-sprite-forge",
-    "Description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "Metadata": {
-      "owner": "0x0funky",
-      "repo": "agent-sprite-forge",
-      "language": "Python",
-      "stars": "770"
-    },
-    "FetchedAt": "2026-12-28T04:05:18.2600225+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:Panniantong/Agent-Reach"
-    },
-    "Type": 0,
-    "Title": "Panniantong/Agent-Reach",
-    "Url": "https://github.com/Panniantong/Agent-Reach",
-    "Description": "Give your AI agent eyes to see the entire internet. Read \u0026amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
-    "Metadata": {
-      "owner": "Panniantong",
-      "repo": "Agent-Reach",
-      "language": "Python",
-      "stars": "1,913"
-    },
-    "FetchedAt": "2026-12-28T04:05:18.2801393+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:sergebulaev/linkedin-skills"
-    },
-    "Type": 0,
-    "Title": "sergebulaev/linkedin-skills",
-    "Url": "https://github.com/sergebulaev/linkedin-skills",
-    "Description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-    "Metadata": {
-      "owner": "sergebulaev",
-      "repo": "linkedin-skills",
-      "language": "Python",
-      "stars": "675"
-    },
-    "FetchedAt": "2026-12-28T04:05:18.2964554+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:google/or-tools"
-    },
-    "Type": 0,
-    "Title": "google/or-tools",
-    "Url": "https://github.com/google/or-tools",
-    "Description": "Google\u0027s Operations Research tools:",
-    "Metadata": {
-      "owner": "google",
-      "repo": "or-tools",
-      "language": "C\u002B\u002B",
-      "stars": "649"
-    },
-    "FetchedAt": "2026-12-28T04:05:18.3126682+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:opendatalab/MinerU"
-    },
-    "Type": 0,
-    "Title": "opendatalab/MinerU",
-    "Url": "https://github.com/opendatalab/MinerU",
-    "Description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "Metadata": {
-      "owner": "opendatalab",
-      "repo": "MinerU",
-      "language": "Python",
-      "stars": "963"
-    },
-    "FetchedAt": "2026-12-28T04:05:18.3331102+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:google-gemini/demolab"
     },
     "Type": 0,
@@ -177,19 +81,70 @@
   },
   {
     "ExternalId": {
-      "Value": "github:lusor-ai/lusor"
+      "Value": "github:0x0funky/agent-sprite-forge"
     },
     "Type": 0,
-    "Title": "lusor-ai/lusor",
-    "Url": "https://github.com/lusor-ai/lusor",
-    "Description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "Title": "0x0funky/agent-sprite-forge",
+    "Url": "https://github.com/0x0funky/agent-sprite-forge",
+    "Description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "Metadata": {
-      "owner": "lusor-ai",
-      "repo": "lusor",
-      "language": "TypeScript",
-      "stars": "58"
+      "owner": "0x0funky",
+      "repo": "agent-sprite-forge",
+      "language": "Python",
+      "stars": "1,490",
+      "topics": "agent-skills, antigravity, claude-code, codex, gemini, grok, grok-build, pixel-art, sprite-generator"
     },
-    "FetchedAt": "2026-12-28T04:05:18.4373749+00:00"
+    "FetchedAt": "2026-12-28T15:15:00.6084961+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:Thysrael/Horizon"
+    },
+    "Type": 0,
+    "Title": "Thysrael/Horizon",
+    "Url": "https://github.com/Thysrael/Horizon",
+    "Description": "\uD83D\uDCE1 Your personal AI news radar. Less noise, more signal. | \u7528 AI \u6784\u5EFA\u4F60\u4E13\u5C5E\u7684\u65B0\u95FB\u96F7\u8FBE",
+    "Metadata": {
+      "owner": "Thysrael",
+      "repo": "Horizon",
+      "language": "Python",
+      "stars": "1,851",
+      "topics": "aggregator, feishu-bot, llm, mcp, news, openclaw, personal-assistant, python, webhook"
+    },
+    "FetchedAt": "2026-12-28T15:15:00.8535166+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:thisnick/agent-wechat"
+    },
+    "Type": 0,
+    "Title": "thisnick/agent-wechat",
+    "Url": "https://github.com/thisnick/agent-wechat",
+    "Description": "Open source WeChat client alternative for desktop, CLI, API \u0026 AI agents (OpenClaw) \u00B7 \u5F00\u6E90\u5FAE\u4FE1\u5BA2\u6237\u7AEF",
+    "Metadata": {
+      "owner": "thisnick",
+      "repo": "agent-wechat",
+      "language": "Rust",
+      "stars": "873"
+    },
+    "FetchedAt": "2026-12-28T15:15:01.0671045+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:BitterSecurity/Decepticon"
+    },
+    "Type": 0,
+    "Title": "BitterSecurity/Decepticon",
+    "Url": "https://github.com/BitterSecurity/Decepticon",
+    "Description": "Autonomous Hacking Agent for Red Team",
+    "Metadata": {
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "language": "Python",
+      "stars": "1,547",
+      "topics": "agent, ai, ai-penetration-testing, aof, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting"
+    },
+    "FetchedAt": "2026-12-28T15:15:01.4606892+00:00"
   },
   {
     "ExternalId": {
@@ -203,8 +158,94 @@
       "owner": "NVIDIA",
       "repo": "warp",
       "language": "Python",
-      "stars": "230"
+      "stars": "680",
+      "topics": "cuda, differentiable-programming, gpu, gpu-acceleration, nvidia, nvidia-warp, python"
     },
-    "FetchedAt": "2026-12-28T04:05:18.4537968+00:00"
+    "FetchedAt": "2026-12-28T15:15:01.656944+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:lusor-ai/lusor"
+    },
+    "Type": 0,
+    "Title": "lusor-ai/lusor",
+    "Url": "https://github.com/lusor-ai/lusor",
+    "Description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "Metadata": {
+      "owner": "lusor-ai",
+      "repo": "lusor",
+      "language": "TypeScript",
+      "stars": "922",
+      "topics": "android, android-automation, blood, herdr-layout, herdr-mod, ios-automation, iphone, mobile-automation, phone-agent, phone-use"
+    },
+    "FetchedAt": "2026-12-28T15:15:01.9216516+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google/or-tools"
+    },
+    "Type": 0,
+    "Title": "google/or-tools",
+    "Url": "https://github.com/google/or-tools",
+    "Description": "Google\u0027s Operations Research tools:",
+    "Metadata": {
+      "owner": "google",
+      "repo": "or-tools",
+      "language": "C\u002B\u002B",
+      "stars": "604",
+      "topics": "combinatorial-optimization, linear-programming, operations-research, optimization, or-tools"
+    },
+    "FetchedAt": "2026-12-28T15:15:02.1953305+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:Panniantong/Agent-Reach"
+    },
+    "Type": 0,
+    "Title": "Panniantong/Agent-Reach",
+    "Url": "https://github.com/Panniantong/Agent-Reach",
+    "Description": "Give your AI agent eyes to see the entire internet. Read \u0026 search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
+    "Metadata": {
+      "owner": "Panniantong",
+      "repo": "Agent-Reach",
+      "language": "Python",
+      "stars": "2,228",
+      "topics": "agent-infrastructure, ai-agent, ai-search, automation, bilibili, claude-code, cli, cursor, free-api, llm-tools, mcp, python, reddit-scraper, twitter-scraper, web-scraper, xiaohongshu, youtube-transcript"
+    },
+    "FetchedAt": "2026-12-28T15:15:02.6495231+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:opendatalab/MinerU"
+    },
+    "Type": 0,
+    "Title": "opendatalab/MinerU",
+    "Url": "https://github.com/opendatalab/MinerU",
+    "Description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "Metadata": {
+      "owner": "opendatalab",
+      "repo": "MinerU",
+      "language": "Python",
+      "stars": "1,076",
+      "topics": "ai4science, document-analysis, docx, extract-data, layout-analysis, ocr, parser, pdf, pdf-converter, pdf-extractor-llm, pdf-extractor-pretrain, pdf-extractor-rag, pdf-parser, pptx, python, xlsx"
+    },
+    "FetchedAt": "2026-12-28T15:15:02.8249986+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:sergebulaev/linkedin-skills"
+    },
+    "Type": 0,
+    "Title": "sergebulaev/linkedin-skills",
+    "Url": "https://github.com/sergebulaev/linkedin-skills",
+    "Description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "Metadata": {
+      "owner": "sergebulaev",
+      "repo": "linkedin-skills",
+      "language": "Python",
+      "stars": "911",
+      "topics": "agent-skill, agent-skills, ai-agents, ai-content, ai-marketing, anthropic, awesome-claude, claude-code, claude-skills, content-creation, content-engineering, linkedin, linkedin-automation, linkedin-engineering, llm-tools, openclaw-skill, personal-branding, prompt-engineering, skill-md, social-media-automation"
+    },
+    "FetchedAt": "2026-12-28T15:15:03.0684624+00:00"
   }
 ]

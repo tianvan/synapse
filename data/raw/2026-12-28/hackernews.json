@@ -1,96 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "hn:51080048"
-    },
-    "Type": 1,
-    "Title": "M4 Max on Linux: up to 2.8\u00D7 the battery life",
-    "Url": "https://axxzywastaken.github.io/aurora-feed/",
-    "Description": "M4 Max on Linux: up to 2.8\u00D7 the battery life",
-    "Metadata": {
-      "score": "235",
-      "author": "cwaffles",
-      "commentCount": "106"
-    },
-    "FetchedAt": "2026-12-28T04:05:18.7359024+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51074546"
-    },
-    "Type": 1,
-    "Title": "Pulling up the ladder, locking down the future",
-    "Url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-    "Description": "Pulling up the ladder, locking down the future",
-    "Metadata": {
-      "score": "1195",
-      "author": "joshstrange",
-      "commentCount": "542"
-    },
-    "FetchedAt": "2026-12-28T04:05:18.794085+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51079983"
-    },
-    "Type": 1,
-    "Title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-    "Url": "https://status.ansible.community",
-    "Description": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-    "Metadata": {
-      "score": "90",
-      "author": "geerlingguy",
-      "commentCount": "27"
-    },
-    "FetchedAt": "2026-12-28T04:05:18.8515485+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51080837"
-    },
-    "Type": 1,
-    "Title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "Url": "https://twitter.com/addyosmani/status/2137276318526148657",
-    "Description": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "Metadata": {
-      "score": "291",
-      "author": "stefan_",
-      "commentCount": "89"
-    },
-    "FetchedAt": "2026-12-28T04:05:18.9082865+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51075712"
-    },
-    "Type": 1,
-    "Title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "Url": "http://chunkofcoal.com/posts/gpu-json/",
-    "Description": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "Metadata": {
-      "score": "502",
-      "author": "matthewmatthew",
-      "commentCount": "92"
-    },
-    "FetchedAt": "2026-12-28T04:05:18.9665935+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51079804"
-    },
-    "Type": 1,
-    "Title": "AI in 2050: Three obsessions and a utopia",
-    "Url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-    "Description": "AI in 2050: Three obsessions and a utopia",
-    "Metadata": {
-      "score": "56",
-      "author": "andsoitis",
-      "commentCount": "29"
-    },
-    "FetchedAt": "2026-12-28T04:05:19.0229078+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:51081082"
     },
     "Type": 1,
@@ -151,36 +61,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:51081074"
-    },
-    "Type": 1,
-    "Title": "Writing Leads to Thinking (and Not the Other Way Around)",
-    "Url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-    "Description": "Writing Leads to Thinking (and Not the Other Way Around)",
-    "Metadata": {
-      "score": "8",
-      "author": "pavel_lishin",
-      "commentCount": "0"
-    },
-    "FetchedAt": "2026-12-28T04:05:19.3089305+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51080492"
-    },
-    "Type": 1,
-    "Title": "Researchers use RH lean formalization to leap frog Qwens\u0027s math abilities",
-    "Url": "https://arxiv.org/abs/2612.32252",
-    "Description": "Researchers use RH lean formalization to leap frog Qwens\u0027s math abilities",
-    "Metadata": {
-      "score": "25",
-      "author": "kakedadaba",
-      "commentCount": "11"
-    },
-    "FetchedAt": "2026-12-28T04:05:19.3658957+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:51061178"
     },
     "Type": 1,
@@ -223,21 +103,6 @@
       "commentCount": "0"
     },
     "FetchedAt": "2026-12-28T04:05:19.5388082+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51073734"
-    },
-    "Type": 1,
-    "Title": "Tinyapps.org: catalog of \u003C1.44MB software for Windows and Mac",
-    "Url": "https://tinyapps.org/",
-    "Description": "Tinyapps.org: catalog of \u003C1.44MB software for Windows and Mac",
-    "Metadata": {
-      "score": "349",
-      "author": "_mpn_",
-      "commentCount": "74"
-    },
-    "FetchedAt": "2026-12-28T04:05:19.5956112+00:00"
   },
   {
     "ExternalId": {
@@ -448,5 +313,455 @@
       "commentCount": "14"
     },
     "FetchedAt": "2026-12-28T04:05:20.4039182+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51087429"
+    },
+    "Type": 1,
+    "Title": "OpenSSH 10.7 Released",
+    "Url": "https://www.openssh.org/releasenotes.html",
+    "Description": "OpenSSH 10.7 Released",
+    "Metadata": {
+      "score": "163",
+      "author": "hellcow",
+      "commentCount": "19"
+    },
+    "FetchedAt": "2026-12-28T15:15:03.6257026+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51086663"
+    },
+    "Type": 1,
+    "Title": "SomebodyGPT \u2013 Humans Replace AI",
+    "Url": "https://somebodygpt.com/",
+    "Description": "SomebodyGPT \u2013 Humans Replace AI",
+    "Metadata": {
+      "score": "163",
+      "author": "djbonka",
+      "commentCount": "86"
+    },
+    "FetchedAt": "2026-12-28T15:15:03.6947436+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51083345"
+    },
+    "Type": 1,
+    "Title": "I\u0027m Exhausted",
+    "Url": "https://news.ycombinator.com/item?id=51083345",
+    "Description": "I\u0026#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn\u0026#x27;t the case. Yes, a huge change is happening. I\u0026#x27;ve been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening blindly. There are no rules, no order, nothing. Nobody knows who is doing what.\u003Cp\u003EIt\u0026#x27;s not just software. Life is changing too. We now talk to AI about everything a",
+    "Metadata": {
+      "score": "1545",
+      "author": "eayurt",
+      "commentCount": "614"
+    },
+    "FetchedAt": "2026-12-28T15:15:03.7532563+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51086990"
+    },
+    "Type": 1,
+    "Title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+    "Url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+    "Description": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+    "Metadata": {
+      "score": "61",
+      "author": "ersinesen",
+      "commentCount": "7"
+    },
+    "FetchedAt": "2026-12-28T15:15:03.7952196+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51086611"
+    },
+    "Type": 1,
+    "Title": "Anthropic is stealing researchers\u0027 work worldwide\u2013and banning their accounts",
+    "Url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "Description": "Anthropic is stealing researchers\u0027 work worldwide\u2013and banning their accounts",
+    "Metadata": {
+      "score": "288",
+      "author": "helsinkiandrew",
+      "commentCount": "73"
+    },
+    "FetchedAt": "2026-12-28T15:15:03.8538961+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51081074"
+    },
+    "Type": 1,
+    "Title": "Writing Leads to Thinking",
+    "Url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+    "Description": "Writing Leads to Thinking",
+    "Metadata": {
+      "score": "608",
+      "author": "pavel_lishin",
+      "commentCount": "142"
+    },
+    "FetchedAt": "2026-12-28T15:15:03.8927731+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51086720"
+    },
+    "Type": 1,
+    "Title": "FastAPI now supports MCP (powered by FastMCP)",
+    "Url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+    "Description": "FastAPI now supports MCP (powered by FastMCP)",
+    "Metadata": {
+      "score": "60",
+      "author": "tiangolo",
+      "commentCount": "17"
+    },
+    "FetchedAt": "2026-12-28T15:15:03.9356125+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51036649"
+    },
+    "Type": 1,
+    "Title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+    "Url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+    "Description": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+    "Metadata": {
+      "score": "18",
+      "author": "droidjj",
+      "commentCount": "7"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.0765954+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51080048"
+    },
+    "Type": 1,
+    "Title": "M4 Max on Linux: up to 2.8\u00D7 the battery life",
+    "Url": "https://axxzywastaken.github.io/aurora-feed/",
+    "Description": "M4 Max on Linux: up to 2.8\u00D7 the battery life",
+    "Metadata": {
+      "score": "646",
+      "author": "cwaffles",
+      "commentCount": "325"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.1703692+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51084032"
+    },
+    "Type": 1,
+    "Title": "Joining Thinking Machines",
+    "Url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+    "Description": "Joining Thinking Machines",
+    "Metadata": {
+      "score": "122",
+      "author": "gwgundersen",
+      "commentCount": "47"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.2012035+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51088098"
+    },
+    "Type": 1,
+    "Title": "Ask HN: What\u0027s your optimistic take on Software Engineering going forward?",
+    "Url": "https://news.ycombinator.com/item?id=51088098",
+    "Description": "There\u0026#x27;s no shortage of doomerismm about software engineering as a profession and given recent advances in AI, it\u0026#x27;s easy to imagine the most negative scenario of the job being automated away. However there\u0026#x27;s also probably a more optimistic probable scenario too. What might that look like?",
+    "Metadata": {
+      "score": "15",
+      "author": "entropicboot",
+      "commentCount": "33"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.2890683+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51084462"
+    },
+    "Type": 1,
+    "Title": "NetHack 5.0.1",
+    "Url": "https://www.nethack.org/common/index.html",
+    "Description": "NetHack 5.0.1",
+    "Metadata": {
+      "score": "112",
+      "author": "paraiuspau",
+      "commentCount": "28"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.3194568+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51054311"
+    },
+    "Type": 1,
+    "Title": "Fsend \u2013 Computer-to-computer file transfer",
+    "Url": "https://github.com/polius/fsend",
+    "Description": "Fsend \u2013 Computer-to-computer file transfer",
+    "Metadata": {
+      "score": "35",
+      "author": "rickcarlino",
+      "commentCount": "21"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.4028444+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51085572"
+    },
+    "Type": 1,
+    "Title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+    "Url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+    "Description": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+    "Metadata": {
+      "score": "173",
+      "author": "agos",
+      "commentCount": "55"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.4663433+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51081476"
+    },
+    "Type": 1,
+    "Title": "University of Arizona Systems Down After Cybersecurity Incident",
+    "Url": "https://it.arizona.edu/incident",
+    "Description": "University of Arizona Systems Down After Cybersecurity Incident",
+    "Metadata": {
+      "score": "172",
+      "author": "ircompute",
+      "commentCount": "14"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.4977724+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51087392"
+    },
+    "Type": 1,
+    "Title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+    "Url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+    "Description": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+    "Metadata": {
+      "score": "9",
+      "author": "wondersky",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.5304214+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51080837"
+    },
+    "Type": 1,
+    "Title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "Url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "Description": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "Metadata": {
+      "score": "2032",
+      "author": "stefan_",
+      "commentCount": "574"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.5628133+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51085372"
+    },
+    "Type": 1,
+    "Title": "I Give Up on Games",
+    "Url": "https://ivysly.com/blog/i-give-up-on-games",
+    "Description": "I Give Up on Games",
+    "Metadata": {
+      "score": "308",
+      "author": "Fraterkes",
+      "commentCount": "274"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.5939555+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51041372"
+    },
+    "Type": 1,
+    "Title": "Using Codex for echolocation on a Pixel 8",
+    "Url": "https://corlin.io/echo-orbit",
+    "Description": "Using Codex for echolocation on a Pixel 8",
+    "Metadata": {
+      "score": "53",
+      "author": "keithgroves",
+      "commentCount": "11"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.6266796+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51085553"
+    },
+    "Type": 1,
+    "Title": "Insecure RSA Keys in China\u0027s Passport-Issuing Certificates",
+    "Url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+    "Description": "Insecure RSA Keys in China\u0027s Passport-Issuing Certificates",
+    "Metadata": {
+      "score": "124",
+      "author": "hannob",
+      "commentCount": "8"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.6571644+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51085152"
+    },
+    "Type": 1,
+    "Title": "Exploring CPU Caches",
+    "Url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+    "Description": "Exploring CPU Caches",
+    "Metadata": {
+      "score": "35",
+      "author": "dalvrosa",
+      "commentCount": "7"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.6875496+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51079983"
+    },
+    "Type": 1,
+    "Title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "Url": "https://status.ansible.community",
+    "Description": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "Metadata": {
+      "score": "195",
+      "author": "geerlingguy",
+      "commentCount": "82"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.7185875+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51050612"
+    },
+    "Type": 1,
+    "Title": "Simulating audio effects with SPICE (2013)",
+    "Url": "https://hforsten.com/simulating-audio-effects-with-spice.html",
+    "Description": "Simulating audio effects with SPICE (2013)",
+    "Metadata": {
+      "score": "11",
+      "author": "_Microft",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.7495207+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51080177"
+    },
+    "Type": 1,
+    "Title": "Ask HN: What are you building in your Christmas holidays?",
+    "Url": "https://news.ycombinator.com/item?id=51080177",
+    "Description": "I\u0026#x27;ve started working on my Commander Keen FPS puzzle quake like platformer remake, and it\u0026#x27;s tons of fun to work on!\u003Cp\u003EStill early stage, lots of bugs included, but that\u0026#x27;s what we\u0026#x27;re building things like this for, right?\u003Cp\u003EVideo: \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;www.youtube.com\u0026#x2F;watch?v=cS_yhG3PGwI\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;www.youtube.com\u0026#x2F;watch?v=cS_yhG3PGwI\u003C/a\u003E\u003Cp\u003EPS: Also, belated Merry Christmas everyone!",
+    "Metadata": {
+      "score": "181",
+      "author": "cookiengineer",
+      "commentCount": "474"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.7808408+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51075712"
+    },
+    "Type": 1,
+    "Title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "Url": "http://chunkofcoal.com/posts/gpu-json/",
+    "Description": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "Metadata": {
+      "score": "616",
+      "author": "matthewmatthew",
+      "commentCount": "106"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.8116753+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51074546"
+    },
+    "Type": 1,
+    "Title": "Pulling up the ladder, locking down the future",
+    "Url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "Description": "Pulling up the ladder, locking down the future",
+    "Metadata": {
+      "score": "1578",
+      "author": "joshstrange",
+      "commentCount": "656"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.8426034+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51027024"
+    },
+    "Type": 1,
+    "Title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+    "Url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+    "Description": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+    "Metadata": {
+      "score": "59",
+      "author": "jethronethro",
+      "commentCount": "5"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.8736395+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51079804"
+    },
+    "Type": 1,
+    "Title": "AI in 2050: Three obsessions and a utopia",
+    "Url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "Description": "AI in 2050: Three obsessions and a utopia",
+    "Metadata": {
+      "score": "164",
+      "author": "andsoitis",
+      "commentCount": "117"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.9040146+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51073734"
+    },
+    "Type": 1,
+    "Title": "Tinyapps.org: catalog of \u003C1.44MB software for Windows and Mac",
+    "Url": "https://tinyapps.org/",
+    "Description": "Tinyapps.org: catalog of \u003C1.44MB software for Windows and Mac",
+    "Metadata": {
+      "score": "411",
+      "author": "_mpn_",
+      "commentCount": "86"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.934462+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51080492"
+    },
+    "Type": 1,
+    "Title": "Researchers use RH lean formalization to leap frog Qwens\u0027s math abilities",
+    "Url": "https://arxiv.org/abs/2612.32252",
+    "Description": "Researchers use RH lean formalization to leap frog Qwens\u0027s math abilities",
+    "Metadata": {
+      "score": "143",
+      "author": "kakedadaba",
+      "commentCount": "61"
+    },
+    "FetchedAt": "2026-12-28T15:15:04.9653999+00:00"
   }
 ]
