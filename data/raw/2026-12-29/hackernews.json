@@ -1,51 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "hn:51093837"
-    },
-    "Type": 1,
-    "Title": "Time to DeClaude",
-    "Url": "https://de-claude.net/",
-    "Description": "Time to DeClaude",
-    "Metadata": {
-      "score": "1146",
-      "author": "hdjY28",
-      "commentCount": "234"
-    },
-    "FetchedAt": "2026-12-29T01:24:04.8927941+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51093501"
-    },
-    "Type": 1,
-    "Title": "Linux man-pages are no longer maintained due to lack of funding",
-    "Url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-    "Description": "Linux man-pages are no longer maintained due to lack of funding",
-    "Metadata": {
-      "score": "584",
-      "author": "LawnGnome",
-      "commentCount": "288"
-    },
-    "FetchedAt": "2026-12-29T01:24:04.9528836+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51093851"
-    },
-    "Type": 1,
-    "Title": "Check if Claude\u0027s trojan ran on your device",
-    "Url": "https://github.com/LayoutXML/Umber-Finch-check",
-    "Description": "Check if Claude\u0027s trojan ran on your device",
-    "Metadata": {
-      "score": "655",
-      "author": "prototo3",
-      "commentCount": "217"
-    },
-    "FetchedAt": "2026-12-29T01:24:05.0126626+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:51095595"
     },
     "Type": 1,
@@ -73,66 +28,6 @@
       "commentCount": "78"
     },
     "FetchedAt": "2026-12-29T01:24:05.1332229+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51090336"
-    },
-    "Type": 1,
-    "Title": "Claymation with Three.js",
-    "Url": "https://github.com/fournarin/claymation",
-    "Description": "Claymation with Three.js",
-    "Metadata": {
-      "score": "583",
-      "author": "_doctor_love",
-      "commentCount": "101"
-    },
-    "FetchedAt": "2026-12-29T01:24:05.1924099+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51092981"
-    },
-    "Type": 1,
-    "Title": "What will enter the public domain in 2027?",
-    "Url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-    "Description": "What will enter the public domain in 2027?",
-    "Metadata": {
-      "score": "275",
-      "author": "ChrisArchitect",
-      "commentCount": "81"
-    },
-    "FetchedAt": "2026-12-29T01:24:05.2517907+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51090466"
-    },
-    "Type": 1,
-    "Title": "Major breach of Ansible\u0027s official registry",
-    "Url": "https://lava.security/blog/ansible-galaxy-compromise",
-    "Description": "Major breach of Ansible\u0027s official registry",
-    "Metadata": {
-      "score": "431",
-      "author": "geerlingguy",
-      "commentCount": "99"
-    },
-    "FetchedAt": "2026-12-29T01:24:05.3111676+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51093131"
-    },
-    "Type": 1,
-    "Title": "The Mind of a DeepSeek Engineer",
-    "Url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-    "Description": "The Mind of a DeepSeek Engineer",
-    "Metadata": {
-      "score": "270",
-      "author": "airhangerf15",
-      "commentCount": "148"
-    },
-    "FetchedAt": "2026-12-29T01:24:05.3722727+00:00"
   },
   {
     "ExternalId": {
@@ -193,51 +88,6 @@
       "commentCount": "139"
     },
     "FetchedAt": "2026-12-29T01:24:05.6209957+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51095312"
-    },
-    "Type": 1,
-    "Title": "The recovery of the Morris Worm\u0027s original source code, after 38 years",
-    "Url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-    "Description": "The recovery of the Morris Worm\u0027s original source code, after 38 years",
-    "Metadata": {
-      "score": "63",
-      "author": "WaluigiBSOD",
-      "commentCount": "14"
-    },
-    "FetchedAt": "2026-12-29T01:24:05.6996823+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51069475"
-    },
-    "Type": 1,
-    "Title": "Lockfree Programming: A Mental Model",
-    "Url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-    "Description": "Lockfree Programming: A Mental Model",
-    "Metadata": {
-      "score": "31",
-      "author": "ibobev",
-      "commentCount": "4"
-    },
-    "FetchedAt": "2026-12-29T01:24:05.7602551+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51092939"
-    },
-    "Type": 1,
-    "Title": "Mosquito biting preferences at a large music festival",
-    "Url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-    "Description": "Mosquito biting preferences at a large music festival",
-    "Metadata": {
-      "score": "113",
-      "author": "bookofjoe",
-      "commentCount": "65"
-    },
-    "FetchedAt": "2026-12-29T01:24:05.8199778+00:00"
   },
   {
     "ExternalId": {
@@ -448,5 +298,455 @@
       "commentCount": "0"
     },
     "FetchedAt": "2026-12-29T01:24:07.6649551+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51102198"
+    },
+    "Type": 1,
+    "Title": "Sony updates PlayStation privacy policy with AI rules users can\u0027t opt out of",
+    "Url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "Description": "Sony updates PlayStation privacy policy with AI rules users can\u0027t opt out of",
+    "Metadata": {
+      "score": "299",
+      "author": "g0xA52A2A",
+      "commentCount": "171"
+    },
+    "FetchedAt": "2026-12-29T14:19:22.4712051+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51103319"
+    },
+    "Type": 1,
+    "Title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+    "Url": "https://github.com/constantterm/gln/tree/main",
+    "Description": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+    "Metadata": {
+      "score": "31",
+      "author": "hedgehog0",
+      "commentCount": "5"
+    },
+    "FetchedAt": "2026-12-29T14:19:22.5382459+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51101836"
+    },
+    "Type": 1,
+    "Title": "Those times the US military tried to shoot down the planet Venus",
+    "Url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+    "Description": "Those times the US military tried to shoot down the planet Venus",
+    "Metadata": {
+      "score": "127",
+      "author": "vincengomes",
+      "commentCount": "36"
+    },
+    "FetchedAt": "2026-12-29T14:19:22.5891072+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51063549"
+    },
+    "Type": 1,
+    "Title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+    "Url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "Description": "Taming Reward Seeking in Inkling 2 Small and Mini",
+    "Metadata": {
+      "score": "57",
+      "author": "tosh",
+      "commentCount": "5"
+    },
+    "FetchedAt": "2026-12-29T14:19:22.6375932+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51097445"
+    },
+    "Type": 1,
+    "Title": "Removing a fraud prevention test from Claude",
+    "Url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "Description": "Removing a fraud prevention test from Claude",
+    "Metadata": {
+      "score": "887",
+      "author": "matthieu_bl",
+      "commentCount": "638"
+    },
+    "FetchedAt": "2026-12-29T14:19:22.6849592+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51102377"
+    },
+    "Type": 1,
+    "Title": "Langlands reciprocity for GL\u2099 over number fields and Grand Riemann Hypothesis",
+    "Url": "https://github.com/constantterm/gln",
+    "Description": "Langlands reciprocity for GL\u2099 over number fields and Grand Riemann Hypothesis",
+    "Metadata": {
+      "score": "47",
+      "author": "eab-",
+      "commentCount": "10"
+    },
+    "FetchedAt": "2026-12-29T14:19:22.7304173+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51101985"
+    },
+    "Type": 1,
+    "Title": "Anthropic removes Claude feature that silently scanned your devices",
+    "Url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "Description": "Anthropic removes Claude feature that silently scanned your devices",
+    "Metadata": {
+      "score": "237",
+      "author": "frabjoused",
+      "commentCount": "85"
+    },
+    "FetchedAt": "2026-12-29T14:19:22.775337+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51097527"
+    },
+    "Type": 1,
+    "Title": "OpenRouter for Uncensored Models",
+    "Url": "https://openuncensored.com",
+    "Description": "OpenRouter for Uncensored Models",
+    "Metadata": {
+      "score": "505",
+      "author": "mmh0000",
+      "commentCount": "175"
+    },
+    "FetchedAt": "2026-12-29T14:19:22.8210036+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51046697"
+    },
+    "Type": 1,
+    "Title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+    "Url": "https://github.com/ReBIOS-Project/ReBIOS",
+    "Description": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+    "Metadata": {
+      "score": "49",
+      "author": "userbinator",
+      "commentCount": "7"
+    },
+    "FetchedAt": "2026-12-29T14:19:22.8668238+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51093131"
+    },
+    "Type": 1,
+    "Title": "The Mind of a DeepSeek Engineer",
+    "Url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "Description": "The Mind of a DeepSeek Engineer",
+    "Metadata": {
+      "score": "763",
+      "author": "airhangerf15",
+      "commentCount": "350"
+    },
+    "FetchedAt": "2026-12-29T14:19:22.912129+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51090336"
+    },
+    "Type": 1,
+    "Title": "Claymation with Three.js",
+    "Url": "https://github.com/fournarin/claymation",
+    "Description": "Claymation with Three.js",
+    "Metadata": {
+      "score": "909",
+      "author": "_doctor_love",
+      "commentCount": "153"
+    },
+    "FetchedAt": "2026-12-29T14:19:22.9574672+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51092981"
+    },
+    "Type": 1,
+    "Title": "What will enter the public domain in 2027?",
+    "Url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "Description": "What will enter the public domain in 2027?",
+    "Metadata": {
+      "score": "527",
+      "author": "ChrisArchitect",
+      "commentCount": "193"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.0064369+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51095312"
+    },
+    "Type": 1,
+    "Title": "The recovery of the Morris Worm\u0027s original source code, after 38 years",
+    "Url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "Description": "The recovery of the Morris Worm\u0027s original source code, after 38 years",
+    "Metadata": {
+      "score": "296",
+      "author": "WaluigiBSOD",
+      "commentCount": "59"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.0511496+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51090466"
+    },
+    "Type": 1,
+    "Title": "Major breach of Ansible\u0027s official registry",
+    "Url": "https://lava.security/blog/ansible-galaxy-compromise",
+    "Description": "Major breach of Ansible\u0027s official registry",
+    "Metadata": {
+      "score": "622",
+      "author": "geerlingguy",
+      "commentCount": "176"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.0967854+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51097400"
+    },
+    "Type": 1,
+    "Title": "Humane",
+    "Url": "https://www.yanirnulman.com/humane",
+    "Description": "Humane",
+    "Metadata": {
+      "score": "281",
+      "author": "jxmorris12",
+      "commentCount": "105"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.1529049+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51085018"
+    },
+    "Type": 1,
+    "Title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+    "Url": "https://iamtechartist.com/medical-imaging/",
+    "Description": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+    "Metadata": {
+      "score": "67",
+      "author": "Diraan",
+      "commentCount": "32"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.2198938+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51093837"
+    },
+    "Type": 1,
+    "Title": "Time to DeClaude",
+    "Url": "https://de-claude.net/",
+    "Description": "Time to DeClaude",
+    "Metadata": {
+      "score": "1882",
+      "author": "hdjY28",
+      "commentCount": "468"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.2800994+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51098599"
+    },
+    "Type": 1,
+    "Title": "Gratitude in the Time of Private Equity",
+    "Url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+    "Description": "Gratitude in the Time of Private Equity",
+    "Metadata": {
+      "score": "126",
+      "author": "zdw",
+      "commentCount": "54"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.3299294+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51063393"
+    },
+    "Type": 1,
+    "Title": "Orbit verticality and size as predictors of vertical pupils in nocturnal mammals",
+    "Url": "https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of",
+    "Description": "Orbit verticality and size as predictors of vertical pupils in nocturnal mammals",
+    "Metadata": {
+      "score": "4",
+      "author": "zdw",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.3778565+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51071582"
+    },
+    "Type": 1,
+    "Title": "NetBSD: The operating system that refuses to retire",
+    "Url": "https://yespress.io/netbsd",
+    "Description": "NetBSD: The operating system that refuses to retire",
+    "Metadata": {
+      "score": "128",
+      "author": "jaypatelani",
+      "commentCount": "74"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.4226955+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51093851"
+    },
+    "Type": 1,
+    "Title": "Check if Claude Desktop\u0027s hidden device check ran on your computer",
+    "Url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "Description": "Check if Claude Desktop\u0027s hidden device check ran on your computer",
+    "Metadata": {
+      "score": "1043",
+      "author": "prototo3",
+      "commentCount": "348"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.4762582+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51087520"
+    },
+    "Type": 1,
+    "Title": "ESPC386: An ESP32-Powered PC Emulator",
+    "Url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
+    "Description": "ESPC386: An ESP32-Powered PC Emulator",
+    "Metadata": {
+      "score": "52",
+      "author": "shuss",
+      "commentCount": "15"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.5222171+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51086682"
+    },
+    "Type": 1,
+    "Title": "Sinclair\u0027s Mysterious Japanese Laptop",
+    "Url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
+    "Description": "Sinclair\u0027s Mysterious Japanese Laptop",
+    "Metadata": {
+      "score": "45",
+      "author": "rbanffy",
+      "commentCount": "12"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.568998+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51093501"
+    },
+    "Type": 1,
+    "Title": "Linux man-pages are no longer maintained due to lack of funding",
+    "Url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "Description": "Linux man-pages are no longer maintained due to lack of funding",
+    "Metadata": {
+      "score": "913",
+      "author": "LawnGnome",
+      "commentCount": "409"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.6145858+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51099356"
+    },
+    "Type": 1,
+    "Title": "rm -rf /usr (2011)",
+    "Url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+    "Description": "rm -rf /usr (2011)",
+    "Metadata": {
+      "score": "127",
+      "author": "frostbyte64",
+      "commentCount": "59"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.6602929+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51084377"
+    },
+    "Type": 1,
+    "Title": "Milk and Cookies: An Abstract Algebra",
+    "Url": "https://xorvoid.com/milk_and_cookies.html",
+    "Description": "Milk and Cookies: An Abstract Algebra",
+    "Metadata": {
+      "score": "56",
+      "author": "oersted",
+      "commentCount": "4"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.7060797+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51079151"
+    },
+    "Type": 1,
+    "Title": "Show HN: gpucc \u2013 An experimental fully GPU-based C compiler",
+    "Url": "https://github.com/kklemon/gpucc",
+    "Description": "Show HN: gpucc \u2013 An experimental fully GPU-based C compiler",
+    "Metadata": {
+      "score": "90",
+      "author": "kklemon",
+      "commentCount": "46"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.7521119+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51092939"
+    },
+    "Type": 1,
+    "Title": "Mosquito biting preferences at a large music festival",
+    "Url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+    "Description": "Mosquito biting preferences at a large music festival",
+    "Metadata": {
+      "score": "225",
+      "author": "bookofjoe",
+      "commentCount": "124"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.7982335+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51069475"
+    },
+    "Type": 1,
+    "Title": "Lockfree Programming: A Mental Model",
+    "Url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+    "Description": "Lockfree Programming: A Mental Model",
+    "Metadata": {
+      "score": "185",
+      "author": "ibobev",
+      "commentCount": "53"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.8437484+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51099304"
+    },
+    "Type": 1,
+    "Title": "32Silicon \u2013 Run 32-bit Mac apps on Apple Silicon without Rosetta",
+    "Url": "https://github.com/JacksonDam/32Silicon",
+    "Description": "32Silicon \u2013 Run 32-bit Mac apps on Apple Silicon without Rosetta",
+    "Metadata": {
+      "score": "52",
+      "author": "Diraan",
+      "commentCount": "16"
+    },
+    "FetchedAt": "2026-12-29T14:19:23.8888792+00:00"
   }
 ]

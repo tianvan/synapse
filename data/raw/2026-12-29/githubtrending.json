@@ -1,73 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "github:0x0funky/agent-sprite-forge"
-    },
-    "Type": 0,
-    "Title": "0x0funky/agent-sprite-forge",
-    "Url": "https://github.com/0x0funky/agent-sprite-forge",
-    "Description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "Metadata": {
-      "owner": "0x0funky",
-      "repo": "agent-sprite-forge",
-      "language": "Python",
-      "stars": "1,492",
-      "topics": "agent-skills, antigravity, claude-code, codex, gemini, grok, grok-build, pixel-art, sprite-generator"
-    },
-    "FetchedAt": "2026-12-29T01:24:01.0251188+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:Thysrael/Horizon"
-    },
-    "Type": 0,
-    "Title": "Thysrael/Horizon",
-    "Url": "https://github.com/Thysrael/Horizon",
-    "Description": "\uD83D\uDCE1 Your personal AI news radar. Less noise, more signal. | \u7528 AI \u6784\u5EFA\u4F60\u4E13\u5C5E\u7684\u65B0\u95FB\u96F7\u8FBE",
-    "Metadata": {
-      "owner": "Thysrael",
-      "repo": "Horizon",
-      "language": "Python",
-      "stars": "1,853",
-      "topics": "aggregator, feishu-bot, llm, mcp, news, openclaw, personal-assistant, python, webhook"
-    },
-    "FetchedAt": "2026-12-29T01:24:01.3212625+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:thisnick/agent-wechat"
-    },
-    "Type": 0,
-    "Title": "thisnick/agent-wechat",
-    "Url": "https://github.com/thisnick/agent-wechat",
-    "Description": "Open source WeChat client alternative for desktop, CLI, API \u0026 AI agents (OpenClaw) \u00B7 \u5F00\u6E90\u5FAE\u4FE1\u5BA2\u6237\u7AEF",
-    "Metadata": {
-      "owner": "thisnick",
-      "repo": "agent-wechat",
-      "language": "Rust",
-      "stars": "841"
-    },
-    "FetchedAt": "2026-12-29T01:24:01.6048934+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:BitterSecurity/Decepticon"
-    },
-    "Type": 0,
-    "Title": "BitterSecurity/Decepticon",
-    "Url": "https://github.com/BitterSecurity/Decepticon",
-    "Description": "Autonomous Hacking Agent for Red Team",
-    "Metadata": {
-      "owner": "BitterSecurity",
-      "repo": "Decepticon",
-      "language": "Python",
-      "stars": "1,546",
-      "topics": "agent, ai, ai-penetration-testing, aof, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting"
-    },
-    "FetchedAt": "2026-12-29T01:24:01.8422744+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:NVIDIA/warp"
     },
     "Type": 0,
@@ -136,23 +69,6 @@
   },
   {
     "ExternalId": {
-      "Value": "github:Panniantong/Agent-Reach"
-    },
-    "Type": 0,
-    "Title": "Panniantong/Agent-Reach",
-    "Url": "https://github.com/Panniantong/Agent-Reach",
-    "Description": "Give your AI agent eyes to see the entire internet. Read \u0026 search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
-    "Metadata": {
-      "owner": "Panniantong",
-      "repo": "Agent-Reach",
-      "language": "Python",
-      "stars": "2,232",
-      "topics": "agent-infrastructure, ai-agent, ai-search, automation, bilibili, claude-code, cli, cursor, free-api, llm-tools, mcp, python, reddit-scraper, twitter-scraper, web-scraper, xiaohongshu, youtube-transcript"
-    },
-    "FetchedAt": "2026-12-29T01:24:03.7102854+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:opendatalab/MinerU"
     },
     "Type": 0,
@@ -184,5 +100,174 @@
       "topics": "agent-skill, agent-skills, ai-agents, ai-content, ai-marketing, anthropic, awesome-claude, claude-code, claude-skills, content-creation, content-engineering, linkedin, linkedin-automation, linkedin-engineering, llm-tools, openclaw-skill, personal-branding, prompt-engineering, skill-md, social-media-automation"
     },
     "FetchedAt": "2026-12-29T01:24:04.3240515+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:0x0funky/agent-sprite-forge"
+    },
+    "Type": 0,
+    "Title": "0x0funky/agent-sprite-forge",
+    "Url": "https://github.com/0x0funky/agent-sprite-forge",
+    "Description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "Metadata": {
+      "owner": "0x0funky",
+      "repo": "agent-sprite-forge",
+      "language": "Python",
+      "stars": "2,028",
+      "topics": "agent-skills, antigravity, claude-code, codex, gemini, grok, grok-build, pixel-art, sprite-generator"
+    },
+    "FetchedAt": "2026-12-29T14:19:18.3201583+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:BitterSecurity/Decepticon"
+    },
+    "Type": 0,
+    "Title": "BitterSecurity/Decepticon",
+    "Url": "https://github.com/BitterSecurity/Decepticon",
+    "Description": "Autonomous Hacking Agent for Red Team",
+    "Metadata": {
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "language": "Python",
+      "stars": "2,514",
+      "topics": "agent, ai, ai-penetration-testing, aof, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting"
+    },
+    "FetchedAt": "2026-12-29T14:19:18.6991517+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:Thysrael/Horizon"
+    },
+    "Type": 0,
+    "Title": "Thysrael/Horizon",
+    "Url": "https://github.com/Thysrael/Horizon",
+    "Description": "\uD83D\uDCE1 Your personal AI news radar. Less noise, more signal. | \u7528 AI \u6784\u5EFA\u4F60\u4E13\u5C5E\u7684\u65B0\u95FB\u96F7\u8FBE",
+    "Metadata": {
+      "owner": "Thysrael",
+      "repo": "Horizon",
+      "language": "Python",
+      "stars": "1,223",
+      "topics": "aggregator, feishu-bot, llm, mcp, news, openclaw, personal-assistant, python, webhook"
+    },
+    "FetchedAt": "2026-12-29T14:19:18.9720682+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:thisnick/agent-wechat"
+    },
+    "Type": 0,
+    "Title": "thisnick/agent-wechat",
+    "Url": "https://github.com/thisnick/agent-wechat",
+    "Description": "Open source WeChat client alternative for desktop, CLI, API \u0026 AI agents (OpenClaw) \u00B7 \u5F00\u6E90\u5FAE\u4FE1\u5BA2\u6237\u7AEF",
+    "Metadata": {
+      "owner": "thisnick",
+      "repo": "agent-wechat",
+      "language": "Rust",
+      "stars": "1,875"
+    },
+    "FetchedAt": "2026-12-29T14:19:19.3214611+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:shinyobjectz/raea"
+    },
+    "Type": 0,
+    "Title": "shinyobjectz/raea",
+    "Url": "https://github.com/shinyobjectz/raea",
+    "Description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust \u002B Bevy, macOS, Linux and Windows.",
+    "Metadata": {
+      "owner": "shinyobjectz",
+      "repo": "raea",
+      "language": "TypeScript",
+      "stars": "222",
+      "topics": "3d, agent-skills, ai-agents, ai-video, bevy, claude-code, game-engine, gpu, linux, macos, motion-design, motion-graphics, react, rust, typescript, video-editing, video-rendering, wgpu, windows"
+    },
+    "FetchedAt": "2026-12-29T14:19:19.5833813+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:infiniflow/ragflow"
+    },
+    "Type": 0,
+    "Title": "infiniflow/ragflow",
+    "Url": "https://github.com/infiniflow/ragflow",
+    "Description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "Metadata": {
+      "owner": "infiniflow",
+      "repo": "ragflow",
+      "language": "Go",
+      "stars": "273",
+      "topics": "agent-harness, agent-native-database, agentic-ai, agentic-retrieval, agentic-search, ai, ai-agents, context-engine, context-engineering, context-management, harness-engineering, knowledge-compilation, rag, retrieval-augmented-generation, retrieval-harness, search-harness"
+    },
+    "FetchedAt": "2026-12-29T14:19:19.8572843+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:Panniantong/Agent-Reach"
+    },
+    "Type": 0,
+    "Title": "Panniantong/Agent-Reach",
+    "Url": "https://github.com/Panniantong/Agent-Reach",
+    "Description": "Give your AI agent eyes to see the entire internet. Read \u0026 search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
+    "Metadata": {
+      "owner": "Panniantong",
+      "repo": "Agent-Reach",
+      "language": "Python",
+      "stars": "1,682",
+      "topics": "agent-infrastructure, ai-agent, ai-search, automation, bilibili, claude-code, cli, cursor, free-api, llm-tools, mcp, python, reddit-scraper, twitter-scraper, web-scraper, xiaohongshu, youtube-transcript"
+    },
+    "FetchedAt": "2026-12-29T14:19:20.267125+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:pbakaus/impeccable"
+    },
+    "Type": 0,
+    "Title": "pbakaus/impeccable",
+    "Url": "https://github.com/pbakaus/impeccable",
+    "Description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "Metadata": {
+      "owner": "pbakaus",
+      "repo": "impeccable",
+      "language": "Rust",
+      "stars": "528",
+      "topics": "agent-skills, ai, anti-slop, design, slop"
+    },
+    "FetchedAt": "2026-12-29T14:19:20.7229072+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:HeyPuter/everything"
+    },
+    "Type": 0,
+    "Title": "HeyPuter/everything",
+    "Url": "https://github.com/HeyPuter/everything",
+    "Description": "We\u0027re rebuilding and open-sourcing the world\u2019s software from scratch.",
+    "Metadata": {
+      "owner": "HeyPuter",
+      "repo": "everything",
+      "language": "JavaScript",
+      "stars": "2,380",
+      "topics": "adobe, cad, microsoft, office, photoshop, saas, spreadsheet"
+    },
+    "FetchedAt": "2026-12-29T14:19:20.9745667+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:NousResearch/hermes-agent"
+    },
+    "Type": 0,
+    "Title": "NousResearch/hermes-agent",
+    "Url": "https://github.com/NousResearch/hermes-agent",
+    "Description": "The agent that grows with you",
+    "Metadata": {
+      "owner": "NousResearch",
+      "repo": "hermes-agent",
+      "language": "Python",
+      "stars": "365",
+      "topics": "ai, ai-agent, ai-agents, anthropic, chatgpt, claude, claude-code, codex, hermes, hermes-agent, llm, nous-research, openai"
+    },
+    "FetchedAt": "2026-12-29T14:19:21.7922127+00:00"
   }
 ]
