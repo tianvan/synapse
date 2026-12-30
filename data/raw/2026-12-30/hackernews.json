@@ -196,21 +196,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:51090202"
-    },
-    "Type": 1,
-    "Title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-    "Url": "https://news.ycombinator.com/item?id=51090202",
-    "Description": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.\u003Cp\u003EBefore you can even see a question, the app blocks you from continuing unless you grant:\u003Cp\u003E- Screen Recording\n- Accessibility\n- Full Disk Access\u003Cp\u003EOn macOS, Full Disk Access isn\u0026#x27;t a narrow \u0026quot;check system security settings\u0026quot; toggle it\u0026#x27;s a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank\u0026#x27;s own \u0026quot;Desktop App",
-    "Metadata": {
-      "score": "491",
-      "author": "amarlearning",
-      "commentCount": "331"
-    },
-    "FetchedAt": "2026-12-30T13:28:54.3256047+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:51109070"
     },
     "Type": 1,
@@ -238,21 +223,6 @@
       "commentCount": "26"
     },
     "FetchedAt": "2026-12-30T13:28:54.4453831+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51117176"
-    },
-    "Type": 1,
-    "Title": "Show HN: Websites that closed for the holidays for security reasons",
-    "Url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-    "Description": "Show HN: Websites that closed for the holidays for security reasons",
-    "Metadata": {
-      "score": "103",
-      "author": "hubraumhugo",
-      "commentCount": "67"
-    },
-    "FetchedAt": "2026-12-30T13:28:54.5042905+00:00"
   },
   {
     "ExternalId": {
@@ -403,21 +373,6 @@
       "commentCount": "201"
     },
     "FetchedAt": "2026-12-30T13:28:55.1069286+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51076195"
-    },
-    "Type": 1,
-    "Title": "ARMing Java: digging into an obscure hardware JVM",
-    "Url": "https://fractalfir.github.io/generated_html/jazelle.html",
-    "Description": "ARMing Java: digging into an obscure hardware JVM",
-    "Metadata": {
-      "score": "48",
-      "author": "mands",
-      "commentCount": "9"
-    },
-    "FetchedAt": "2026-12-30T13:28:55.1659418+00:00"
   },
   {
     "ExternalId": {
@@ -643,5 +598,455 @@
       "commentCount": "6"
     },
     "FetchedAt": "2026-12-30T13:28:56.0823537+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51125724"
+    },
+    "Type": 1,
+    "Title": "NIST \u2013 Cryptographic Algorithm Transitions",
+    "Url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "Description": "NIST \u2013 Cryptographic Algorithm Transitions",
+    "Metadata": {
+      "score": "41",
+      "author": "jacobedawson",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-12-30T23:08:36.7562337+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51120999"
+    },
+    "Type": 1,
+    "Title": "Ladybird is now available for Windows",
+    "Url": "https://ladybird.org/posts/windows-alpha/",
+    "Description": "Ladybird is now available for Windows",
+    "Metadata": {
+      "score": "804",
+      "author": "frabjoused",
+      "commentCount": "396"
+    },
+    "FetchedAt": "2026-12-30T23:08:36.7983141+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51125003"
+    },
+    "Type": 1,
+    "Title": "Cryptography\u0027s Main-Character-Syndrome Problem",
+    "Url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "Description": "Cryptography\u0027s Main-Character-Syndrome Problem",
+    "Metadata": {
+      "score": "72",
+      "author": "upofadown",
+      "commentCount": "8"
+    },
+    "FetchedAt": "2026-12-30T23:08:36.8404616+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51120884"
+    },
+    "Type": 1,
+    "Title": "How LLMs work, an intuitive and visual guide",
+    "Url": "https://www.jonathanlhuang.com/llms/",
+    "Description": "How LLMs work, an intuitive and visual guide",
+    "Metadata": {
+      "score": "607",
+      "author": "jonathanhuang",
+      "commentCount": "126"
+    },
+    "FetchedAt": "2026-12-30T23:08:36.884619+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51125212"
+    },
+    "Type": 1,
+    "Title": "BBB(3, 3) \u003E 10 \u2191\u2191\u2191 3",
+    "Url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "Description": "BBB(3, 3) \u003E 10 \u2191\u2191\u2191 3",
+    "Metadata": {
+      "score": "30",
+      "author": "nickdrozd",
+      "commentCount": "4"
+    },
+    "FetchedAt": "2026-12-30T23:08:36.9269358+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51123718"
+    },
+    "Type": 1,
+    "Title": "RSS is the best social media network/platform/protocol, here\u0027s why",
+    "Url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "Description": "RSS is the best social media network/platform/protocol, here\u0027s why",
+    "Metadata": {
+      "score": "245",
+      "author": "speckx",
+      "commentCount": "85"
+    },
+    "FetchedAt": "2026-12-30T23:08:36.9696576+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51121362"
+    },
+    "Type": 1,
+    "Title": "Down the USB-C rabbit hole",
+    "Url": "https://chuck.is/usb-c/",
+    "Description": "Down the USB-C rabbit hole",
+    "Metadata": {
+      "score": "264",
+      "author": "speckx",
+      "commentCount": "160"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.012617+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51120843"
+    },
+    "Type": 1,
+    "Title": "Shrooms.md \u2013 recreational drugs for your agent",
+    "Url": "https://github.com/xraymemory/shrooms.md",
+    "Description": "Shrooms.md \u2013 recreational drugs for your agent",
+    "Metadata": {
+      "score": "328",
+      "author": "idempotent_",
+      "commentCount": "111"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.0546541+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51125217"
+    },
+    "Type": 1,
+    "Title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "Url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "Description": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "Metadata": {
+      "score": "73",
+      "author": "ledoge",
+      "commentCount": "17"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.0969239+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51125868"
+    },
+    "Type": 1,
+    "Title": "How to Install Anubis on SteamOS",
+    "Url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+    "Description": "How to Install Anubis on SteamOS",
+    "Metadata": {
+      "score": "4",
+      "author": "xena",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.1392204+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51123381"
+    },
+    "Type": 1,
+    "Title": "Terminal Graphics Kit",
+    "Url": "https://www.tgk.dev/",
+    "Description": "Terminal Graphics Kit",
+    "Metadata": {
+      "score": "62",
+      "author": "Rezo",
+      "commentCount": "32"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.1816934+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51123175"
+    },
+    "Type": 1,
+    "Title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+    "Url": "https://massr.net/maths/two-synthetic-rh/",
+    "Description": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+    "Metadata": {
+      "score": "71",
+      "author": "Immediate-Paper",
+      "commentCount": "49"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.2255678+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51122861"
+    },
+    "Type": 1,
+    "Title": "My Dinner with Rasputin (1924)",
+    "Url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+    "Description": "My Dinner with Rasputin (1924)",
+    "Metadata": {
+      "score": "44",
+      "author": "firefax",
+      "commentCount": "15"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.2681335+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51122943"
+    },
+    "Type": 1,
+    "Title": "Past Imperfect: The art of telling the full story",
+    "Url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+    "Description": "Past Imperfect: The art of telling the full story",
+    "Metadata": {
+      "score": "32",
+      "author": "NaOH",
+      "commentCount": "5"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.3111706+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51125566"
+    },
+    "Type": 1,
+    "Title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+    "Url": "https://arxiv.org/abs/2612.40127",
+    "Description": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+    "Metadata": {
+      "score": "8",
+      "author": "stinger",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.3544457+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51117176"
+    },
+    "Type": 1,
+    "Title": "A list of websites that are closed for the holidays",
+    "Url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "Description": "A list of websites that are closed for the holidays",
+    "Metadata": {
+      "score": "360",
+      "author": "hubraumhugo",
+      "commentCount": "212"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.3975554+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51076195"
+    },
+    "Type": 1,
+    "Title": "ARMing Java: digging into an obscure hardware JVM",
+    "Url": "https://fractalfir.github.io/generated_html/jazelle.html",
+    "Description": "ARMing Java: digging into an obscure hardware JVM",
+    "Metadata": {
+      "score": "153",
+      "author": "mands",
+      "commentCount": "53"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.441812+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51122864"
+    },
+    "Type": 1,
+    "Title": "Show HN: Strict \u2013 Peer-to-peer Mac screen sharing powered by Tailscale",
+    "Url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+    "Description": "Show HN: Strict \u2013 Peer-to-peer Mac screen sharing powered by Tailscale",
+    "Metadata": {
+      "score": "45",
+      "author": "jjeremycai",
+      "commentCount": "21"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.4866644+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51119282"
+    },
+    "Type": 1,
+    "Title": "Debunking the cats vs. snakes response time myth",
+    "Url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+    "Description": "Debunking the cats vs. snakes response time myth",
+    "Metadata": {
+      "score": "95",
+      "author": "pombo",
+      "commentCount": "73"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.5358869+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51102497"
+    },
+    "Type": 1,
+    "Title": "Why Copenhagen is the coolest place to knit",
+    "Url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;qGfEX\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;qGfEX\u003C/a\u003E, \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;unwall.app\u0026#x2F;www.ft.com\u0026#x2F;content\u0026#x2F;6ebd4c64-5dfc-4386-baca-1c495d3d1027\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;unwall.app\u0026#x2F;www.ft.com\u0026#x2F;content\u0026#x2F;6ebd4c64-5dfc-4386-bac...\u003C/a\u003E",
+    "Metadata": {
+      "score": "21",
+      "author": "lexoj",
+      "commentCount": "18"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.5780189+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51095175"
+    },
+    "Type": 1,
+    "Title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+    "Url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+    "Description": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+    "Metadata": {
+      "score": "6",
+      "author": "dverlaeckt80",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.6203345+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51115743"
+    },
+    "Type": 1,
+    "Title": "Surging electricity investment is transforming life in the global south",
+    "Url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;unwall.app\u0026#x2F;www.economist.com\u0026#x2F;business\u0026#x2F;2026\u0026#x2F;12\u0026#x2F;29\u0026#x2F;surging-electricity-investment-is-transforming-life-in-the-global-south\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;unwall.app\u0026#x2F;www.economist.com\u0026#x2F;business\u0026#x2F;2026\u0026#x2F;12\u0026#x2F;29\u0026#x2F;sur...\u003C/a\u003E",
+    "Metadata": {
+      "score": "95",
+      "author": "andsoitis",
+      "commentCount": "143"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.6634519+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51090202"
+    },
+    "Type": 1,
+    "Title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+    "Url": "https://news.ycombinator.com/item?id=51090202",
+    "Description": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.\u003Cp\u003EBefore you can even see a question, the app blocks you from continuing unless you grant:\u003Cp\u003E- Screen Recording\n- Accessibility\n- Full Disk Access\u003Cp\u003EOn macOS, Full Disk Access isn\u0026#x27;t a narrow \u0026quot;check system security settings\u0026quot; toggle it\u0026#x27;s a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank\u0026#x27;s own \u0026quot;Desktop App",
+    "Metadata": {
+      "score": "1067",
+      "author": "amarlearning",
+      "commentCount": "715"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.7066231+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51125610"
+    },
+    "Type": 1,
+    "Title": "Running Windows NT on a PlayStation 2",
+    "Url": "https://rgsilva.com/blog/ps2-nt/",
+    "Description": "Running Windows NT on a PlayStation 2",
+    "Metadata": {
+      "score": "4",
+      "author": "zdw",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.7501469+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51097477"
+    },
+    "Type": 1,
+    "Title": "Why you can\u0027t have more than 2,322,868 similarly\u2010named files in a Windows dir",
+    "Url": "https://dreamstation.systems/personal/win83names.html",
+    "Description": "Why you can\u0027t have more than 2,322,868 similarly\u2010named files in a Windows dir",
+    "Metadata": {
+      "score": "67",
+      "author": "robinpie",
+      "commentCount": "21"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.793483+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51118740"
+    },
+    "Type": 1,
+    "Title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+    "Url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+    "Description": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+    "Metadata": {
+      "score": "168",
+      "author": "ryan-c",
+      "commentCount": "49"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.8353715+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51121469"
+    },
+    "Type": 1,
+    "Title": "Withings\u0027 reverses banning GrapheneOS after pressure",
+    "Url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+    "Description": "Withings\u0027 reverses banning GrapheneOS after pressure",
+    "Metadata": {
+      "score": "203",
+      "author": "privacyishuman",
+      "commentCount": "54"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.8773644+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51119124"
+    },
+    "Type": 1,
+    "Title": "\u0027I\u0027d like to speak to a human.\u0027 In California, that will soon be a right",
+    "Url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+    "Description": "\u0027I\u0027d like to speak to a human.\u0027 In California, that will soon be a right",
+    "Metadata": {
+      "score": "489",
+      "author": "cainxinth",
+      "commentCount": "265"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.9204607+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51077779"
+    },
+    "Type": 1,
+    "Title": "A rare portrait of the newsroom on the night the Titanic sank",
+    "Url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;unwall.app\u0026#x2F;www.nytimes.com\u0026#x2F;interactive\u0026#x2F;2026\u0026#x2F;12\u0026#x2F;09\u0026#x2F;world\u0026#x2F;titanic-sinking-news-coverage-1912.html\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;unwall.app\u0026#x2F;www.nytimes.com\u0026#x2F;interactive\u0026#x2F;2026\u0026#x2F;12\u0026#x2F;09\u0026#x2F;wo...\u003C/a\u003E",
+    "Metadata": {
+      "score": "162",
+      "author": "bookofjoe",
+      "commentCount": "109"
+    },
+    "FetchedAt": "2026-12-30T23:08:37.9627615+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51122670"
+    },
+    "Type": 1,
+    "Title": "Ask HN: Which Linux distros are your favs?",
+    "Url": "https://news.ycombinator.com/item?id=51122670",
+    "Description": "Personally, I\u0026#x27;ve only used cachyos and linux mint, but both of them have been very useful to me. I\u0026#x27;m planning to try Arch too, what ones would you guys recommend?",
+    "Metadata": {
+      "score": "51",
+      "author": "herokaizer",
+      "commentCount": "91"
+    },
+    "FetchedAt": "2026-12-30T23:08:38.0061029+00:00"
   }
 ]

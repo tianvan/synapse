@@ -81,7 +81,7 @@
       "language": "TypeScript",
       "stars": "2,631"
     },
-    "FetchedAt": "2026-12-30T13:28:50.7609646+00:00"
+    "FetchedAt": "2026-12-30T23:08:33.7318835+00:00"
   },
   {
     "ExternalId": {
@@ -98,7 +98,7 @@
       "stars": "2,252",
       "topics": "agent-skills, antigravity, claude-code, codex, gemini, grok, grok-build, pixel-art, sprite-generator"
     },
-    "FetchedAt": "2026-12-30T13:28:51.1402894+00:00"
+    "FetchedAt": "2026-12-30T23:08:34.0769407+00:00"
   },
   {
     "ExternalId": {
@@ -112,10 +112,10 @@
       "owner": "OpenBMB",
       "repo": "VoxCPM",
       "language": "Python",
-      "stars": "864",
+      "stars": "487",
       "topics": "audio, deeplearning, minicpm, multilingual, python, pytorch, speech, speech-synthesis, text-to-speech, tts, tts-model, voice-cloning, voice-design, voxcpm"
     },
-    "FetchedAt": "2026-12-30T13:28:51.3407359+00:00"
+    "FetchedAt": "2026-12-30T23:08:34.2691187+00:00"
   },
   {
     "ExternalId": {
@@ -132,7 +132,7 @@
       "stars": "1,077",
       "topics": "agent-skills, ai, anti-slop, design, slop"
     },
-    "FetchedAt": "2026-12-30T13:28:51.6351438+00:00"
+    "FetchedAt": "2026-12-30T23:08:34.4504634+00:00"
   },
   {
     "ExternalId": {
@@ -149,7 +149,7 @@
       "stars": "2,028",
       "topics": "agent, ai, ai-penetration-testing, aof, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting"
     },
-    "FetchedAt": "2026-12-30T13:28:51.8330806+00:00"
+    "FetchedAt": "2026-12-30T23:08:34.6484842+00:00"
   },
   {
     "ExternalId": {
@@ -166,7 +166,7 @@
       "stars": "626",
       "topics": "agent-harness, agent-native-database, agentic-ai, agentic-retrieval, agentic-search, ai, ai-agents, context-engine, context-engineering, context-management, harness-engineering, knowledge-compilation, rag, retrieval-augmented-generation, retrieval-harness, search-harness"
     },
-    "FetchedAt": "2026-12-30T13:28:52.1649188+00:00"
+    "FetchedAt": "2026-12-30T23:08:34.8646526+00:00"
   },
   {
     "ExternalId": {
@@ -182,7 +182,7 @@
       "language": "HTML",
       "stars": "978"
     },
-    "FetchedAt": "2026-12-30T13:28:52.3740675+00:00"
+    "FetchedAt": "2026-12-30T23:08:35.0745256+00:00"
   },
   {
     "ExternalId": {
@@ -196,10 +196,10 @@
       "owner": "opendatalab",
       "repo": "MinerU",
       "language": "Python",
-      "stars": "1,025",
+      "stars": "487",
       "topics": "ai4science, document-analysis, docx, extract-data, iwork, layout-analysis, ocr, parser, pdf, pdf-converter, pdf-extractor-llm, pdf-extractor-pretrain, pdf-extractor-rag, pdf-parser, pptx, python, wps, xlsx"
     },
-    "FetchedAt": "2026-12-30T13:28:52.6032703+00:00"
+    "FetchedAt": "2026-12-30T23:08:35.2844045+00:00"
   },
   {
     "ExternalId": {
@@ -216,7 +216,7 @@
       "stars": "504",
       "topics": "ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping"
     },
-    "FetchedAt": "2026-12-30T13:28:52.8169711+00:00"
+    "FetchedAt": "2026-12-30T23:08:35.4796899+00:00"
   },
   {
     "ExternalId": {
@@ -225,15 +225,15 @@
     "Type": 0,
     "Title": "physicsdolphin/nv-uefi-unlocker",
     "Url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-    "Description": "UEFI pre-driver NVIDIA GPU unlocker ( SS\u002Brebar\u002BTPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -\u003E FWSEC/WPR2 -\u003E signed Booter -\u003E general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 \u0026 GTX 16 Series.",
+    "Description": "UEFI pre-driver NVIDIA GPU unlocker ( SS\u002Brebar\u002BGPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -\u003E FWSEC/WPR2 -\u003E signed Booter -\u003E general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 \u0026 GTX 16 Series.",
     "Metadata": {
       "owner": "physicsdolphin",
       "repo": "nv-uefi-unlocker",
       "language": "Rust",
       "stars": "1,217",
-      "topics": "ada, ampere, gpu-unlock, linux, nv-uefi-unlocker, nvidia-gpu, rebar, tensor, tpc, turing, uefi, windows"
+      "topics": "ad10x, ada, ampere, ga10x, gpc, gpu-unlock, linux, nv-uefi-unlocker, nvidia-gpu, rebar, tensor, tpc, tu10x, tu11x, turing, uefi, uefi-boot, windows"
     },
-    "FetchedAt": "2026-12-30T13:28:53.0924372+00:00"
+    "FetchedAt": "2026-12-30T23:08:35.7003835+00:00"
   },
   {
     "ExternalId": {
@@ -247,10 +247,10 @@
       "owner": "yushui2022",
       "repo": "Moltskin-Browser",
       "language": "Python",
-      "stars": "480",
+      "stars": "600",
       "topics": "ai-agent, anti-detect-browser, browser-automation, claude-code, fingerprint-browser, mcp, mcp-server, multi-profile"
     },
-    "FetchedAt": "2026-12-30T13:28:53.3124871+00:00"
+    "FetchedAt": "2026-12-30T23:08:35.8870767+00:00"
   },
   {
     "ExternalId": {
@@ -267,7 +267,7 @@
       "stars": "779",
       "topics": "ai, ai-agent, ai-agents, anthropic, chatgpt, claude, claude-code, codex, hermes, hermes-agent, llm, nous-research, openai"
     },
-    "FetchedAt": "2026-12-30T13:28:53.5455109+00:00"
+    "FetchedAt": "2026-12-30T23:08:36.08598+00:00"
   },
   {
     "ExternalId": {
@@ -282,6 +282,6 @@
       "repo": "jailbreaks",
       "stars": "1,158"
     },
-    "FetchedAt": "2026-12-30T13:28:53.7694652+00:00"
+    "FetchedAt": "2026-12-30T23:08:36.3193234+00:00"
   }
 ]
