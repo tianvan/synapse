@@ -256,51 +256,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:51130763"
-    },
-    "Type": 1,
-    "Title": "Tell HN: Happy New Year",
-    "Url": "https://news.ycombinator.com/item?id=51130763",
-    "Description": "from sympy import nextprime\u003Cp\u003Eprint(nextprime(2017))",
-    "Metadata": {
-      "score": "275",
-      "author": "pranshuchittora",
-      "commentCount": "96"
-    },
-    "FetchedAt": "2026-12-31T13:43:52.4362377+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51131787"
-    },
-    "Type": 1,
-    "Title": "Performance Prompts",
-    "Url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-    "Description": "Performance Prompts",
-    "Metadata": {
-      "score": "44",
-      "author": "mfrw",
-      "commentCount": "5"
-    },
-    "FetchedAt": "2026-12-31T13:43:52.4859496+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51129807"
-    },
-    "Type": 1,
-    "Title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-    "Url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-    "Description": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-    "Metadata": {
-      "score": "120",
-      "author": "_ZeD_",
-      "commentCount": "32"
-    },
-    "FetchedAt": "2026-12-31T13:43:52.5350697+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:51125724"
     },
     "Type": 1,
@@ -688,5 +643,455 @@
       "commentCount": "762"
     },
     "FetchedAt": "2026-12-31T13:43:53.849644+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51136885"
+    },
+    "Type": 1,
+    "Title": "River-1-Base: 2.66T-parameter open-weight model",
+    "Url": "https://river.ai/river-1-base",
+    "Description": "River-1-Base: 2.66T-parameter open-weight model",
+    "Metadata": {
+      "score": "394",
+      "author": "jasondavies",
+      "commentCount": "84"
+    },
+    "FetchedAt": "2026-12-31T22:59:52.7884472+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51134890"
+    },
+    "Type": 1,
+    "Title": "Claude Sift Beacon Evidence",
+    "Url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;DavidRBellamy\u0026#x2F;status\u0026#x2F;2138458339247833340\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;DavidRBellamy\u0026#x2F;status\u0026#x2F;2138458339247833340\u003C/a\u003E\u003Cp\u003E\u003Ci\u003EClaude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain\u003C/i\u003E:\u003Cp\u003E\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;www.tomshardware.com\u0026#x2F;tech-industry\u0026#x2F;cyber-security\u0026#x2F;claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-i",
+    "Metadata": {
+      "score": "532",
+      "author": "saaaaaam",
+      "commentCount": "517"
+    },
+    "FetchedAt": "2026-12-31T22:59:52.8225884+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51139625"
+    },
+    "Type": 1,
+    "Title": "Open Problems in History",
+    "Url": "https://historyproblems.com/about",
+    "Description": "The list is at \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;historyproblems.com\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;historyproblems.com\u0026#x2F;\u003C/a\u003E",
+    "Metadata": {
+      "score": "18",
+      "author": "whythismatters",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-31T22:59:52.8653432+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51139415"
+    },
+    "Type": 1,
+    "Title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "Url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "Description": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "Metadata": {
+      "score": "33",
+      "author": "EA-3167",
+      "commentCount": "10"
+    },
+    "FetchedAt": "2026-12-31T22:59:52.8990924+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51138528"
+    },
+    "Type": 1,
+    "Title": "Grok 5",
+    "Url": "https://spacexsi.com/news/grok-5",
+    "Description": "Grok 5",
+    "Metadata": {
+      "score": "452",
+      "author": "jdoliner",
+      "commentCount": "329"
+    },
+    "FetchedAt": "2026-12-31T22:59:52.9341214+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51133672"
+    },
+    "Type": 1,
+    "Title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "Url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;openai\u0026#x2F;codex\u0026#x2F;issues\u0026#x2F;71902\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;github.com\u0026#x2F;openai\u0026#x2F;codex\u0026#x2F;issues\u0026#x2F;71902\u003C/a\u003E\u003Cp\u003E\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;thsottiaux\u0026#x2F;status\u0026#x2F;2138705110570336332\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;thsottiaux\u0026#x2F;status\u0026#x2F;2138705110570336332\u003C/a\u003E",
+    "Metadata": {
+      "score": "1235",
+      "author": "ff00rr",
+      "commentCount": "436"
+    },
+    "FetchedAt": "2026-12-31T22:59:52.9683342+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51134572"
+    },
+    "Type": 1,
+    "Title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+    "Url": "https://alexalejandre.com/interviews/doug-moen/",
+    "Description": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+    "Metadata": {
+      "score": "10",
+      "author": "todsacerdoti",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.001645+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51138850"
+    },
+    "Type": 1,
+    "Title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "Url": "https://twitter.com/thdxr/status/2138493207973376212",
+    "Description": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "Metadata": {
+      "score": "187",
+      "author": "babelfish",
+      "commentCount": "83"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.0366875+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51105134"
+    },
+    "Type": 1,
+    "Title": "Mating calls of black drum fish might be the source of Tampa\u2019s thumping bass",
+    "Url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
+    "Description": "Mating calls of black drum fish might be the source of Tampa\u2019s thumping bass",
+    "Metadata": {
+      "score": "22",
+      "author": "speckx",
+      "commentCount": "5"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.0722512+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51138194"
+    },
+    "Type": 1,
+    "Title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+    "Url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+    "Description": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+    "Metadata": {
+      "score": "38",
+      "author": "Jimmc414",
+      "commentCount": "8"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.1066556+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51135159"
+    },
+    "Type": 1,
+    "Title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
+    "Url": "https://nimony.org/version_6_0_0.html",
+    "Description": "Nimony 6.0.0 \u2013 The final evolution of Nim",
+    "Metadata": {
+      "score": "135",
+      "author": "SJMG",
+      "commentCount": "37"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.1420009+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51137522"
+    },
+    "Type": 1,
+    "Title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+    "Url": "https://orlp.net/blog/anchorsort/",
+    "Description": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+    "Metadata": {
+      "score": "78",
+      "author": "frabjoused",
+      "commentCount": "11"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.1762604+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51132881"
+    },
+    "Type": 1,
+    "Title": "\u0022Good Enough\u0022 Local Inference on Mac",
+    "Url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "Description": "\u0022Good Enough\u0022 Local Inference on Mac",
+    "Metadata": {
+      "score": "234",
+      "author": "nwcs",
+      "commentCount": "141"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.2113753+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51131787"
+    },
+    "Type": 1,
+    "Title": "Performance Prompts",
+    "Url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "Description": "Performance Prompts",
+    "Metadata": {
+      "score": "287",
+      "author": "mfrw",
+      "commentCount": "50"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.2450073+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51133629"
+    },
+    "Type": 1,
+    "Title": "Niri 26.12 Released",
+    "Url": "https://lwn.net/Articles/1117144/",
+    "Description": "Niri 26.12 Released",
+    "Metadata": {
+      "score": "163",
+      "author": "ndr",
+      "commentCount": "74"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.2798493+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51130763"
+    },
+    "Type": 1,
+    "Title": "Tell HN: Happy New Year",
+    "Url": "https://news.ycombinator.com/item?id=51130763",
+    "Description": "from sympy import nextprime\u003Cp\u003Eprint(nextprime(2017))",
+    "Metadata": {
+      "score": "661",
+      "author": "pranshuchittora",
+      "commentCount": "238"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.3137836+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51103500"
+    },
+    "Type": 1,
+    "Title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+    "Url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+    "Description": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+    "Metadata": {
+      "score": "124",
+      "author": "bookofjoe",
+      "commentCount": "90"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.3471346+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51139180"
+    },
+    "Type": 1,
+    "Title": "Fil-C Forks",
+    "Url": "https://fil-c.org/forks",
+    "Description": "Fil-C Forks",
+    "Metadata": {
+      "score": "7",
+      "author": "pizlonator",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.3811763+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51088569"
+    },
+    "Type": 1,
+    "Title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+    "Url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+    "Description": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+    "Metadata": {
+      "score": "113",
+      "author": "dverlaeckt80",
+      "commentCount": "25"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.4158796+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51139671"
+    },
+    "Type": 1,
+    "Title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+    "Url": "https://news.ycombinator.com/item?id=51139671",
+    "Description": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.\u003Cp\u003EI removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md \u0026#x2F; CLAUDE.md) is being written that causes other agents to enforce this.\u003Cp\u003EI didn\u0026#x27;t ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to ",
+    "Metadata": {
+      "score": "9",
+      "author": "matt3210",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.4497706+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51133483"
+    },
+    "Type": 1,
+    "Title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+    "Url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+    "Description": "US enacts first law banning prediction market contracts tied to war, terrorism",
+    "Metadata": {
+      "score": "386",
+      "author": "cainxinth",
+      "commentCount": "242"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.4831257+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51129807"
+    },
+    "Type": 1,
+    "Title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+    "Url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+    "Description": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+    "Metadata": {
+      "score": "255",
+      "author": "_ZeD_",
+      "commentCount": "79"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.5172968+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51099077"
+    },
+    "Type": 1,
+    "Title": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
+    "Url": "https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/",
+    "Description": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
+    "Metadata": {
+      "score": "11",
+      "author": "subaelyo",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.5523516+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51139410"
+    },
+    "Type": 1,
+    "Title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "Url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+    "Description": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "Metadata": {
+      "score": "4",
+      "author": "gregsadetsky",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.5881041+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51139409"
+    },
+    "Type": 1,
+    "Title": "Ask HN: Good Alternatives to Claude?",
+    "Url": "https://news.ycombinator.com/item?id=51139409",
+    "Description": "OK, after recent events, I guess I\u0026#x27;m going to deClaude. Unfortunate, as I \u003Ci\u003Ereally\u003C/i\u003E liked Opus 5.5 in the first month or two when it came out, but it\u0026#x27;s now borderline unusable; it makes too many weird changes on its own, for \u0026quot;safety\u0026quot; or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that\u0026#x27;s without getting into the recent privacy breaches.\u003Cp\u003EAstra is currently ... \u003Ci\u003EOK\u003C/i\u003E, but not as good as",
+    "Metadata": {
+      "score": "10",
+      "author": "Michelangelo11",
+      "commentCount": "1"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.6237173+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51132740"
+    },
+    "Type": 1,
+    "Title": "9,502 programming languages in one self-reproducing loop",
+    "Url": "https://ghuntley.com/quine/",
+    "Description": "9,502 programming languages in one self-reproducing loop",
+    "Metadata": {
+      "score": "149",
+      "author": "ghuntley",
+      "commentCount": "100"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.6570743+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51132170"
+    },
+    "Type": 1,
+    "Title": "Goodbye EC-256",
+    "Url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+    "Description": "Goodbye EC-256",
+    "Metadata": {
+      "score": "105",
+      "author": "speckx",
+      "commentCount": "61"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.6905032+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51109911"
+    },
+    "Type": 1,
+    "Title": "Simulation of Gravitation",
+    "Url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
+    "Description": "Simulation of Gravitation",
+    "Metadata": {
+      "score": "43",
+      "author": "ibobev",
+      "commentCount": "6"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.72439+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51119028"
+    },
+    "Type": 1,
+    "Title": "Show HN: Raxis \u2013 I rebuilt PyTorch\u0027s core to understand how it works",
+    "Url": "https://github.com/pgmesa/raxis",
+    "Description": "Hey there!\u003Cp\u003EFor three and a half years I\u0026#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I came to the conclusion that diving into its source was the only way to really understand the most important parts, and the best way I found to understand each piece was to rebuild it, from tensors and strides, TensorIterator, SIMD kernels, reductions and threads to autograd and CUDA. The resul",
+    "Metadata": {
+      "score": "45",
+      "author": "pgmesa",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.7599582+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51136376"
+    },
+    "Type": 1,
+    "Title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+    "Url": "https://packages.ubuntu.com/",
+    "Description": "Packages.ubuntu.com certificate expired on 12/30/2026",
+    "Metadata": {
+      "score": "120",
+      "author": "crtasm",
+      "commentCount": "60"
+    },
+    "FetchedAt": "2026-12-31T22:59:53.7936043+00:00"
   }
 ]

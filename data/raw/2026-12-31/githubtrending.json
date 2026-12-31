@@ -160,9 +160,10 @@
       "owner": "0x0funky",
       "repo": "agent-sprite-forge",
       "language": "Python",
-      "stars": "1,251"
+      "stars": "1,251",
+      "topics": "agent-skills, antigravity, claude-code, codex, gemini, grok, grok-build, pixel-art, sprite-generator"
     },
-    "FetchedAt": "2026-12-31T13:43:51.9663577+00:00"
+    "FetchedAt": "2026-12-31T22:59:50.6268042+00:00"
   },
   {
     "ExternalId": {
@@ -176,9 +177,10 @@
       "owner": "KeygraphHQ",
       "repo": "shannon",
       "language": "TypeScript",
-      "stars": "178"
+      "stars": "178",
+      "topics": "ai-penetration-testing, ai-security, api-security, appsec, ci-cd, cybersecurity, devsecops, ethical-hacking, offensive-security, owasp, penetration-testing, pentesting, pentesting-tools, red-teaming, sarif, security, security-audit, security-automation, security-testing, security-tools"
     },
-    "FetchedAt": "2026-12-31T13:43:52.0195916+00:00"
+    "FetchedAt": "2026-12-31T22:59:50.9286191+00:00"
   },
   {
     "ExternalId": {
@@ -192,9 +194,10 @@
       "owner": "opendatalab",
       "repo": "MinerU",
       "language": "Python",
-      "stars": "971"
+      "stars": "971",
+      "topics": "ai4science, document-analysis, docx, extract-data, iwork, layout-analysis, ocr, parser, pdf, pdf-converter, pdf-extractor-llm, pdf-extractor-pretrain, pdf-extractor-rag, pdf-parser, pptx, python, wps, xlsx"
     },
-    "FetchedAt": "2026-12-31T13:43:52.0357379+00:00"
+    "FetchedAt": "2026-12-31T22:59:51.1318398+00:00"
   },
   {
     "ExternalId": {
@@ -208,9 +211,10 @@
       "owner": "firecrawl",
       "repo": "firecrawl",
       "language": "TypeScript",
-      "stars": "1,192"
+      "stars": "1,192",
+      "topics": "ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping"
     },
-    "FetchedAt": "2026-12-31T13:43:52.0539102+00:00"
+    "FetchedAt": "2026-12-31T22:59:51.3405513+00:00"
   },
   {
     "ExternalId": {
@@ -224,9 +228,10 @@
       "owner": "shinyobjectz",
       "repo": "raea",
       "language": "TypeScript",
-      "stars": "1,489"
+      "stars": "430",
+      "topics": "3d, agent-skills, ai-agents, ai-video, bevy, claude-code, game-engine, gpu, linux, macos, motion-design, motion-graphics, react, rust, typescript, video-editing, video-rendering, wgpu, windows"
     },
-    "FetchedAt": "2026-12-31T13:43:52.0698092+00:00"
+    "FetchedAt": "2026-12-31T22:59:51.562887+00:00"
   },
   {
     "ExternalId": {
@@ -240,9 +245,10 @@
       "owner": "hatchet-dev",
       "repo": "hatchet",
       "language": "Go",
-      "stars": "22"
+      "stars": "22",
+      "topics": "concurrency, dag, distributed, distributed-systems, durable-execution, event-driven, fastapi, golang, nodejs, python, queue, typescript, workflow-engine"
     },
-    "FetchedAt": "2026-12-31T13:43:52.0878193+00:00"
+    "FetchedAt": "2026-12-31T22:59:51.7542692+00:00"
   },
   {
     "ExternalId": {
@@ -256,9 +262,10 @@
       "owner": "bytedance",
       "repo": "deer-flow",
       "language": "Python",
-      "stars": "329"
+      "stars": "403",
+      "topics": "agent, agentic, agentic-framework, agentic-workflow, ai, ai-agents, deep-research, harness, langchain, langgraph, langmanus, llm, multi-agent, nodejs, podcast, python, superagent, typescript"
     },
-    "FetchedAt": "2026-12-31T13:43:52.1042391+00:00"
+    "FetchedAt": "2026-12-31T22:59:51.9286417+00:00"
   },
   {
     "ExternalId": {
@@ -267,14 +274,15 @@
     "Type": 0,
     "Title": "physicsdolphin/nv-uefi-unlocker",
     "Url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-    "Description": "UEFI pre-driver NVIDIA GPU unlocker ( SS\u002Brebar\u002BGPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -\u0026gt; FWSEC/WPR2 -\u0026gt; signed Booter -\u0026gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 \u0026amp; GTX 16 Series.",
+    "Description": "UEFI pre-driver NVIDIA GPU unlocker ( SS\u002Brebar\u002BGPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -\u003E FWSEC/WPR2 -\u003E signed Booter -\u003E general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 \u0026 GTX 16 Series.",
     "Metadata": {
       "owner": "physicsdolphin",
       "repo": "nv-uefi-unlocker",
       "language": "Rust",
-      "stars": "1,777"
+      "stars": "1,777",
+      "topics": "ad10x, ada, ampere, ga10x, gpc, gpu-unlock, linux, nv-uefi-unlocker, nvidia-gpu, rebar, tensor, tpc, tu10x, tu11x, turing, uefi, uefi-boot, windows"
     },
-    "FetchedAt": "2026-12-31T13:43:52.1212948+00:00"
+    "FetchedAt": "2026-12-31T22:59:52.1053655+00:00"
   },
   {
     "ExternalId": {
@@ -288,8 +296,9 @@
       "owner": "OpenBMB",
       "repo": "MiniCPM-o",
       "language": "Python",
-      "stars": "208"
+      "stars": "208",
+      "topics": "minicpm, minicpm-o, minicpm-v, multi-modal"
     },
-    "FetchedAt": "2026-12-31T13:43:52.1372016+00:00"
+    "FetchedAt": "2026-12-31T22:59:52.2797473+00:00"
   }
 ]
