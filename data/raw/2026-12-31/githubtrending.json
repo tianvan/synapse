@@ -1,0 +1,219 @@
+[
+  {
+    "ExternalId": {
+      "Value": "github:cursor/plugins"
+    },
+    "Type": 0,
+    "Title": "cursor/plugins",
+    "Url": "https://github.com/cursor/plugins",
+    "Description": "Cursor plugin specification and official plugins",
+    "Metadata": {
+      "owner": "cursor",
+      "repo": "plugins",
+      "language": "TypeScript",
+      "stars": "2,574"
+    },
+    "FetchedAt": "2026-12-31T04:34:15.2022622+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:0x0funky/agent-sprite-forge"
+    },
+    "Type": 0,
+    "Title": "0x0funky/agent-sprite-forge",
+    "Url": "https://github.com/0x0funky/agent-sprite-forge",
+    "Description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "Metadata": {
+      "owner": "0x0funky",
+      "repo": "agent-sprite-forge",
+      "language": "Python",
+      "stars": "2,326",
+      "topics": "agent-skills, antigravity, claude-code, codex, gemini, grok, grok-build, pixel-art, sprite-generator"
+    },
+    "FetchedAt": "2026-12-31T04:34:15.4692371+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:OpenBMB/VoxCPM"
+    },
+    "Type": 0,
+    "Title": "OpenBMB/VoxCPM",
+    "Url": "https://github.com/OpenBMB/VoxCPM",
+    "Description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "Metadata": {
+      "owner": "OpenBMB",
+      "repo": "VoxCPM",
+      "language": "Python",
+      "stars": "495",
+      "topics": "audio, deeplearning, minicpm, multilingual, python, pytorch, speech, speech-synthesis, text-to-speech, tts, tts-model, voice-cloning, voice-design, voxcpm"
+    },
+    "FetchedAt": "2026-12-31T04:34:15.6891436+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:pbakaus/impeccable"
+    },
+    "Type": 0,
+    "Title": "pbakaus/impeccable",
+    "Url": "https://github.com/pbakaus/impeccable",
+    "Description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "Metadata": {
+      "owner": "pbakaus",
+      "repo": "impeccable",
+      "language": "Rust",
+      "stars": "1,065",
+      "topics": "agent-skills, ai, anti-slop, design, slop"
+    },
+    "FetchedAt": "2026-12-31T04:34:15.9333184+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:BitterSecurity/Decepticon"
+    },
+    "Type": 0,
+    "Title": "BitterSecurity/Decepticon",
+    "Url": "https://github.com/BitterSecurity/Decepticon",
+    "Description": "Autonomous Hacking Agent for Red Team",
+    "Metadata": {
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "language": "Python",
+      "stars": "2,052",
+      "topics": "agent, ai, ai-penetration-testing, aof, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting"
+    },
+    "FetchedAt": "2026-12-31T04:34:16.3490883+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:infiniflow/ragflow"
+    },
+    "Type": 0,
+    "Title": "infiniflow/ragflow",
+    "Url": "https://github.com/infiniflow/ragflow",
+    "Description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "Metadata": {
+      "owner": "infiniflow",
+      "repo": "ragflow",
+      "language": "Go",
+      "stars": "635",
+      "topics": "agent-harness, agent-native-database, agentic-ai, agentic-retrieval, agentic-search, ai, ai-agents, context-engine, context-engineering, context-management, harness-engineering, knowledge-compilation, rag, retrieval-augmented-generation, retrieval-harness, search-harness"
+    },
+    "FetchedAt": "2026-12-31T04:34:16.7354176+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:thisnick/agent-wechat"
+    },
+    "Type": 0,
+    "Title": "thisnick/agent-wechat",
+    "Url": "https://github.com/thisnick/agent-wechat",
+    "Description": "Paused. Updates: thisnick.me/updates",
+    "Metadata": {
+      "owner": "thisnick",
+      "repo": "agent-wechat",
+      "language": "HTML",
+      "stars": "1,024"
+    },
+    "FetchedAt": "2026-12-31T04:34:16.9737627+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:opendatalab/MinerU"
+    },
+    "Type": 0,
+    "Title": "opendatalab/MinerU",
+    "Url": "https://github.com/opendatalab/MinerU",
+    "Description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "Metadata": {
+      "owner": "opendatalab",
+      "repo": "MinerU",
+      "language": "Python",
+      "stars": "403",
+      "topics": "ai4science, document-analysis, docx, extract-data, iwork, layout-analysis, ocr, parser, pdf, pdf-converter, pdf-extractor-llm, pdf-extractor-pretrain, pdf-extractor-rag, pdf-parser, pptx, python, wps, xlsx"
+    },
+    "FetchedAt": "2026-12-31T04:34:17.2577336+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:firecrawl/firecrawl"
+    },
+    "Type": 0,
+    "Title": "firecrawl/firecrawl",
+    "Url": "https://github.com/firecrawl/firecrawl",
+    "Description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "Metadata": {
+      "owner": "firecrawl",
+      "repo": "firecrawl",
+      "language": "TypeScript",
+      "stars": "515",
+      "topics": "ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping"
+    },
+    "FetchedAt": "2026-12-31T04:34:17.4704164+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:physicsdolphin/nv-uefi-unlocker"
+    },
+    "Type": 0,
+    "Title": "physicsdolphin/nv-uefi-unlocker",
+    "Url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "Description": "UEFI pre-driver NVIDIA GPU unlocker ( SS\u002Brebar\u002BGPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -\u003E FWSEC/WPR2 -\u003E signed Booter -\u003E general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 \u0026 GTX 16 Series.",
+    "Metadata": {
+      "owner": "physicsdolphin",
+      "repo": "nv-uefi-unlocker",
+      "language": "Rust",
+      "stars": "1,170",
+      "topics": "ad10x, ada, ampere, ga10x, gpc, gpu-unlock, linux, nv-uefi-unlocker, nvidia-gpu, rebar, tensor, tpc, tu10x, tu11x, turing, uefi, uefi-boot, windows"
+    },
+    "FetchedAt": "2026-12-31T04:34:17.8065726+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:yushui2022/Moltskin-Browser"
+    },
+    "Type": 0,
+    "Title": "yushui2022/Moltskin-Browser",
+    "Url": "https://github.com/yushui2022/Moltskin-Browser",
+    "Description": "Open-source anti-detect fingerprint browser built on patched Chromium \u2014 isolated profiles, proxies \u0026 local runtime for AI agents (Claude, GPT/Codex, Antigravity \u0026 MCP).",
+    "Metadata": {
+      "owner": "yushui2022",
+      "repo": "Moltskin-Browser",
+      "language": "Python",
+      "stars": "520",
+      "topics": "ai-agent, anti-detect-browser, browser-automation, claude-code, fingerprint-browser, mcp, mcp-server, multi-profile"
+    },
+    "FetchedAt": "2026-12-31T04:34:18.0553098+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:NousResearch/hermes-agent"
+    },
+    "Type": 0,
+    "Title": "NousResearch/hermes-agent",
+    "Url": "https://github.com/NousResearch/hermes-agent",
+    "Description": "The agent that grows with you",
+    "Metadata": {
+      "owner": "NousResearch",
+      "repo": "hermes-agent",
+      "language": "Python",
+      "stars": "776",
+      "topics": "ai, ai-agent, ai-agents, anthropic, chatgpt, claude, claude-code, codex, hermes, hermes-agent, llm, nous-research, openai"
+    },
+    "FetchedAt": "2026-12-31T04:34:18.2944492+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:togg53192-cmd/jailbreaks"
+    },
+    "Type": 0,
+    "Title": "togg53192-cmd/jailbreaks",
+    "Url": "https://github.com/togg53192-cmd/jailbreaks",
+    "Description": "LIST OF ALL MY JAILBREAKS",
+    "Metadata": {
+      "owner": "togg53192-cmd",
+      "repo": "jailbreaks",
+      "stars": "1,164"
+    },
+    "FetchedAt": "2026-12-31T04:34:18.5752764+00:00"
+  }
+]
