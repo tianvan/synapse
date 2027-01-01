@@ -18,23 +18,6 @@
   },
   {
     "ExternalId": {
-      "Value": "github:KeygraphHQ/shannon"
-    },
-    "Type": 0,
-    "Title": "KeygraphHQ/shannon",
-    "Url": "https://github.com/KeygraphHQ/shannon",
-    "Description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-    "Metadata": {
-      "owner": "KeygraphHQ",
-      "repo": "shannon",
-      "language": "TypeScript",
-      "stars": "207",
-      "topics": "ai-penetration-testing, ai-security, api-security, appsec, ci-cd, cybersecurity, devsecops, ethical-hacking, offensive-security, owasp, penetration-testing, pentesting, pentesting-tools, red-teaming, sarif, security, security-audit, security-automation, security-testing, security-tools"
-    },
-    "FetchedAt": "2027-01-01T04:50:15.5436692+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:opendatalab/MinerU"
     },
     "Type": 0,
@@ -52,23 +35,6 @@
   },
   {
     "ExternalId": {
-      "Value": "github:firecrawl/firecrawl"
-    },
-    "Type": 0,
-    "Title": "firecrawl/firecrawl",
-    "Url": "https://github.com/firecrawl/firecrawl",
-    "Description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "Metadata": {
-      "owner": "firecrawl",
-      "repo": "firecrawl",
-      "language": "TypeScript",
-      "stars": "1,189",
-      "topics": "ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping"
-    },
-    "FetchedAt": "2027-01-01T04:50:16.0104634+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:shinyobjectz/raea"
     },
     "Type": 0,
@@ -83,23 +49,6 @@
       "topics": "3d, agent-skills, ai-agents, ai-video, bevy, claude-code, game-engine, gpu, linux, macos, motion-design, motion-graphics, react, rust, typescript, video-editing, video-rendering, wgpu, windows"
     },
     "FetchedAt": "2027-01-01T04:50:16.2218418+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:hatchet-dev/hatchet"
-    },
-    "Type": 0,
-    "Title": "hatchet-dev/hatchet",
-    "Url": "https://github.com/hatchet-dev/hatchet",
-    "Description": "\uD83E\uDE93 An orchestration engine for background tasks, AI agents, and durable workflows",
-    "Metadata": {
-      "owner": "hatchet-dev",
-      "repo": "hatchet",
-      "language": "Go",
-      "stars": "35",
-      "topics": "concurrency, dag, distributed, distributed-systems, durable-execution, event-driven, fastapi, golang, nodejs, python, queue, typescript, workflow-engine"
-    },
-    "FetchedAt": "2027-01-01T04:50:16.5862598+00:00"
   },
   {
     "ExternalId": {
@@ -130,10 +79,44 @@
       "owner": "physicsdolphin",
       "repo": "nv-uefi-unlocker",
       "language": "Rust",
-      "stars": "1,774",
+      "stars": "1,568",
       "topics": "ad10x, ada, ampere, ga10x, gpc, gpu-unlock, linux, nv-uefi-unlocker, nvidia-gpu, rebar, tensor, tpc, tu10x, tu11x, turing, uefi, uefi-boot, windows"
     },
-    "FetchedAt": "2027-01-01T04:50:16.9790893+00:00"
+    "FetchedAt": "2027-01-01T14:16:49.6585427+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:firecrawl/firecrawl"
+    },
+    "Type": 0,
+    "Title": "firecrawl/firecrawl",
+    "Url": "https://github.com/firecrawl/firecrawl",
+    "Description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "Metadata": {
+      "owner": "firecrawl",
+      "repo": "firecrawl",
+      "language": "TypeScript",
+      "stars": "912",
+      "topics": "ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping"
+    },
+    "FetchedAt": "2027-01-01T14:16:49.9318928+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:t8y2/motty"
+    },
+    "Type": 0,
+    "Title": "t8y2/motty",
+    "Url": "https://github.com/t8y2/motty",
+    "Description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window \u2014 Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "Metadata": {
+      "owner": "t8y2",
+      "repo": "motty",
+      "language": "Go",
+      "stars": "160",
+      "topics": "ai-assistant, docker, golang, homelab, nas, native, port-forwarding, rdp, self-hosted, sftp, ssh, ssh-client, terminal, viva, vnc, web-terminal"
+    },
+    "FetchedAt": "2027-01-01T14:16:50.251883+00:00"
   },
   {
     "ExternalId": {
@@ -147,9 +130,128 @@
       "owner": "OpenBMB",
       "repo": "MiniCPM-o",
       "language": "Python",
-      "stars": "213",
+      "stars": "365",
       "topics": "minicpm, minicpm-o, minicpm-v, multi-modal"
     },
-    "FetchedAt": "2027-01-01T04:50:17.16544+00:00"
+    "FetchedAt": "2027-01-01T14:16:50.4223364+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:KeygraphHQ/shannon"
+    },
+    "Type": 0,
+    "Title": "KeygraphHQ/shannon",
+    "Url": "https://github.com/KeygraphHQ/shannon",
+    "Description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "Metadata": {
+      "owner": "KeygraphHQ",
+      "repo": "shannon",
+      "language": "TypeScript",
+      "stars": "450",
+      "topics": "ai-penetration-testing, ai-security, api-security, appsec, ci-cd, cybersecurity, devsecops, ethical-hacking, offensive-security, owasp, penetration-testing, pentesting, pentesting-tools, red-teaming, sarif, security, security-audit, security-automation, security-testing, security-tools"
+    },
+    "FetchedAt": "2027-01-01T14:16:50.6422697+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:google/osv-scanner"
+    },
+    "Type": 0,
+    "Title": "google/osv-scanner",
+    "Url": "https://github.com/google/osv-scanner",
+    "Description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+    "Metadata": {
+      "owner": "google",
+      "repo": "osv-scanner",
+      "language": "Go",
+      "stars": "160",
+      "topics": "osv, osv-scanner, osv-schema, scanner, security-audit, security-tools, vulnerability-scanner"
+    },
+    "FetchedAt": "2027-01-01T14:16:50.9169668+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:LadybirdBrowser/ladybird"
+    },
+    "Type": 0,
+    "Title": "LadybirdBrowser/ladybird",
+    "Url": "https://github.com/LadybirdBrowser/ladybird",
+    "Description": "Truly independent web browser",
+    "Metadata": {
+      "owner": "LadybirdBrowser",
+      "repo": "ladybird",
+      "language": "Rust",
+      "stars": "168",
+      "topics": "browser, browser-engine"
+    },
+    "FetchedAt": "2027-01-01T14:16:51.2690682+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:huggingface/speech-to-speech"
+    },
+    "Type": 0,
+    "Title": "huggingface/speech-to-speech",
+    "Url": "https://github.com/huggingface/speech-to-speech",
+    "Description": "Build voice agents with open-source models",
+    "Metadata": {
+      "owner": "huggingface",
+      "repo": "speech-to-speech",
+      "language": "Python",
+      "stars": "258",
+      "topics": "ai, assistant, language-model, machine-learning, python, speech, speech-synthesis, speech-to-text, speech-translation"
+    },
+    "FetchedAt": "2027-01-01T14:16:51.4821819+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:hatchet-dev/hatchet"
+    },
+    "Type": 0,
+    "Title": "hatchet-dev/hatchet",
+    "Url": "https://github.com/hatchet-dev/hatchet",
+    "Description": "\uD83E\uDE93 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "Metadata": {
+      "owner": "hatchet-dev",
+      "repo": "hatchet",
+      "language": "Go",
+      "stars": "313",
+      "topics": "concurrency, dag, distributed, distributed-systems, durable-execution, event-driven, fastapi, golang, nodejs, python, queue, typescript, workflow-engine"
+    },
+    "FetchedAt": "2027-01-01T14:16:52.1608041+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:NVIDIA/SkillEvaluator"
+    },
+    "Type": 0,
+    "Title": "NVIDIA/SkillEvaluator",
+    "Url": "https://github.com/NVIDIA/SkillEvaluator",
+    "Description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "Metadata": {
+      "owner": "NVIDIA",
+      "repo": "SkillEvaluator",
+      "language": "Python",
+      "stars": "153",
+      "topics": "agent-evaluation, agent-plugins, agent-security, agent-skills, agentic-ai, ai-agents, benchmark, ci-templates, claude-code, codex, evaluation, github-actions, harbor-framework, harness, plugin, plugin-evaluation, security-scanner, skill-evaluation, skill-evaluator, skills"
+    },
+    "FetchedAt": "2027-01-01T14:16:52.4233219+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:DavidHDev/react-bits"
+    },
+    "Type": 0,
+    "Title": "DavidHDev/react-bits",
+    "Url": "https://github.com/DavidHDev/react-bits",
+    "Description": "The largest open-source library of animated, interactive, and customizable React \u0026 Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "Metadata": {
+      "owner": "DavidHDev",
+      "repo": "react-bits",
+      "language": "JavaScript",
+      "stars": "374",
+      "topics": "3d, animations, component-library, components, components-library, components-react, css-animations, javascript, react, react-components, reactjs, tailwind, tailwindcss, ui-components, ui-library, web"
+    },
+    "FetchedAt": "2027-01-01T14:16:52.6153136+00:00"
   }
 ]
