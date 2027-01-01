@@ -74,15 +74,14 @@
     "Type": 0,
     "Title": "physicsdolphin/nv-uefi-unlocker",
     "Url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-    "Description": "UEFI pre-driver NVIDIA GPU unlocker ( SS\u002Brebar\u002BGPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -\u003E FWSEC/WPR2 -\u003E signed Booter -\u003E general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 \u0026 GTX 16 Series.",
+    "Description": "UEFI pre-driver NVIDIA GPU unlocker ( SS\u002Brebar\u002BGPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -\u0026gt; FWSEC/WPR2 -\u0026gt; signed Booter -\u0026gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 \u0026amp; GTX 16 Series.",
     "Metadata": {
       "owner": "physicsdolphin",
       "repo": "nv-uefi-unlocker",
       "language": "Rust",
-      "stars": "1,568",
-      "topics": "ad10x, ada, ampere, ga10x, gpc, gpu-unlock, linux, nv-uefi-unlocker, nvidia-gpu, rebar, tensor, tpc, tu10x, tu11x, turing, uefi, uefi-boot, windows"
+      "stars": "1,568"
     },
-    "FetchedAt": "2027-01-01T14:16:49.6585427+00:00"
+    "FetchedAt": "2027-01-01T23:04:32.1587832+00:00"
   },
   {
     "ExternalId": {
@@ -96,10 +95,9 @@
       "owner": "firecrawl",
       "repo": "firecrawl",
       "language": "TypeScript",
-      "stars": "912",
-      "topics": "ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping"
+      "stars": "912"
     },
-    "FetchedAt": "2027-01-01T14:16:49.9318928+00:00"
+    "FetchedAt": "2027-01-01T23:04:32.212422+00:00"
   },
   {
     "ExternalId": {
@@ -113,10 +111,9 @@
       "owner": "t8y2",
       "repo": "motty",
       "language": "Go",
-      "stars": "160",
-      "topics": "ai-assistant, docker, golang, homelab, nas, native, port-forwarding, rdp, self-hosted, sftp, ssh, ssh-client, terminal, viva, vnc, web-terminal"
+      "stars": "160"
     },
-    "FetchedAt": "2027-01-01T14:16:50.251883+00:00"
+    "FetchedAt": "2027-01-01T23:04:32.2301178+00:00"
   },
   {
     "ExternalId": {
@@ -130,10 +127,9 @@
       "owner": "OpenBMB",
       "repo": "MiniCPM-o",
       "language": "Python",
-      "stars": "365",
-      "topics": "minicpm, minicpm-o, minicpm-v, multi-modal"
+      "stars": "365"
     },
-    "FetchedAt": "2027-01-01T14:16:50.4223364+00:00"
+    "FetchedAt": "2027-01-01T23:04:32.2476737+00:00"
   },
   {
     "ExternalId": {
@@ -147,10 +143,9 @@
       "owner": "KeygraphHQ",
       "repo": "shannon",
       "language": "TypeScript",
-      "stars": "450",
-      "topics": "ai-penetration-testing, ai-security, api-security, appsec, ci-cd, cybersecurity, devsecops, ethical-hacking, offensive-security, owasp, penetration-testing, pentesting, pentesting-tools, red-teaming, sarif, security, security-audit, security-automation, security-testing, security-tools"
+      "stars": "450"
     },
-    "FetchedAt": "2027-01-01T14:16:50.6422697+00:00"
+    "FetchedAt": "2027-01-01T23:04:32.265075+00:00"
   },
   {
     "ExternalId": {
@@ -159,15 +154,14 @@
     "Type": 0,
     "Title": "google/osv-scanner",
     "Url": "https://github.com/google/osv-scanner",
-    "Description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+    "Description": "Vulnerability scanner written in Go which uses the data provided by \u003Ca href=\u0022https://osv.dev\u0022 class=\u0022Link--inTextBlock\u0022 rel=\u0022nofollow\u0022\u003Ehttps://osv.dev\u003C/a\u003E",
     "Metadata": {
       "owner": "google",
       "repo": "osv-scanner",
       "language": "Go",
-      "stars": "160",
-      "topics": "osv, osv-scanner, osv-schema, scanner, security-audit, security-tools, vulnerability-scanner"
+      "stars": "160"
     },
-    "FetchedAt": "2027-01-01T14:16:50.9169668+00:00"
+    "FetchedAt": "2027-01-01T23:04:32.2825975+00:00"
   },
   {
     "ExternalId": {
@@ -181,10 +175,9 @@
       "owner": "LadybirdBrowser",
       "repo": "ladybird",
       "language": "Rust",
-      "stars": "168",
-      "topics": "browser, browser-engine"
+      "stars": "168"
     },
-    "FetchedAt": "2027-01-01T14:16:51.2690682+00:00"
+    "FetchedAt": "2027-01-01T23:04:32.2997515+00:00"
   },
   {
     "ExternalId": {
@@ -198,10 +191,9 @@
       "owner": "huggingface",
       "repo": "speech-to-speech",
       "language": "Python",
-      "stars": "258",
-      "topics": "ai, assistant, language-model, machine-learning, python, speech, speech-synthesis, speech-to-text, speech-translation"
+      "stars": "225"
     },
-    "FetchedAt": "2027-01-01T14:16:51.4821819+00:00"
+    "FetchedAt": "2027-01-01T23:04:32.3175264+00:00"
   },
   {
     "ExternalId": {
@@ -215,10 +207,9 @@
       "owner": "hatchet-dev",
       "repo": "hatchet",
       "language": "Go",
-      "stars": "313",
-      "topics": "concurrency, dag, distributed, distributed-systems, durable-execution, event-driven, fastapi, golang, nodejs, python, queue, typescript, workflow-engine"
+      "stars": "313"
     },
-    "FetchedAt": "2027-01-01T14:16:52.1608041+00:00"
+    "FetchedAt": "2027-01-01T23:04:32.3348077+00:00"
   },
   {
     "ExternalId": {
@@ -232,10 +223,9 @@
       "owner": "NVIDIA",
       "repo": "SkillEvaluator",
       "language": "Python",
-      "stars": "153",
-      "topics": "agent-evaluation, agent-plugins, agent-security, agent-skills, agentic-ai, ai-agents, benchmark, ci-templates, claude-code, codex, evaluation, github-actions, harbor-framework, harness, plugin, plugin-evaluation, security-scanner, skill-evaluation, skill-evaluator, skills"
+      "stars": "153"
     },
-    "FetchedAt": "2027-01-01T14:16:52.4233219+00:00"
+    "FetchedAt": "2027-01-01T23:04:32.3517307+00:00"
   },
   {
     "ExternalId": {
@@ -244,14 +234,13 @@
     "Type": 0,
     "Title": "DavidHDev/react-bits",
     "Url": "https://github.com/DavidHDev/react-bits",
-    "Description": "The largest open-source library of animated, interactive, and customizable React \u0026 Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "Description": "The largest open-source library of animated, interactive, and customizable React \u0026amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.",
     "Metadata": {
       "owner": "DavidHDev",
       "repo": "react-bits",
       "language": "JavaScript",
-      "stars": "374",
-      "topics": "3d, animations, component-library, components, components-library, components-react, css-animations, javascript, react, react-components, reactjs, tailwind, tailwindcss, ui-components, ui-library, web"
+      "stars": "374"
     },
-    "FetchedAt": "2027-01-01T14:16:52.6153136+00:00"
+    "FetchedAt": "2027-01-01T23:04:32.369348+00:00"
   }
 ]
