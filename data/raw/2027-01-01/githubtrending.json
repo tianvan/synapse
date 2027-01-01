@@ -1,0 +1,155 @@
+[
+  {
+    "ExternalId": {
+      "Value": "github:0x0funky/agent-sprite-forge"
+    },
+    "Type": 0,
+    "Title": "0x0funky/agent-sprite-forge",
+    "Url": "https://github.com/0x0funky/agent-sprite-forge",
+    "Description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "Metadata": {
+      "owner": "0x0funky",
+      "repo": "agent-sprite-forge",
+      "language": "Python",
+      "stars": "1,260",
+      "topics": "agent-skills, antigravity, claude-code, codex, gemini, grok, grok-build, pixel-art, sprite-generator"
+    },
+    "FetchedAt": "2027-01-01T04:50:15.2743797+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:KeygraphHQ/shannon"
+    },
+    "Type": 0,
+    "Title": "KeygraphHQ/shannon",
+    "Url": "https://github.com/KeygraphHQ/shannon",
+    "Description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "Metadata": {
+      "owner": "KeygraphHQ",
+      "repo": "shannon",
+      "language": "TypeScript",
+      "stars": "207",
+      "topics": "ai-penetration-testing, ai-security, api-security, appsec, ci-cd, cybersecurity, devsecops, ethical-hacking, offensive-security, owasp, penetration-testing, pentesting, pentesting-tools, red-teaming, sarif, security, security-audit, security-automation, security-testing, security-tools"
+    },
+    "FetchedAt": "2027-01-01T04:50:15.5436692+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:opendatalab/MinerU"
+    },
+    "Type": 0,
+    "Title": "opendatalab/MinerU",
+    "Url": "https://github.com/opendatalab/MinerU",
+    "Description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "Metadata": {
+      "owner": "opendatalab",
+      "repo": "MinerU",
+      "language": "Python",
+      "stars": "968",
+      "topics": "ai4science, document-analysis, docx, extract-data, iwork, layout-analysis, ocr, parser, pdf, pdf-converter, pdf-extractor-llm, pdf-extractor-pretrain, pdf-extractor-rag, pdf-parser, pptx, python, wps, xlsx"
+    },
+    "FetchedAt": "2027-01-01T04:50:15.7471179+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:firecrawl/firecrawl"
+    },
+    "Type": 0,
+    "Title": "firecrawl/firecrawl",
+    "Url": "https://github.com/firecrawl/firecrawl",
+    "Description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "Metadata": {
+      "owner": "firecrawl",
+      "repo": "firecrawl",
+      "language": "TypeScript",
+      "stars": "1,189",
+      "topics": "ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping"
+    },
+    "FetchedAt": "2027-01-01T04:50:16.0104634+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:shinyobjectz/raea"
+    },
+    "Type": 0,
+    "Title": "shinyobjectz/raea",
+    "Url": "https://github.com/shinyobjectz/raea",
+    "Description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "Metadata": {
+      "owner": "shinyobjectz",
+      "repo": "raea",
+      "language": "TypeScript",
+      "stars": "318",
+      "topics": "3d, agent-skills, ai-agents, ai-video, bevy, claude-code, game-engine, gpu, linux, macos, motion-design, motion-graphics, react, rust, typescript, video-editing, video-rendering, wgpu, windows"
+    },
+    "FetchedAt": "2027-01-01T04:50:16.2218418+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:hatchet-dev/hatchet"
+    },
+    "Type": 0,
+    "Title": "hatchet-dev/hatchet",
+    "Url": "https://github.com/hatchet-dev/hatchet",
+    "Description": "\uD83E\uDE93 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "Metadata": {
+      "owner": "hatchet-dev",
+      "repo": "hatchet",
+      "language": "Go",
+      "stars": "35",
+      "topics": "concurrency, dag, distributed, distributed-systems, durable-execution, event-driven, fastapi, golang, nodejs, python, queue, typescript, workflow-engine"
+    },
+    "FetchedAt": "2027-01-01T04:50:16.5862598+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:bytedance/deer-flow"
+    },
+    "Type": 0,
+    "Title": "bytedance/deer-flow",
+    "Url": "https://github.com/bytedance/deer-flow",
+    "Description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+    "Metadata": {
+      "owner": "bytedance",
+      "repo": "deer-flow",
+      "language": "Python",
+      "stars": "376",
+      "topics": "agent, agentic, agentic-framework, agentic-workflow, ai, ai-agents, deep-research, harness, langchain, langgraph, langmanus, llm, multi-agent, nodejs, podcast, python, superagent, typescript"
+    },
+    "FetchedAt": "2027-01-01T04:50:16.7843576+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:physicsdolphin/nv-uefi-unlocker"
+    },
+    "Type": 0,
+    "Title": "physicsdolphin/nv-uefi-unlocker",
+    "Url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "Description": "UEFI pre-driver NVIDIA GPU unlocker ( SS\u002Brebar\u002BGPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -\u003E FWSEC/WPR2 -\u003E signed Booter -\u003E general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 \u0026 GTX 16 Series.",
+    "Metadata": {
+      "owner": "physicsdolphin",
+      "repo": "nv-uefi-unlocker",
+      "language": "Rust",
+      "stars": "1,774",
+      "topics": "ad10x, ada, ampere, ga10x, gpc, gpu-unlock, linux, nv-uefi-unlocker, nvidia-gpu, rebar, tensor, tpc, tu10x, tu11x, turing, uefi, uefi-boot, windows"
+    },
+    "FetchedAt": "2027-01-01T04:50:16.9790893+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:OpenBMB/MiniCPM-o"
+    },
+    "Type": 0,
+    "Title": "OpenBMB/MiniCPM-o",
+    "Url": "https://github.com/OpenBMB/MiniCPM-o",
+    "Description": "See, listen, and speak while thinking and acting.",
+    "Metadata": {
+      "owner": "OpenBMB",
+      "repo": "MiniCPM-o",
+      "language": "Python",
+      "stars": "213",
+      "topics": "minicpm, minicpm-o, minicpm-v, multi-modal"
+    },
+    "FetchedAt": "2027-01-01T04:50:17.16544+00:00"
+  }
+]
