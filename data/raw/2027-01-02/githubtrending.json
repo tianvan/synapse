@@ -1,57 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "github:physicsdolphin/nv-uefi-unlocker"
-    },
-    "Type": 0,
-    "Title": "physicsdolphin/nv-uefi-unlocker",
-    "Url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-    "Description": "UEFI pre-driver NVIDIA GPU unlocker ( SS\u002Brebar\u002BGPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -\u003E FWSEC/WPR2 -\u003E signed Booter -\u003E general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 \u0026 GTX 16 Series.",
-    "Metadata": {
-      "owner": "physicsdolphin",
-      "repo": "nv-uefi-unlocker",
-      "language": "Rust",
-      "stars": "1,564",
-      "topics": "ad10x, ada, ampere, ga10x, gpc, gpu-unlock, linux, nv-uefi-unlocker, nvidia-gpu, rebar, tensor, tpc, tu10x, tu11x, turing, uefi, uefi-boot, windows"
-    },
-    "FetchedAt": "2027-01-02T04:18:23.6703157+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:firecrawl/firecrawl"
-    },
-    "Type": 0,
-    "Title": "firecrawl/firecrawl",
-    "Url": "https://github.com/firecrawl/firecrawl",
-    "Description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "Metadata": {
-      "owner": "firecrawl",
-      "repo": "firecrawl",
-      "language": "TypeScript",
-      "stars": "909",
-      "topics": "ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping"
-    },
-    "FetchedAt": "2027-01-02T04:18:23.8648077+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:t8y2/motty"
-    },
-    "Type": 0,
-    "Title": "t8y2/motty",
-    "Url": "https://github.com/t8y2/motty",
-    "Description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window \u2014 Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-    "Metadata": {
-      "owner": "t8y2",
-      "repo": "motty",
-      "language": "Go",
-      "stars": "124",
-      "topics": "ai-assistant, docker, golang, homelab, nas, native, port-forwarding, rdp, self-hosted, sftp, ssh, ssh-client, terminal, viva, vnc, web-terminal"
-    },
-    "FetchedAt": "2027-01-02T04:18:24.0763164+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:OpenBMB/MiniCPM-o"
     },
     "Type": 0,
@@ -103,23 +52,6 @@
   },
   {
     "ExternalId": {
-      "Value": "github:LadybirdBrowser/ladybird"
-    },
-    "Type": 0,
-    "Title": "LadybirdBrowser/ladybird",
-    "Url": "https://github.com/LadybirdBrowser/ladybird",
-    "Description": "Truly independent web browser",
-    "Metadata": {
-      "owner": "LadybirdBrowser",
-      "repo": "ladybird",
-      "language": "Rust",
-      "stars": "161",
-      "topics": "browser, browser-engine"
-    },
-    "FetchedAt": "2027-01-02T04:18:25.1603254+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:huggingface/speech-to-speech"
     },
     "Type": 0,
@@ -137,40 +69,6 @@
   },
   {
     "ExternalId": {
-      "Value": "github:hatchet-dev/hatchet"
-    },
-    "Type": 0,
-    "Title": "hatchet-dev/hatchet",
-    "Url": "https://github.com/hatchet-dev/hatchet",
-    "Description": "\uD83E\uDE93 An orchestration engine for background tasks, AI agents, and durable workflows",
-    "Metadata": {
-      "owner": "hatchet-dev",
-      "repo": "hatchet",
-      "language": "Go",
-      "stars": "309",
-      "topics": "concurrency, dag, distributed, distributed-systems, durable-execution, event-driven, fastapi, golang, nodejs, python, queue, typescript, workflow-engine"
-    },
-    "FetchedAt": "2027-01-02T04:18:25.5646915+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "github:NVIDIA/SkillEvaluator"
-    },
-    "Type": 0,
-    "Title": "NVIDIA/SkillEvaluator",
-    "Url": "https://github.com/NVIDIA/SkillEvaluator",
-    "Description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-    "Metadata": {
-      "owner": "NVIDIA",
-      "repo": "SkillEvaluator",
-      "language": "Python",
-      "stars": "177",
-      "topics": "agent-evaluation, agent-plugins, agent-security, agent-skills, agentic-ai, ai-agents, benchmark, ci-templates, claude-code, codex, evaluation, github-actions, harbor-framework, harness, plugin, plugin-evaluation, security-scanner, skill-evaluation, skill-evaluator, skills"
-    },
-    "FetchedAt": "2027-01-02T04:18:25.7757435+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "github:DavidHDev/react-bits"
     },
     "Type": 0,
@@ -185,5 +83,156 @@
       "topics": "3d, animations, component-library, components, components-library, components-react, css-animations, javascript, react, react-components, reactjs, tailwind, tailwindcss, ui-components, ui-library, web"
     },
     "FetchedAt": "2027-01-02T04:18:26.0637017+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:physicsdolphin/nv-uefi-unlocker"
+    },
+    "Type": 0,
+    "Title": "physicsdolphin/nv-uefi-unlocker",
+    "Url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "Description": "UEFI pre-driver NVIDIA GPU unlocker ( SS\u002Brebar\u002BGPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -\u003E FWSEC/WPR2 -\u003E signed Booter -\u003E general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 \u0026 GTX 16 10 Series.",
+    "Metadata": {
+      "owner": "physicsdolphin",
+      "repo": "nv-uefi-unlocker",
+      "language": "Rust",
+      "stars": "1,978",
+      "topics": "ad10x, ada, ampere, ga10x, gpc, gpu-unlock, linux, nv-uefi-unlocker, nvidia-gpu, pascal, rebar, tensor, tpc, tu10x, tu11x, turing, uefi, uefi-boot, windows"
+    },
+    "FetchedAt": "2027-01-02T12:51:45.1229044+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:NVIDIA/SkillEvaluator"
+    },
+    "Type": 0,
+    "Title": "NVIDIA/SkillEvaluator",
+    "Url": "https://github.com/NVIDIA/SkillEvaluator",
+    "Description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "Metadata": {
+      "owner": "NVIDIA",
+      "repo": "SkillEvaluator",
+      "language": "Python",
+      "stars": "783",
+      "topics": "agent-evaluation, agent-plugins, agent-security, agent-skills, agentic-ai, ai-agents, benchmark, ci-templates, claude-code, codex, evaluation, github-actions, harbor-framework, harness, plugin, plugin-evaluation, security-scanner, skill-evaluation, skill-evaluator, skills"
+    },
+    "FetchedAt": "2027-01-02T12:51:45.3456335+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:firecrawl/firecrawl"
+    },
+    "Type": 0,
+    "Title": "firecrawl/firecrawl",
+    "Url": "https://github.com/firecrawl/firecrawl",
+    "Description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "Metadata": {
+      "owner": "firecrawl",
+      "repo": "firecrawl",
+      "language": "TypeScript",
+      "stars": "1,120",
+      "topics": "ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping"
+    },
+    "FetchedAt": "2027-01-02T12:51:45.6143749+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:hatchet-dev/hatchet"
+    },
+    "Type": 0,
+    "Title": "hatchet-dev/hatchet",
+    "Url": "https://github.com/hatchet-dev/hatchet",
+    "Description": "\uD83E\uDE93 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "Metadata": {
+      "owner": "hatchet-dev",
+      "repo": "hatchet",
+      "language": "Go",
+      "stars": "403",
+      "topics": "concurrency, dag, distributed, distributed-systems, durable-execution, event-driven, fastapi, golang, nodejs, python, queue, typescript, workflow-engine"
+    },
+    "FetchedAt": "2027-01-02T12:51:45.7916383+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:shinyobjectz/raea"
+    },
+    "Type": 0,
+    "Title": "shinyobjectz/raea",
+    "Url": "https://github.com/shinyobjectz/raea",
+    "Description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "Metadata": {
+      "owner": "shinyobjectz",
+      "repo": "raea",
+      "language": "TypeScript",
+      "stars": "1,014",
+      "topics": "3d, agent-skills, ai-agents, ai-video, bevy, claude-code, game-engine, gpu, linux, macos, motion-design, motion-graphics, react, rust, typescript, video-editing, video-rendering, wgpu, windows"
+    },
+    "FetchedAt": "2027-01-02T12:51:46.3620897+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:LadybirdBrowser/ladybird"
+    },
+    "Type": 0,
+    "Title": "LadybirdBrowser/ladybird",
+    "Url": "https://github.com/LadybirdBrowser/ladybird",
+    "Description": "Truly independent web browser",
+    "Metadata": {
+      "owner": "LadybirdBrowser",
+      "repo": "ladybird",
+      "language": "Rust",
+      "stars": "399",
+      "topics": "browser, browser-engine"
+    },
+    "FetchedAt": "2027-01-02T12:51:46.5681785+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:storytold/craft-anything"
+    },
+    "Type": 0,
+    "Title": "storytold/craft-anything",
+    "Url": "https://github.com/storytold/craft-anything",
+    "Description": "Craft Anything: understand how any software works, and craft your own.",
+    "Metadata": {
+      "owner": "storytold",
+      "repo": "craft-anything",
+      "language": "Rust",
+      "stars": "848"
+    },
+    "FetchedAt": "2027-01-02T12:51:46.8573362+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:stanfordnlp/dspy"
+    },
+    "Type": 0,
+    "Title": "stanfordnlp/dspy",
+    "Url": "https://github.com/stanfordnlp/dspy",
+    "Description": "DSPy: The framework for programming\u2014not prompting\u2014language models",
+    "Metadata": {
+      "owner": "stanfordnlp",
+      "repo": "dspy",
+      "language": "Python",
+      "stars": "50"
+    },
+    "FetchedAt": "2027-01-02T12:51:47.0274852+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "github:t8y2/motty"
+    },
+    "Type": 0,
+    "Title": "t8y2/motty",
+    "Url": "https://github.com/t8y2/motty",
+    "Description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window \u2014 Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "Metadata": {
+      "owner": "t8y2",
+      "repo": "motty",
+      "language": "Go",
+      "stars": "644",
+      "topics": "ai-assistant, docker, golang, homelab, nas, native, port-forwarding, rdp, self-hosted, sftp, ssh, ssh-client, terminal, viva, vnc, web-terminal"
+    },
+    "FetchedAt": "2027-01-02T12:51:47.2709042+00:00"
   }
 ]

@@ -1,111 +1,6 @@
 [
   {
     "ExternalId": {
-      "Value": "hn:51155532"
-    },
-    "Type": 1,
-    "Title": "Stewart Brand has died",
-    "Url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;unwall.app\u0026#x2F;www.nytimes.com\u0026#x2F;2027\u0026#x2F;01\u0026#x2F;01\u0026#x2F;us\u0026#x2F;stewart-brand-dead.html\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;unwall.app\u0026#x2F;www.nytimes.com\u0026#x2F;2027\u0026#x2F;01\u0026#x2F;01\u0026#x2F;us\u0026#x2F;stewart-bra...\u003C/a\u003E, \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;U14RQ\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;U14RQ\u003C/a\u003E",
-    "Metadata": {
-      "score": "110",
-      "author": "loganfrederick",
-      "commentCount": "20"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.4040154+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51147014"
-    },
-    "Type": 1,
-    "Title": "Ask HN: What tools are you using to avoid AI lock in?",
-    "Url": "https://news.ycombinator.com/item?id=51147014",
-    "Description": "If 2026 has taught us anything, it\u0026#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic\u0026#x27;s recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.\u003Cp\u003EFurthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, ther",
-    "Metadata": {
-      "score": "387",
-      "author": "newswangerd",
-      "commentCount": "345"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.4710466+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51154827"
-    },
-    "Type": 1,
-    "Title": "2026 in LLMs: The year of tools in a loop",
-    "Url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-    "Description": "2026 in LLMs: The year of tools in a loop",
-    "Metadata": {
-      "score": "91",
-      "author": "simonw",
-      "commentCount": "36"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.4983878+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51148915"
-    },
-    "Type": 1,
-    "Title": "TRELLIS.3",
-    "Url": "https://microsoft.github.io/TRELLIS.3/",
-    "Description": "TRELLIS.3",
-    "Metadata": {
-      "score": "731",
-      "author": "lasajar",
-      "commentCount": "241"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.5259604+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51146566"
-    },
-    "Type": 1,
-    "Title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
-    "Url": "https://ooopsie.dev/",
-    "Description": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \u0026quot;retirement plan\u0026quot; except I was able to do it before I retired...\u003Cp\u003EAI Disclaimer: site was written with heavy AI assistance (\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;xania.org\u0026#x2F;202701\u0026#x2F;introducing-ooopsie\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;xania.org\u0026#x2F;202701\u0026#x2F;introducing-ooopsie\u003C/a\u003E has more details)",
-    "Metadata": {
-      "score": "192",
-      "author": "mattgodbolt",
-      "commentCount": "99"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.5545529+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51092557"
-    },
-    "Type": 1,
-    "Title": "Vim flaw allows Linux, macOS command execution when opening files",
-    "Url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;www.bleepingcomputer.com\u0026#x2F;news\u0026#x2F;security\u0026#x2F;vim-flaw-lets-a-crafted-text-file-run-commands-when-opened\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;www.bleepingcomputer.com\u0026#x2F;news\u0026#x2F;security\u0026#x2F;vim-flaw-lets...\u003C/a\u003E",
-    "Metadata": {
-      "score": "160",
-      "author": "wondersky",
-      "commentCount": "42"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.5827356+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51151577"
-    },
-    "Type": 1,
-    "Title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
-    "Url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-    "Description": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
-    "Metadata": {
-      "score": "180",
-      "author": "ChrisArchitect",
-      "commentCount": "61"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.6110193+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:51146184"
     },
     "Type": 1,
@@ -118,66 +13,6 @@
       "commentCount": "203"
     },
     "FetchedAt": "2027-01-02T04:18:26.6391407+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51147917"
-    },
-    "Type": 1,
-    "Title": "What if the bottleneck is software demand, not supply?",
-    "Url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-    "Description": "What if the bottleneck is software demand, not supply?",
-    "Metadata": {
-      "score": "517",
-      "author": "lokicik",
-      "commentCount": "475"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.6672088+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51155182"
-    },
-    "Type": 1,
-    "Title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-    "Url": "https://www.petervijeh.com/projects/iran-strike",
-    "Description": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-    "Metadata": {
-      "score": "158",
-      "author": "p-s-v",
-      "commentCount": "69"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.712588+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51152038"
-    },
-    "Type": 1,
-    "Title": "Detecting speech without AI in just 18 KiB of C",
-    "Url": "https://arxiv.org/abs/2612.49265",
-    "Description": "Detecting speech without AI in just 18 KiB of C",
-    "Metadata": {
-      "score": "174",
-      "author": "freelaptops",
-      "commentCount": "31"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.7400036+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51130128"
-    },
-    "Type": 1,
-    "Title": "Turn your Mermaid architecture into claymotion",
-    "Url": "https://suvirbhargav.github.io/claymaid/",
-    "Description": "Turn your Mermaid architecture into claymotion",
-    "Metadata": {
-      "score": "45",
-      "author": "suvirb",
-      "commentCount": "7"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.7679762+00:00"
   },
   {
     "ExternalId": {
@@ -196,21 +31,6 @@
   },
   {
     "ExternalId": {
-      "Value": "hn:51153027"
-    },
-    "Type": 1,
-    "Title": "Is there anything left in the dream of cold fusion?",
-    "Url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-    "Description": "Is there anything left in the dream of cold fusion?",
-    "Metadata": {
-      "score": "76",
-      "author": "bcaulfield",
-      "commentCount": "125"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.8242605+00:00"
-  },
-  {
-    "ExternalId": {
       "Value": "hn:51146328"
     },
     "Type": 1,
@@ -223,66 +43,6 @@
       "commentCount": "942"
     },
     "FetchedAt": "2027-01-02T04:18:26.8628266+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51144935"
-    },
-    "Type": 1,
-    "Title": "Ask HN: What hidden gems did you ship in 2026?",
-    "Url": "https://news.ycombinator.com/item?id=51144935",
-    "Description": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped.\u003Cp\u003EThat\u0026#x27;s unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 12 months.\u003Cp\u003ESo this thread is for people to shout about any lesser-known projects that sunk off \u0026#x2F;newest without troubling the front page. Show me your hidden gems!",
-    "Metadata": {
-      "score": "117",
-      "author": "philbo",
-      "commentCount": "278"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.8908193+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51147905"
-    },
-    "Type": 1,
-    "Title": "The frustrations of Show HN in the AI age",
-    "Url": "https://timjansen.id/p/feed/post/21",
-    "Description": "The frustrations of Show HN in the AI age",
-    "Metadata": {
-      "score": "324",
-      "author": "tjansen",
-      "commentCount": "196"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.9187053+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51150413"
-    },
-    "Type": 1,
-    "Title": "Tell HN: Travis CI shutting down by July 2027",
-    "Url": "https://news.ycombinator.com/item?id=51150413",
-    "Description": "I\u0026#x27;ve been using Travis CI for a while now. Yesterday I got this notification:\u003Cp\u003EDear Customer,\u003Cp\u003EFirst, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI\u0026#x2F;CD solutions.\u003Cp\u003EThe competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI\u0026#x2F;CD platform.\u003Cp\u003EThe Travis CI online platform will no longer be avail",
-    "Metadata": {
-      "score": "356",
-      "author": "smsm42",
-      "commentCount": "93"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.9474407+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51148557"
-    },
-    "Type": 1,
-    "Title": "Newer Claude seems more willing to implement user tracking",
-    "Url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-    "Description": "Newer Claude seems more willing to implement user tracking",
-    "Metadata": {
-      "score": "279",
-      "author": "ModelForge",
-      "commentCount": "100"
-    },
-    "FetchedAt": "2027-01-02T04:18:26.97502+00:00"
   },
   {
     "ExternalId": {
@@ -313,36 +73,6 @@
       "commentCount": "0"
     },
     "FetchedAt": "2027-01-02T04:18:27.0311523+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51136885"
-    },
-    "Type": 1,
-    "Title": "River-1-Base: 2.66T-parameter open-weight model",
-    "Url": "https://river.ai/river-1-base",
-    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;river_ai_inc\u0026#x2F;status\u0026#x2F;2138699338805301254\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;river_ai_inc\u0026#x2F;status\u0026#x2F;2138699338805301254\u003C/a\u003E",
-    "Metadata": {
-      "score": "1089",
-      "author": "jasondavies",
-      "commentCount": "264"
-    },
-    "FetchedAt": "2027-01-02T04:18:27.0585673+00:00"
-  },
-  {
-    "ExternalId": {
-      "Value": "hn:51149801"
-    },
-    "Type": 1,
-    "Title": "Ask HN: Print magazines worth supporting?",
-    "Url": "https://news.ycombinator.com/item?id=51149801",
-    "Description": "In an effort to reduce screen time, I\u2019d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting.",
-    "Metadata": {
-      "score": "94",
-      "author": "hentrep",
-      "commentCount": "143"
-    },
-    "FetchedAt": "2027-01-02T04:18:27.08661+00:00"
   },
   {
     "ExternalId": {
@@ -448,5 +178,455 @@
       "commentCount": "19"
     },
     "FetchedAt": "2027-01-02T04:18:27.2977885+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51159124"
+    },
+    "Type": 1,
+    "Title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+    "Url": "https://data.pewdiepie.com/",
+    "Description": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+    "Metadata": {
+      "score": "63",
+      "author": "wiradikusuma",
+      "commentCount": "33"
+    },
+    "FetchedAt": "2027-01-02T12:51:47.7515226+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51155532"
+    },
+    "Type": 1,
+    "Title": "Stewart Brand has died",
+    "Url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;unwall.app\u0026#x2F;www.nytimes.com\u0026#x2F;2027\u0026#x2F;01\u0026#x2F;01\u0026#x2F;us\u0026#x2F;stewart-brand-dead.html\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;unwall.app\u0026#x2F;www.nytimes.com\u0026#x2F;2027\u0026#x2F;01\u0026#x2F;01\u0026#x2F;us\u0026#x2F;stewart-bra...\u003C/a\u003E, \u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;U14RQ\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;U14RQ\u003C/a\u003E\u003Cp\u003E\u003Ca href=\u0022http:\u0026#x2F;\u0026#x2F;oldvcr.blogspot.com\u0026#x2F;2027\u0026#x2F;01\u0026#x2F;stewart-brand-has-died.html\u0022 rel=\u0022nofollow\u0022\u003Ehttp:\u0026#x2F;\u0026#x2F;oldvcr.blogs",
+    "Metadata": {
+      "score": "617",
+      "author": "loganfrederick",
+      "commentCount": "109"
+    },
+    "FetchedAt": "2027-01-02T12:51:47.7859934+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51156787"
+    },
+    "Type": 1,
+    "Title": "Blood language: More sweat and tears than proper benchmarking",
+    "Url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+    "Description": "Blood language: More sweat and tears than proper benchmarking",
+    "Metadata": {
+      "score": "393",
+      "author": "ai_critic",
+      "commentCount": "149"
+    },
+    "FetchedAt": "2027-01-02T12:51:47.8201483+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51157653"
+    },
+    "Type": 1,
+    "Title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+    "Url": "https://font.subf.dev/?v=8",
+    "Description": "Maple Mono 8: open-source rounded monospace font with variable weight",
+    "Metadata": {
+      "score": "126",
+      "author": "gpessia",
+      "commentCount": "39"
+    },
+    "FetchedAt": "2027-01-02T12:51:47.8553778+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51159069"
+    },
+    "Type": 1,
+    "Title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+    "Url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+    "Description": "Teaching Novice Computing and Programming in the Agentic AI Era",
+    "Metadata": {
+      "score": "17",
+      "author": "nemoniac",
+      "commentCount": "7"
+    },
+    "FetchedAt": "2027-01-02T12:51:47.8896168+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51147014"
+    },
+    "Type": 1,
+    "Title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "Url": "https://news.ycombinator.com/item?id=51147014",
+    "Description": "If 2026 has taught us anything, it\u0026#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic\u0026#x27;s recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.\u003Cp\u003EFurthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, ther",
+    "Metadata": {
+      "score": "609",
+      "author": "newswangerd",
+      "commentCount": "534"
+    },
+    "FetchedAt": "2027-01-02T12:51:47.9235796+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51156201"
+    },
+    "Type": 1,
+    "Title": "StarCraft Ghost Full Game Restored (Mostly)",
+    "Url": "https://ghost.hack.build",
+    "Description": "StarCraft Ghost Full Game Restored (Mostly)",
+    "Metadata": {
+      "score": "213",
+      "author": "virgilvox",
+      "commentCount": "75"
+    },
+    "FetchedAt": "2027-01-02T12:51:47.9570139+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51122560"
+    },
+    "Type": 1,
+    "Title": "3D printing: How we print our own server parts",
+    "Url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+    "Description": "3D printing: How we print our own server parts",
+    "Metadata": {
+      "score": "177",
+      "author": "_____k",
+      "commentCount": "85"
+    },
+    "FetchedAt": "2027-01-02T12:51:47.9905303+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51154827"
+    },
+    "Type": 1,
+    "Title": "2026 in LLMs: The year of tools in a loop",
+    "Url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "Description": "2026 in LLMs: The year of tools in a loop",
+    "Metadata": {
+      "score": "313",
+      "author": "simonw",
+      "commentCount": "157"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.025277+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51148915"
+    },
+    "Type": 1,
+    "Title": "TRELLIS.3",
+    "Url": "https://microsoft.github.io/TRELLIS.3/",
+    "Description": "TRELLIS.3",
+    "Metadata": {
+      "score": "825",
+      "author": "lasajar",
+      "commentCount": "254"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.0602951+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51130398"
+    },
+    "Type": 1,
+    "Title": "How many hours does it take to make a friend?",
+    "Url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+    "Description": "How many hours does it take to make a friend?",
+    "Metadata": {
+      "score": "89",
+      "author": "AFF87",
+      "commentCount": "45"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.0936461+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51126426"
+    },
+    "Type": 1,
+    "Title": "My 250-kilowatt home radar system",
+    "Url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+    "Description": "My 250-kilowatt home radar system",
+    "Metadata": {
+      "score": "109",
+      "author": "beala",
+      "commentCount": "11"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.126864+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51120632"
+    },
+    "Type": 1,
+    "Title": "Fonts Can Do What?",
+    "Url": "https://techiavellian.com/fonts-can-do-what",
+    "Description": "Fonts Can Do What?",
+    "Metadata": {
+      "score": "26",
+      "author": "Bluestein",
+      "commentCount": "0"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.1614959+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51147917"
+    },
+    "Type": 1,
+    "Title": "What if the bottleneck is software demand, not supply?",
+    "Url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "Description": "What if the bottleneck is software demand, not supply?",
+    "Metadata": {
+      "score": "641",
+      "author": "lokicik",
+      "commentCount": "552"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.1992695+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51146566"
+    },
+    "Type": 1,
+    "Title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+    "Url": "https://ooopsie.dev/",
+    "Description": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \u0026quot;retirement plan\u0026quot; except I was able to do it before I retired...\u003Cp\u003EAI Disclaimer: site was written with heavy AI assistance (\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;xania.org\u0026#x2F;202701\u0026#x2F;introducing-ooopsie\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;xania.org\u0026#x2F;202701\u0026#x2F;introducing-ooopsie\u003C/a\u003E has more details)",
+    "Metadata": {
+      "score": "257",
+      "author": "mattgodbolt",
+      "commentCount": "108"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.234431+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51092557"
+    },
+    "Type": 1,
+    "Title": "Vim flaw allows Linux, macOS command execution when opening files",
+    "Url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;www.bleepingcomputer.com\u0026#x2F;news\u0026#x2F;security\u0026#x2F;vim-flaw-lets-a-crafted-text-file-run-commands-when-opened\u0026#x2F;\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;www.bleepingcomputer.com\u0026#x2F;news\u0026#x2F;security\u0026#x2F;vim-flaw-lets...\u003C/a\u003E",
+    "Metadata": {
+      "score": "288",
+      "author": "wondersky",
+      "commentCount": "77"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.2684014+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51137544"
+    },
+    "Type": 1,
+    "Title": "The Anthropocene Reviewed: Auld Lang Syne (2019) [audio]",
+    "Url": "https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne",
+    "Description": "The Anthropocene Reviewed: Auld Lang Syne (2019) [audio]",
+    "Metadata": {
+      "score": "10",
+      "author": "NaOH",
+      "commentCount": "2"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.3018576+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51152617"
+    },
+    "Type": 1,
+    "Title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+    "Url": "https://spacexsi.com/legal/terms-of-service",
+    "Description": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+    "Metadata": {
+      "score": "228",
+      "author": "cwal37",
+      "commentCount": "41"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.3355811+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51130128"
+    },
+    "Type": 1,
+    "Title": "Turn your Mermaid architecture into claymotion",
+    "Url": "https://suvirbhargav.github.io/claymaid/",
+    "Description": "Turn your Mermaid architecture into claymotion",
+    "Metadata": {
+      "score": "159",
+      "author": "suvirb",
+      "commentCount": "15"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.3708473+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51151577"
+    },
+    "Type": 1,
+    "Title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+    "Url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+    "Description": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+    "Metadata": {
+      "score": "234",
+      "author": "ChrisArchitect",
+      "commentCount": "74"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.4059189+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51136885"
+    },
+    "Type": 1,
+    "Title": "River-1-Base: 2.66T-parameter open-weight model",
+    "Url": "https://river.ai/river-1-base",
+    "Description": "\u003Ca href=\u0022https:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;river_ai_inc\u0026#x2F;status\u0026#x2F;2138699338805301254\u0022 rel=\u0022nofollow\u0022\u003Ehttps:\u0026#x2F;\u0026#x2F;x.com\u0026#x2F;river_ai_inc\u0026#x2F;status\u0026#x2F;2138699338805301254\u003C/a\u003E",
+    "Metadata": {
+      "score": "1127",
+      "author": "jasondavies",
+      "commentCount": "270"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.4598754+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51152038"
+    },
+    "Type": 1,
+    "Title": "Detecting speech without AI in just 18 KiB of C",
+    "Url": "https://arxiv.org/abs/2612.49265",
+    "Description": "Detecting speech without AI in just 18 KiB of C",
+    "Metadata": {
+      "score": "257",
+      "author": "freelaptops",
+      "commentCount": "47"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.4946453+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51144935"
+    },
+    "Type": 1,
+    "Title": "Ask HN: What hidden gems did you ship in 2026?",
+    "Url": "https://news.ycombinator.com/item?id=51144935",
+    "Description": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped.\u003Cp\u003EThat\u0026#x27;s unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 12 months.\u003Cp\u003ESo this thread is for people to shout about any lesser-known projects that sunk off \u0026#x2F;newest without troubling the front page. Show me your hidden gems!",
+    "Metadata": {
+      "score": "207",
+      "author": "philbo",
+      "commentCount": "447"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.5281884+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51147905"
+    },
+    "Type": 1,
+    "Title": "The frustrations of Show HN in the AI age",
+    "Url": "https://timjansen.id/p/feed/post/21",
+    "Description": "The frustrations of Show HN in the AI age",
+    "Metadata": {
+      "score": "411",
+      "author": "tjansen",
+      "commentCount": "244"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.5615196+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51156396"
+    },
+    "Type": 1,
+    "Title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+    "Url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+    "Description": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+    "Metadata": {
+      "score": "54",
+      "author": "Jimmc414",
+      "commentCount": "28"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.5948111+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51149801"
+    },
+    "Type": 1,
+    "Title": "Ask HN: Print magazines worth supporting?",
+    "Url": "https://news.ycombinator.com/item?id=51149801",
+    "Description": "In an effort to reduce screen time, I\u2019d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting.",
+    "Metadata": {
+      "score": "149",
+      "author": "hentrep",
+      "commentCount": "202"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.6298588+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51153027"
+    },
+    "Type": 1,
+    "Title": "Is there anything left in the dream of cold fusion?",
+    "Url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+    "Description": "Is there anything left in the dream of cold fusion?",
+    "Metadata": {
+      "score": "114",
+      "author": "bcaulfield",
+      "commentCount": "168"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.6632877+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51148557"
+    },
+    "Type": 1,
+    "Title": "Newer Claude seems more willing to implement user tracking",
+    "Url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "Description": "Newer Claude seems more willing to implement user tracking",
+    "Metadata": {
+      "score": "324",
+      "author": "ModelForge",
+      "commentCount": "113"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.6966323+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51155182"
+    },
+    "Type": 1,
+    "Title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+    "Url": "https://www.petervijeh.com/projects/iran-strike",
+    "Description": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+    "Metadata": {
+      "score": "356",
+      "author": "p-s-v",
+      "commentCount": "188"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.7304945+00:00"
+  },
+  {
+    "ExternalId": {
+      "Value": "hn:51150413"
+    },
+    "Type": 1,
+    "Title": "Tell HN: Travis CI shutting down by July 2027",
+    "Url": "https://news.ycombinator.com/item?id=51150413",
+    "Description": "I\u0026#x27;ve been using Travis CI for a while now. Yesterday I got this notification:\u003Cp\u003EDear Customer,\u003Cp\u003EFirst, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI\u0026#x2F;CD solutions.\u003Cp\u003EThe competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI\u0026#x2F;CD platform.\u003Cp\u003EThe Travis CI online platform will no longer be avail",
+    "Metadata": {
+      "score": "409",
+      "author": "smsm42",
+      "commentCount": "110"
+    },
+    "FetchedAt": "2027-01-02T12:51:48.7642907+00:00"
   }
 ]
